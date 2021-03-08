@@ -186,3 +186,37 @@ unpredictable_prepend_key_prefix<[unodb::db vs. unodb::olc_db]>_stddev          
 ````
 </details>
 
+<details>
+<summary>perf stat ./micro_benchmark_key_prefix --benchmark_filter=unodb::db</summary>
+
+````
+ Performance counter stats for './micro_benchmark_key_prefix --benchmark_filter=unodb::db':
+
+         13,678.21 msec task-clock                #    0.998 CPUs utilized          
+             1,417      context-switches          #    0.104 K/sec                  
+                 1      cpu-migrations            #    0.000 K/sec                  
+               186      page-faults               #    0.014 K/sec                  
+    50,230,621,933      cycles                    #    3.672 GHz                      (83.34%)
+    12,444,246,202      stalled-cycles-frontend   #   24.77% frontend cycles idle     (83.35%)
+     6,488,622,182      stalled-cycles-backend    #   12.92% backend cycles idle      (66.61%)
+   106,136,508,273      instructions              #    2.11  insn per cycle         
+                                                  #    0.12  stalled cycles per insn  (83.32%)
+    20,432,058,951      branches                  # 1493.767 M/sec                    (83.35%)
+       134,387,620      branch-misses             #    0.66% of all branches          (83.35%)
+
+      13.711730456 seconds time elapsed
+
+      12.849154000 seconds user
+       0.836075000 seconds sys
+````
+</details>
+
+<details>
+<summary>micro_benchmark_node4 unodb::db unodb::olc_db --benchmark_repetitions=9</summary>
+
+````
+TODO
+````
+</details>
+
+
