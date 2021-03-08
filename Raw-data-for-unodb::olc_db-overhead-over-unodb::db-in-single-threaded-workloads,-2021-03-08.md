@@ -245,7 +245,7 @@ TODO
 </details>
 
 <details>
-<summary>perf stat micro_benchmark_node4 --benchmark_filter=unodb::db</summary>
+<summary>perf stat ./micro_benchmark_node4 --benchmark_filter=unodb::db</summary>
 
 ````
  Performance counter stats for './micro_benchmark_node4 --benchmark_filter=unodb::db':
