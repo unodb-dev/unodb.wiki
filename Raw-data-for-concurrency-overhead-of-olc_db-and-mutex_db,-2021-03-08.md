@@ -363,6 +363,124 @@ unpredictable_prepend_key_prefix<[unodb::db vs. unodb::mutex_db]>_mean          
 unpredictable_prepend_key_prefix<[unodb::db vs. unodb::mutex_db]>_median                   +0.1461         +0.1464            19            22            19            22
 unpredictable_prepend_key_prefix<[unodb::db vs. unodb::mutex_db]>_stddev                   -0.6894         -0.6782             0             0             0             0
 ````
+## perf stat unodb::db
+````
+$ perf stat ./micro_benchmark_key_prefix --benchmark_filter=unodb::db
+2021-03-08T06:36:22+01:00
+Running ./micro_benchmark_key_prefix
+Run on (8 X 3800 MHz CPU s)
+CPU Caches:
+  L1 Data 32 KiB (x4)
+  L1 Instruction 32 KiB (x4)
+  L2 Unified 256 KiB (x4)
+  L3 Unified 8192 KiB (x1)
+Load Average: 1.48, 2.01, 2.09
+---------------------------------------------------------------------------------------------------------
+Benchmark                                               Time             CPU   Iterations UserCounters...
+---------------------------------------------------------------------------------------------------------
+unpredictable_get_shared_length<unodb::db>          0.859 us        0.861 us       820102 items_per_second=24.3761M/s
+unpredictable_leaf_key_prefix_split<unodb::db>       18.2 us         18.1 us        38641 items_per_second=13.9126M/s
+unpredictable_cut_key_prefix<unodb::db>              18.9 us         18.8 us        37361 items_per_second=13.3823M/s
+unpredictable_prepend_key_prefix<unodb::db>          19.9 us         19.8 us        35661 items_per_second=12.7191M/s
+
+ Performance counter stats for './micro_benchmark_key_prefix --benchmark_filter=unodb::db':
+
+         13,678.21 msec task-clock                #    0.998 CPUs utilized          
+             1,417      context-switches          #    0.104 K/sec                  
+                 1      cpu-migrations            #    0.000 K/sec                  
+               186      page-faults               #    0.014 K/sec                  
+    50,230,621,933      cycles                    #    3.672 GHz                      (83.34%)
+    12,444,246,202      stalled-cycles-frontend   #   24.77% frontend cycles idle     (83.35%)
+     6,488,622,182      stalled-cycles-backend    #   12.92% backend cycles idle      (66.61%)
+   106,136,508,273      instructions              #    2.11  insn per cycle         
+                                                  #    0.12  stalled cycles per insn  (83.32%)
+    20,432,058,951      branches                  # 1493.767 M/sec                    (83.35%)
+       134,387,620      branch-misses             #    0.66% of all branches          (83.35%)
+
+      13.711730456 seconds time elapsed
+
+      12.849154000 seconds user
+       0.836075000 seconds sys
+````
+## perf stat unodb::olc_db
+````
+$ perf stat ./micro_benchmark_key_prefix --benchmark_filter=unodb::olc_db
+2021-03-08T06:37:23+01:00
+Running ./micro_benchmark_key_prefix
+Run on (8 X 3800 MHz CPU s)
+CPU Caches:
+  L1 Data 32 KiB (x4)
+  L1 Instruction 32 KiB (x4)
+  L2 Unified 256 KiB (x4)
+  L3 Unified 8192 KiB (x1)
+Load Average: 1.44, 1.91, 2.05
+-------------------------------------------------------------------------------------------------------------
+Benchmark                                                   Time             CPU   Iterations UserCounters...
+-------------------------------------------------------------------------------------------------------------
+unpredictable_get_shared_length<unodb::olc_db>           2.06 us         2.07 us       327679 items_per_second=10.1603M/s
+unpredictable_leaf_key_prefix_split<unodb::olc_db>       52.2 us         52.1 us        13215 items_per_second=4.83241M/s
+unpredictable_cut_key_prefix<unodb::olc_db>              55.4 us         55.3 us        12671 items_per_second=4.56009M/s
+unpredictable_prepend_key_prefix<unodb::olc_db>          67.4 us         67.3 us        10831 items_per_second=3.74323M/s
+
+ Performance counter stats for './micro_benchmark_key_prefix --benchmark_filter=unodb::olc_db':
+
+          8,970.35 msec task-clock                #    0.998 CPUs utilized          
+                13      context-switches          #    0.001 K/sec                  
+                 0      cpu-migrations            #    0.000 K/sec                  
+               199      page-faults               #    0.022 K/sec                  
+    32,874,361,922      cycles                    #    3.665 GHz                      (83.34%)
+    12,567,474,950      stalled-cycles-frontend   #   38.23% frontend cycles idle     (83.32%)
+     6,132,246,455      stalled-cycles-backend    #   18.65% backend cycles idle      (66.65%)
+    52,697,510,046      instructions              #    1.60  insn per cycle         
+                                                  #    0.24  stalled cycles per insn  (83.32%)
+    10,149,593,916      branches                  # 1131.460 M/sec                    (83.33%)
+        44,226,247      branch-misses             #    0.44% of all branches          (83.36%)
+
+       8.988090970 seconds time elapsed
+
+       8.690648000 seconds user
+       0.280085000 seconds sys
+
+````
+## perf stat unodb::mutex_db
+````
+$ perf stat ./micro_benchmark_key_prefix --benchmark_filter=unodb::mutex_db
+2021-03-08T06:39:27+01:00
+Running ./micro_benchmark_key_prefix
+Run on (8 X 3800 MHz CPU s)
+CPU Caches:
+  L1 Data 32 KiB (x4)
+  L1 Instruction 32 KiB (x4)
+  L2 Unified 256 KiB (x4)
+  L3 Unified 8192 KiB (x1)
+Load Average: 1.47, 1.76, 1.98
+---------------------------------------------------------------------------------------------------------------
+Benchmark                                                     Time             CPU   Iterations UserCounters...
+---------------------------------------------------------------------------------------------------------------
+unpredictable_get_shared_length<unodb::mutex_db>           1.15 us         1.15 us       607452 items_per_second=18.2937M/s
+unpredictable_leaf_key_prefix_split<unodb::mutex_db>       22.1 us         22.1 us        30893 items_per_second=11.4091M/s
+unpredictable_cut_key_prefix<unodb::mutex_db>              23.6 us         23.5 us        29733 items_per_second=10.7187M/s
+unpredictable_prepend_key_prefix<unodb::mutex_db>          22.8 us         22.7 us        30972 items_per_second=11.1037M/s
+
+ Performance counter stats for './micro_benchmark_key_prefix --benchmark_filter=unodb::mutex_db':
+
+         13,476.56 msec task-clock                #    0.998 CPUs utilized          
+               563      context-switches          #    0.042 K/sec                  
+                 1      cpu-migrations            #    0.000 K/sec                  
+               188      page-faults               #    0.014 K/sec                  
+    48,719,574,197      cycles                    #    3.615 GHz                      (83.34%)
+    12,062,233,886      stalled-cycles-frontend   #   24.76% frontend cycles idle     (83.33%)
+     6,364,944,820      stalled-cycles-backend    #   13.06% backend cycles idle      (66.65%)
+    99,717,021,872      instructions              #    2.05  insn per cycle         
+                                                  #    0.12  stalled cycles per insn  (83.33%)
+    19,679,856,480      branches                  # 1460.302 M/sec                    (83.33%)
+       134,354,714      branch-misses             #    0.68% of all branches          (83.35%)
+
+      13.500866871 seconds time elapsed
+
+      12.867674000 seconds user
+       0.611984000 seconds sys
+````
 # micro_benchmark_node4
 ## olc_db
 ````
@@ -765,4 +883,67 @@ shrink_node16_to_node4_randomly<[unodb::db vs. unodb::mutex_db]>/64             
 shrink_node16_to_node4_randomly<[unodb::db vs. unodb::mutex_db]>/512                          +0.1063         +0.1071            70            77            69            77
 shrink_node16_to_node4_randomly<[unodb::db vs. unodb::mutex_db]>/4096                         +0.0810         +0.0812           650           702           649           702
 shrink_node16_to_node4_randomly<[unodb::db vs. unodb::mutex_db]>/16383                        +0.0952         +0.0952          3274          3586          3272          3584
+````
+## perf stat unodb::db
+````
+ Performance counter stats for './micro_benchmark_node4 --benchmark_filter=unodb::db':
+
+        127,946.90 msec task-clock                #    1.000 CPUs utilized          
+               349      context-switches          #    0.003 K/sec                  
+                 5      cpu-migrations            #    0.000 K/sec                  
+         1,701,088      page-faults               #    0.013 M/sec                  
+   465,823,938,629      cycles                    #    3.641 GHz                      (83.33%)
+   168,082,842,731      stalled-cycles-frontend   #   36.08% frontend cycles idle     (83.33%)
+    90,666,407,109      stalled-cycles-backend    #   19.46% backend cycles idle      (66.67%)
+   875,174,230,754      instructions              #    1.88  insn per cycle         
+                                                  #    0.19  stalled cycles per insn  (83.33%)
+   161,632,972,708      branches                  # 1263.282 M/sec                    (83.33%)
+     1,039,109,815      branch-misses             #    0.64% of all branches          (83.33%)
+
+     127.968321302 seconds time elapsed
+
+     119.581106000 seconds user
+       8.368077000 seconds sys
+````
+## perf stat unodb::mutex_db
+````
+ Performance counter stats for './micro_benchmark_node4 --benchmark_filter=unodb::mutex_db':
+
+        127,590.39 msec task-clock                #    1.000 CPUs utilized          
+               203      context-switches          #    0.002 K/sec                  
+                 2      cpu-migrations            #    0.000 K/sec                  
+           803,243      page-faults               #    0.006 M/sec                  
+   463,240,290,470      cycles                    #    3.631 GHz                      (83.33%)
+   159,402,687,673      stalled-cycles-frontend   #   34.41% frontend cycles idle     (83.33%)
+    84,420,427,627      stalled-cycles-backend    #   18.22% backend cycles idle      (66.67%)
+   863,675,485,132      instructions              #    1.86  insn per cycle         
+                                                  #    0.18  stalled cycles per insn  (83.33%)
+   164,574,898,926      branches                  # 1289.869 M/sec                    (83.33%)
+       815,152,045      branch-misses             #    0.50% of all branches          (83.33%)
+
+     127.609693967 seconds time elapsed
+
+     120.719646000 seconds user
+       6.872207000 seconds sys
+````
+## perf stat unodb::olc_db
+````
+Performance counter stats for './micro_benchmark_node4 --benchmark_filter=unodb::olc_db':
+
+        109,643.35 msec task-clock                #    1.000 CPUs utilized          
+               131      context-switches          #    0.001 K/sec                  
+                 2      cpu-migrations            #    0.000 K/sec                  
+           645,092      page-faults               #    0.006 M/sec                  
+   400,351,650,635      cycles                    #    3.651 GHz                      (83.33%)
+   151,691,014,126      stalled-cycles-frontend   #   37.89% frontend cycles idle     (83.33%)
+    80,179,279,823      stalled-cycles-backend    #   20.03% backend cycles idle      (66.67%)
+   658,512,465,896      instructions              #    1.64  insn per cycle         
+                                                  #    0.23  stalled cycles per insn  (83.33%)
+   126,466,223,619      branches                  # 1153.433 M/sec                    (83.34%)
+       629,271,565      branch-misses             #    0.50% of all branches          (83.33%)
+
+     109.661502419 seconds time elapsed
+
+     104.568219000 seconds user
+       5.076204000 seconds sys
 ````
