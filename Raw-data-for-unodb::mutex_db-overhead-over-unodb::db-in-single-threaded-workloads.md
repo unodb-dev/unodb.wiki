@@ -2395,6 +2395,2300 @@ shrink_node16_to_node4_randomly<[unodb::db vs. unodb::mutex_db]>/16383_stddev   
 </details>
 
 <details>
+<summary>micro_benchmark_node16 unodb::db unodb::mutex_db --benchmark_repetitions=9</summary>
+
+````
+$ python3 ../../3rd_party/benchmark/tools/compare.py filters ./micro_benchmark_node16 unodb::db unodb::mutex_db --benchmark_repetitions=9
+RUNNING: ./micro_benchmark_node16 --benchmark_repetitions=9 --benchmark_filter=unodb::db --benchmark_out=/tmp/tmpt7str70j
+2021-03-08T18:14:44+01:00
+Running ./micro_benchmark_node16
+Run on (8 X 3800 MHz CPU s)
+CPU Caches:
+  L1 Data 32 KiB (x4)
+  L1 Instruction 32 KiB (x4)
+  L2 Unified 256 KiB (x4)
+  L3 Unified 8192 KiB (x1)
+Load Average: 0.16, 0.30, 0.60
+-----------------------------------------------------------------------------------------------------------------------
+Benchmark                                                             Time             CPU   Iterations UserCounters...
+-----------------------------------------------------------------------------------------------------------------------
+grow_node4_to_node16_sequentially<unodb::db>/20                    3.30 us         3.29 us       212532 items_per_second=6.07223M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::db>/20                    3.30 us         3.29 us       212532 items_per_second=6.07464M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::db>/20                    3.28 us         3.27 us       212532 items_per_second=6.123M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::db>/20                    3.28 us         3.27 us       212532 items_per_second=6.1118M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::db>/20                    3.27 us         3.26 us       212532 items_per_second=6.12877M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::db>/20                    3.32 us         3.31 us       212532 items_per_second=6.04094M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::db>/20                    3.32 us         3.31 us       212532 items_per_second=6.05136M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::db>/20                    3.29 us         3.28 us       212532 items_per_second=6.09817M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::db>/20                    3.28 us         3.28 us       212532 items_per_second=6.10352M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::db>/20_mean               3.29 us         3.28 us            9 items_per_second=6.08938M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::db>/20_median             3.29 us         3.28 us            9 items_per_second=6.09817M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::db>/20_stddev            0.017 us        0.017 us            9 items_per_second=31.1545k/s size=0
+grow_node4_to_node16_sequentially<unodb::db>/64                    8.94 us         8.90 us        78681 items_per_second=7.19462M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::db>/64                    8.95 us         8.90 us        78681 items_per_second=7.19036M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::db>/64                    8.93 us         8.90 us        78681 items_per_second=7.19479M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::db>/64                    8.91 us         8.87 us        78681 items_per_second=7.2152M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::db>/64                    8.89 us         8.85 us        78681 items_per_second=7.22798M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::db>/64                    8.92 us         8.88 us        78681 items_per_second=7.20561M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::db>/64                    8.92 us         8.88 us        78681 items_per_second=7.20446M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::db>/64                    8.91 us         8.87 us        78681 items_per_second=7.21315M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::db>/64                    8.89 us         8.85 us        78681 items_per_second=7.23135M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::db>/64_mean               8.92 us         8.88 us            9 items_per_second=7.20861M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::db>/64_median             8.92 us         8.88 us            9 items_per_second=7.20561M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::db>/64_stddev            0.020 us        0.018 us            9 items_per_second=14.5864k/s size=0
+grow_node4_to_node16_sequentially<unodb::db>/512                   68.3 us         68.1 us        10281 items_per_second=7.51623M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::db>/512                   68.3 us         68.1 us        10281 items_per_second=7.51344M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::db>/512                   68.2 us         68.1 us        10281 items_per_second=7.51828M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::db>/512                   68.3 us         68.1 us        10281 items_per_second=7.51493M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::db>/512                   68.4 us         68.3 us        10281 items_per_second=7.50139M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::db>/512                   68.1 us         68.0 us        10281 items_per_second=7.53052M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::db>/512                   68.2 us         68.1 us        10281 items_per_second=7.52174M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::db>/512                   68.2 us         68.1 us        10281 items_per_second=7.52173M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::db>/512                   68.3 us         68.1 us        10281 items_per_second=7.51619M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::db>/512_mean              68.2 us         68.1 us            9 items_per_second=7.51716M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::db>/512_median            68.3 us         68.1 us            9 items_per_second=7.51623M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::db>/512_stddev           0.071 us        0.071 us            9 items_per_second=7.83176k/s size=0
+grow_node4_to_node16_sequentially<unodb::db>/4096                   600 us          600 us         1168 items_per_second=6.82565M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::db>/4096                   600 us          600 us         1168 items_per_second=6.8288M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::db>/4096                   600 us          600 us         1168 items_per_second=6.82846M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::db>/4096                   600 us          599 us         1168 items_per_second=6.83258M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::db>/4096                   600 us          599 us         1168 items_per_second=6.83294M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::db>/4096                   599 us          599 us         1168 items_per_second=6.83504M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::db>/4096                   600 us          600 us         1168 items_per_second=6.82987M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::db>/4096                   600 us          599 us         1168 items_per_second=6.83412M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::db>/4096                   600 us          599 us         1168 items_per_second=6.8345M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::db>/4096_mean              600 us          600 us            9 items_per_second=6.83133M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::db>/4096_median            600 us          599 us            9 items_per_second=6.83258M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::db>/4096_stddev          0.287 us        0.286 us            9 items_per_second=3.25542k/s size=0
+grow_node4_to_node16_sequentially<unodb::db>/16383                 3210 us         3207 us          219 items_per_second=5.10797M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::db>/16383                 3213 us         3211 us          219 items_per_second=5.10154M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::db>/16383                 3218 us         3216 us          219 items_per_second=5.09475M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::db>/16383                 3217 us         3215 us          219 items_per_second=5.09633M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::db>/16383                 3214 us         3212 us          219 items_per_second=5.1009M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::db>/16383                 3215 us         3213 us          219 items_per_second=5.09861M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::db>/16383                 3213 us         3211 us          219 items_per_second=5.10256M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::db>/16383                 3211 us         3209 us          219 items_per_second=5.1056M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::db>/16383                 3213 us         3211 us          219 items_per_second=5.10294M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::db>/16383_mean            3214 us         3212 us            9 items_per_second=5.10124M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::db>/16383_median          3213 us         3211 us            9 items_per_second=5.10154M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::db>/16383_stddev          2.71 us         2.66 us            9 items_per_second=4.219k/s size=0
+grow_node4_to_node16_randomly<unodb::db>/20                        3.58 us         3.57 us       196174 items_per_second=5.60546M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::db>/20                        3.59 us         3.57 us       196174 items_per_second=5.59895M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::db>/20                        3.59 us         3.57 us       196174 items_per_second=5.5988M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::db>/20                        3.53 us         3.52 us       196174 items_per_second=5.68626M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::db>/20                        3.53 us         3.52 us       196174 items_per_second=5.68498M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::db>/20                        3.56 us         3.54 us       196174 items_per_second=5.64611M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::db>/20                        3.55 us         3.54 us       196174 items_per_second=5.65615M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::db>/20                        3.54 us         3.53 us       196174 items_per_second=5.66947M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::db>/20                        3.54 us         3.52 us       196174 items_per_second=5.68035M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::db>/20_mean                   3.56 us         3.54 us            9 items_per_second=5.64739M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::db>/20_median                 3.55 us         3.54 us            9 items_per_second=5.65615M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::db>/20_stddev                0.023 us        0.023 us            9 items_per_second=37.1519k/s size=0
+grow_node4_to_node16_randomly<unodb::db>/64                        8.74 us         8.70 us        80532 items_per_second=7.35652M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::db>/64                        8.75 us         8.71 us        80532 items_per_second=7.34715M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::db>/64                        8.74 us         8.70 us        80532 items_per_second=7.35268M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::db>/64                        8.75 us         8.71 us        80532 items_per_second=7.34599M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::db>/64                        8.76 us         8.72 us        80532 items_per_second=7.34217M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::db>/64                        8.75 us         8.71 us        80532 items_per_second=7.34775M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::db>/64                        8.75 us         8.72 us        80532 items_per_second=7.34119M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::db>/64                        8.75 us         8.71 us        80532 items_per_second=7.34658M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::db>/64                        8.75 us         8.71 us        80532 items_per_second=7.34742M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::db>/64_mean                   8.75 us         8.71 us            9 items_per_second=7.34749M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::db>/64_median                 8.75 us         8.71 us            9 items_per_second=7.34715M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::db>/64_stddev                0.005 us        0.006 us            9 items_per_second=4.73926k/s size=0
+grow_node4_to_node16_randomly<unodb::db>/512                       72.1 us         72.0 us         9709 items_per_second=7.11444M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::db>/512                       72.1 us         72.0 us         9709 items_per_second=7.11214M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::db>/512                       72.1 us         71.9 us         9709 items_per_second=7.11718M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::db>/512                       72.1 us         72.0 us         9709 items_per_second=7.11529M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::db>/512                       72.1 us         71.9 us         9709 items_per_second=7.12008M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::db>/512                       72.1 us         71.9 us         9709 items_per_second=7.11763M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::db>/512                       72.1 us         72.0 us         9709 items_per_second=7.11383M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::db>/512                       72.1 us         71.9 us         9709 items_per_second=7.12181M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::db>/512                       72.0 us         71.9 us         9709 items_per_second=7.12297M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::db>/512_mean                  72.1 us         71.9 us            9 items_per_second=7.11726M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::db>/512_median                72.1 us         71.9 us            9 items_per_second=7.11718M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::db>/512_stddev               0.038 us        0.038 us            9 items_per_second=3.7273k/s size=0
+grow_node4_to_node16_randomly<unodb::db>/4096                       650 us          650 us         1078 items_per_second=6.30607M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::db>/4096                       651 us          650 us         1078 items_per_second=6.29826M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::db>/4096                       650 us          650 us         1078 items_per_second=6.30204M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::db>/4096                       650 us          650 us         1078 items_per_second=6.30365M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::db>/4096                       650 us          650 us         1078 items_per_second=6.30454M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::db>/4096                       650 us          650 us         1078 items_per_second=6.30475M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::db>/4096                       651 us          650 us         1078 items_per_second=6.29805M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::db>/4096                       651 us          650 us         1078 items_per_second=6.29844M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::db>/4096                       650 us          650 us         1078 items_per_second=6.30069M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::db>/4096_mean                  650 us          650 us            9 items_per_second=6.30183M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::db>/4096_median                650 us          650 us            9 items_per_second=6.30204M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::db>/4096_stddev              0.324 us        0.320 us            9 items_per_second=3.10289k/s size=0
+grow_node4_to_node16_randomly<unodb::db>/16383                     3412 us         3410 us          204 items_per_second=4.80504M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::db>/16383                     3419 us         3416 us          204 items_per_second=4.79547M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::db>/16383                     3395 us         3393 us          204 items_per_second=4.82869M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::db>/16383                     3432 us         3430 us          204 items_per_second=4.77632M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::db>/16383                     3433 us         3431 us          204 items_per_second=4.77519M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::db>/16383                     3409 us         3407 us          204 items_per_second=4.80881M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::db>/16383                     3417 us         3415 us          204 items_per_second=4.79738M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::db>/16383                     3463 us         3461 us          204 items_per_second=4.73329M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::db>/16383                     3403 us         3401 us          204 items_per_second=4.81758M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::db>/16383_mean                3420 us         3418 us            9 items_per_second=4.79308M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::db>/16383_median              3417 us         3415 us            9 items_per_second=4.79738M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::db>/16383_stddev              20.4 us         20.4 us            9 items_per_second=28.4128k/s size=0
+node16_sequential_add<unodb::db>/10                                9.10 us         9.09 us        76919 items_per_second=13.3043M/s size=22.2549k
+node16_sequential_add<unodb::db>/10                                9.09 us         9.09 us        76919 items_per_second=13.3061M/s size=22.2549k
+node16_sequential_add<unodb::db>/10                                9.10 us         9.10 us        76919 items_per_second=13.2962M/s size=22.2549k
+node16_sequential_add<unodb::db>/10                                9.13 us         9.13 us        76919 items_per_second=13.259M/s size=22.2549k
+node16_sequential_add<unodb::db>/10                                9.12 us         9.12 us        76919 items_per_second=13.2685M/s size=22.2549k
+node16_sequential_add<unodb::db>/10                                9.17 us         9.17 us        76919 items_per_second=13.1887M/s size=22.2549k
+node16_sequential_add<unodb::db>/10                                9.19 us         9.19 us        76919 items_per_second=13.1635M/s size=22.2549k
+node16_sequential_add<unodb::db>/10                                9.16 us         9.16 us        76919 items_per_second=13.2054M/s size=22.2549k
+node16_sequential_add<unodb::db>/10                                9.13 us         9.14 us        76919 items_per_second=13.2421M/s size=22.2549k
+node16_sequential_add<unodb::db>/10_mean                           9.13 us         9.13 us            9 items_per_second=13.2482M/s size=22.2549k
+node16_sequential_add<unodb::db>/10_median                         9.13 us         9.13 us            9 items_per_second=13.259M/s size=22.2549k
+node16_sequential_add<unodb::db>/10_stddev                        0.033 us        0.036 us            9 items_per_second=52.3401k/s size=0
+node16_sequential_add<unodb::db>/64                                62.7 us         62.7 us        11182 items_per_second=13.3429M/s size=149.457k
+node16_sequential_add<unodb::db>/64                                62.7 us         62.6 us        11182 items_per_second=13.3445M/s size=149.457k
+node16_sequential_add<unodb::db>/64                                62.8 us         62.8 us        11182 items_per_second=13.3192M/s size=149.457k
+node16_sequential_add<unodb::db>/64                                62.7 us         62.6 us        11182 items_per_second=13.3484M/s size=149.457k
+node16_sequential_add<unodb::db>/64                                62.7 us         62.6 us        11182 items_per_second=13.3503M/s size=149.457k
+node16_sequential_add<unodb::db>/64                                62.8 us         62.7 us        11182 items_per_second=13.3277M/s size=149.457k
+node16_sequential_add<unodb::db>/64                                62.8 us         62.7 us        11182 items_per_second=13.3264M/s size=149.457k
+node16_sequential_add<unodb::db>/64                                62.7 us         62.7 us        11182 items_per_second=13.3334M/s size=149.457k
+node16_sequential_add<unodb::db>/64                                62.7 us         62.7 us        11182 items_per_second=13.331M/s size=149.457k
+node16_sequential_add<unodb::db>/64_mean                           62.7 us         62.7 us            9 items_per_second=13.336M/s size=149.457k
+node16_sequential_add<unodb::db>/64_median                         62.7 us         62.7 us            9 items_per_second=13.3334M/s size=149.457k
+node16_sequential_add<unodb::db>/64_stddev                        0.050 us        0.051 us            9 items_per_second=10.9118k/s size=0
+node16_sequential_add<unodb::db>/512                                548 us          548 us         1277 items_per_second=12.3209M/s size=1.17603M
+node16_sequential_add<unodb::db>/512                                549 us          549 us         1277 items_per_second=12.3107M/s size=1.17603M
+node16_sequential_add<unodb::db>/512                                548 us          548 us         1277 items_per_second=12.3183M/s size=1.17603M
+node16_sequential_add<unodb::db>/512                                549 us          549 us         1277 items_per_second=12.3091M/s size=1.17603M
+node16_sequential_add<unodb::db>/512                                548 us          548 us         1277 items_per_second=12.3233M/s size=1.17603M
+node16_sequential_add<unodb::db>/512                                548 us          548 us         1277 items_per_second=12.3248M/s size=1.17603M
+node16_sequential_add<unodb::db>/512                                548 us          548 us         1277 items_per_second=12.3203M/s size=1.17603M
+node16_sequential_add<unodb::db>/512                                548 us          548 us         1277 items_per_second=12.3197M/s size=1.17603M
+node16_sequential_add<unodb::db>/512                                549 us          549 us         1277 items_per_second=12.3131M/s size=1.17603M
+node16_sequential_add<unodb::db>/512_mean                           548 us          548 us            9 items_per_second=12.3178M/s size=1.17603M
+node16_sequential_add<unodb::db>/512_median                         548 us          548 us            9 items_per_second=12.3197M/s size=1.17603M
+node16_sequential_add<unodb::db>/512_stddev                       0.249 us        0.247 us            9 items_per_second=5.55565k/s size=0
+node16_sequential_add<unodb::db>/4096                              5288 us         5287 us          132 items_per_second=10.226M/s size=9.41214M
+node16_sequential_add<unodb::db>/4096                              5290 us         5289 us          132 items_per_second=10.2222M/s size=9.41214M
+node16_sequential_add<unodb::db>/4096                              5290 us         5289 us          132 items_per_second=10.2231M/s size=9.41214M
+node16_sequential_add<unodb::db>/4096                              5291 us         5290 us          132 items_per_second=10.2201M/s size=9.41214M
+node16_sequential_add<unodb::db>/4096                              5296 us         5295 us          132 items_per_second=10.2115M/s size=9.41214M
+node16_sequential_add<unodb::db>/4096                              5290 us         5289 us          132 items_per_second=10.2216M/s size=9.41214M
+node16_sequential_add<unodb::db>/4096                              5291 us         5289 us          132 items_per_second=10.2214M/s size=9.41214M
+node16_sequential_add<unodb::db>/4096                              5293 us         5291 us          132 items_per_second=10.2176M/s size=9.41214M
+node16_sequential_add<unodb::db>/4096                              5296 us         5295 us          132 items_per_second=10.2109M/s size=9.41214M
+node16_sequential_add<unodb::db>/4096_mean                         5292 us         5290 us            9 items_per_second=10.2194M/s size=9.41214M
+node16_sequential_add<unodb::db>/4096_median                       5291 us         5289 us            9 items_per_second=10.2214M/s size=9.41214M
+node16_sequential_add<unodb::db>/4096_stddev                       2.70 us         2.67 us            9 items_per_second=5.16048k/s size=0
+node16_sequential_add<unodb::db>/16383                            32229 us        32228 us           22 items_per_second=6.71001M/s size=37.6469M
+node16_sequential_add<unodb::db>/16383                            32242 us        32240 us           22 items_per_second=6.70742M/s size=37.6469M
+node16_sequential_add<unodb::db>/16383                            32236 us        32234 us           22 items_per_second=6.70875M/s size=37.6469M
+node16_sequential_add<unodb::db>/16383                            32224 us        32222 us           22 items_per_second=6.71125M/s size=37.6469M
+node16_sequential_add<unodb::db>/16383                            32213 us        32212 us           22 items_per_second=6.7134M/s size=37.6469M
+node16_sequential_add<unodb::db>/16383                            32170 us        32169 us           22 items_per_second=6.72225M/s size=37.6469M
+node16_sequential_add<unodb::db>/16383                            32174 us        32171 us           22 items_per_second=6.72185M/s size=37.6469M
+node16_sequential_add<unodb::db>/16383                            32170 us        32169 us           22 items_per_second=6.72233M/s size=37.6469M
+node16_sequential_add<unodb::db>/16383                            32187 us        32185 us           22 items_per_second=6.71896M/s size=37.6469M
+node16_sequential_add<unodb::db>/16383_mean                       32205 us        32203 us            9 items_per_second=6.71513M/s size=37.6469M
+node16_sequential_add<unodb::db>/16383_median                     32213 us        32212 us            9 items_per_second=6.7134M/s size=37.6469M
+node16_sequential_add<unodb::db>/16383_stddev                      29.9 us         29.7 us            9 items_per_second=6.19408k/s size=0
+node16_random_add<unodb::db>/10                                    10.1 us         10.1 us        69266 items_per_second=11.9895M/s size=22.2549k
+node16_random_add<unodb::db>/10                                    10.1 us         10.1 us        69266 items_per_second=12.0039M/s size=22.2549k
+node16_random_add<unodb::db>/10                                    10.1 us         10.1 us        69266 items_per_second=11.9979M/s size=22.2549k
+node16_random_add<unodb::db>/10                                    10.0 us         10.0 us        69266 items_per_second=12.0615M/s size=22.2549k
+node16_random_add<unodb::db>/10                                    10.0 us         10.0 us        69266 items_per_second=12.075M/s size=22.2549k
+node16_random_add<unodb::db>/10                                    10.1 us         10.0 us        69266 items_per_second=12.0409M/s size=22.2549k
+node16_random_add<unodb::db>/10                                    10.1 us         10.0 us        69266 items_per_second=12.0438M/s size=22.2549k
+node16_random_add<unodb::db>/10                                    10.0 us         10.0 us        69266 items_per_second=12.0596M/s size=22.2549k
+node16_random_add<unodb::db>/10                                    10.1 us         10.1 us        69266 items_per_second=12.0392M/s size=22.2549k
+node16_random_add<unodb::db>/10_mean                               10.1 us         10.1 us            9 items_per_second=12.0346M/s size=22.2549k
+node16_random_add<unodb::db>/10_median                             10.1 us         10.0 us            9 items_per_second=12.0409M/s size=22.2549k
+node16_random_add<unodb::db>/10_stddev                            0.026 us        0.026 us            9 items_per_second=30.5131k/s size=0
+node16_random_add<unodb::db>/64                                    66.1 us         66.1 us        10594 items_per_second=12.651M/s size=149.457k
+node16_random_add<unodb::db>/64                                    66.1 us         66.1 us        10594 items_per_second=12.6493M/s size=149.457k
+node16_random_add<unodb::db>/64                                    66.2 us         66.2 us        10594 items_per_second=12.631M/s size=149.457k
+node16_random_add<unodb::db>/64                                    66.1 us         66.0 us        10594 items_per_second=12.6654M/s size=149.457k
+node16_random_add<unodb::db>/64                                    66.0 us         66.0 us        10594 items_per_second=12.669M/s size=149.457k
+node16_random_add<unodb::db>/64                                    66.1 us         66.0 us        10594 items_per_second=12.6574M/s size=149.457k
+node16_random_add<unodb::db>/64                                    66.1 us         66.0 us        10594 items_per_second=12.6606M/s size=149.457k
+node16_random_add<unodb::db>/64                                    66.1 us         66.0 us        10594 items_per_second=12.6652M/s size=149.457k
+node16_random_add<unodb::db>/64                                    66.2 us         66.1 us        10594 items_per_second=12.6439M/s size=149.457k
+node16_random_add<unodb::db>/64_mean                               66.1 us         66.1 us            9 items_per_second=12.6548M/s size=149.457k
+node16_random_add<unodb::db>/64_median                             66.1 us         66.0 us            9 items_per_second=12.6574M/s size=149.457k
+node16_random_add<unodb::db>/64_stddev                            0.064 us        0.064 us            9 items_per_second=12.2036k/s size=0
+node16_random_add<unodb::db>/512                                    577 us          577 us         1213 items_per_second=11.7076M/s size=1.17603M
+node16_random_add<unodb::db>/512                                    577 us          577 us         1213 items_per_second=11.7005M/s size=1.17603M
+node16_random_add<unodb::db>/512                                    577 us          577 us         1213 items_per_second=11.7077M/s size=1.17603M
+node16_random_add<unodb::db>/512                                    578 us          577 us         1213 items_per_second=11.6978M/s size=1.17603M
+node16_random_add<unodb::db>/512                                    577 us          577 us         1213 items_per_second=11.7091M/s size=1.17603M
+node16_random_add<unodb::db>/512                                    577 us          577 us         1213 items_per_second=11.7106M/s size=1.17603M
+node16_random_add<unodb::db>/512                                    577 us          577 us         1213 items_per_second=11.7064M/s size=1.17603M
+node16_random_add<unodb::db>/512                                    577 us          577 us         1213 items_per_second=11.7103M/s size=1.17603M
+node16_random_add<unodb::db>/512                                    577 us          577 us         1213 items_per_second=11.7006M/s size=1.17603M
+node16_random_add<unodb::db>/512_mean                               577 us          577 us            9 items_per_second=11.7056M/s size=1.17603M
+node16_random_add<unodb::db>/512_median                             577 us          577 us            9 items_per_second=11.7076M/s size=1.17603M
+node16_random_add<unodb::db>/512_stddev                           0.235 us        0.234 us            9 items_per_second=4.75285k/s size=0
+node16_random_add<unodb::db>/4096                                  6533 us         6531 us          107 items_per_second=8.27765M/s size=9.41214M
+node16_random_add<unodb::db>/4096                                  6538 us         6537 us          107 items_per_second=8.2711M/s size=9.41214M
+node16_random_add<unodb::db>/4096                                  6529 us         6528 us          107 items_per_second=8.28222M/s size=9.41214M
+node16_random_add<unodb::db>/4096                                  6531 us         6529 us          107 items_per_second=8.28016M/s size=9.41214M
+node16_random_add<unodb::db>/4096                                  6538 us         6536 us          107 items_per_second=8.27135M/s size=9.41214M
+node16_random_add<unodb::db>/4096                                  6541 us         6540 us          107 items_per_second=8.26698M/s size=9.41214M
+node16_random_add<unodb::db>/4096                                  6537 us         6536 us          107 items_per_second=8.27237M/s size=9.41214M
+node16_random_add<unodb::db>/4096                                  6532 us         6530 us          107 items_per_second=8.27893M/s size=9.41214M
+node16_random_add<unodb::db>/4096                                  6537 us         6536 us          107 items_per_second=8.27205M/s size=9.41214M
+node16_random_add<unodb::db>/4096_mean                             6535 us         6534 us            9 items_per_second=8.27476M/s size=9.41214M
+node16_random_add<unodb::db>/4096_median                           6537 us         6536 us            9 items_per_second=8.27237M/s size=9.41214M
+node16_random_add<unodb::db>/4096_stddev                           3.96 us         4.04 us            9 items_per_second=5.11296k/s size=0
+node16_random_add<unodb::db>/16383                                35292 us        35290 us           19 items_per_second=6.12785M/s size=37.6469M
+node16_random_add<unodb::db>/16383                                36180 us        36177 us           19 items_per_second=5.97747M/s size=37.6469M
+node16_random_add<unodb::db>/16383                                35506 us        35504 us           19 items_per_second=6.09086M/s size=37.6469M
+node16_random_add<unodb::db>/16383                                36058 us        36057 us           19 items_per_second=5.99748M/s size=37.6469M
+node16_random_add<unodb::db>/16383                                35209 us        35207 us           19 items_per_second=6.14216M/s size=37.6469M
+node16_random_add<unodb::db>/16383                                36694 us        36691 us           19 items_per_second=5.89379M/s size=37.6469M
+node16_random_add<unodb::db>/16383                                36227 us        36223 us           19 items_per_second=5.96991M/s size=37.6469M
+node16_random_add<unodb::db>/16383                                35692 us        35689 us           19 items_per_second=6.05923M/s size=37.6469M
+node16_random_add<unodb::db>/16383                                36605 us        36603 us           19 items_per_second=5.90788M/s size=37.6469M
+node16_random_add<unodb::db>/16383_mean                           35940 us        35938 us            9 items_per_second=6.01852M/s size=37.6469M
+node16_random_add<unodb::db>/16383_median                         36058 us        36057 us            9 items_per_second=5.99748M/s size=37.6469M
+node16_random_add<unodb::db>/16383_stddev                           544 us          544 us            9 items_per_second=91.1176k/s size=0
+minimal_node16_tree_full_scan<unodb::db>/10                        1.81 us         1.81 us       386883 items_per_second=27.6171M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::db>/10                        1.81 us         1.81 us       386883 items_per_second=27.6048M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::db>/10                        1.81 us         1.81 us       386883 items_per_second=27.6465M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::db>/10                        1.81 us         1.81 us       386883 items_per_second=27.654M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::db>/10                        1.81 us         1.81 us       386883 items_per_second=27.6586M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::db>/10                        1.81 us         1.81 us       386883 items_per_second=27.5939M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::db>/10                        1.81 us         1.81 us       386883 items_per_second=27.6626M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::db>/10                        1.81 us         1.81 us       386883 items_per_second=27.6694M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::db>/10                        1.81 us         1.81 us       386883 items_per_second=27.6689M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::db>/10_mean                   1.81 us         1.81 us            9 items_per_second=27.6418M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::db>/10_median                 1.81 us         1.81 us            9 items_per_second=27.654M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::db>/10_stddev                0.002 us        0.002 us            9 items_per_second=28.8274k/s size=0
+minimal_node16_tree_full_scan<unodb::db>/64                        14.0 us         14.0 us        49846 items_per_second=22.7966M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::db>/64                        14.0 us         14.0 us        49846 items_per_second=22.792M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::db>/64                        14.0 us         14.0 us        49846 items_per_second=22.7931M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::db>/64                        14.1 us         14.1 us        49846 items_per_second=22.7614M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::db>/64                        14.1 us         14.1 us        49846 items_per_second=22.7452M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::db>/64                        14.0 us         14.0 us        49846 items_per_second=22.8055M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::db>/64                        14.0 us         14.0 us        49846 items_per_second=22.8247M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::db>/64                        14.0 us         14.0 us        49846 items_per_second=22.8132M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::db>/64                        14.0 us         14.0 us        49846 items_per_second=22.8294M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::db>/64_mean                   14.0 us         14.0 us            9 items_per_second=22.7957M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::db>/64_median                 14.0 us         14.0 us            9 items_per_second=22.7966M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::db>/64_stddev                0.017 us        0.017 us            9 items_per_second=27.6706k/s size=0
+minimal_node16_tree_full_scan<unodb::db>/512                        132 us          132 us         5297 items_per_second=19.371M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::db>/512                        132 us          132 us         5297 items_per_second=19.3729M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::db>/512                        132 us          132 us         5297 items_per_second=19.3706M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::db>/512                        132 us          132 us         5297 items_per_second=19.3674M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::db>/512                        132 us          132 us         5297 items_per_second=19.3697M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::db>/512                        132 us          132 us         5297 items_per_second=19.3778M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::db>/512                        132 us          132 us         5297 items_per_second=19.3802M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::db>/512                        132 us          132 us         5297 items_per_second=19.3538M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::db>/512                        132 us          132 us         5297 items_per_second=19.3636M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::db>/512_mean                   132 us          132 us            9 items_per_second=19.3697M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::db>/512_median                 132 us          132 us            9 items_per_second=19.3706M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::db>/512_stddev               0.053 us        0.053 us            9 items_per_second=7.77857k/s size=0
+minimal_node16_tree_full_scan<unodb::db>/4096                      1369 us         1369 us          511 items_per_second=14.9649M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::db>/4096                      1370 us         1370 us          511 items_per_second=14.9489M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::db>/4096                      1369 us         1369 us          511 items_per_second=14.9581M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::db>/4096                      1368 us         1368 us          511 items_per_second=14.9656M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::db>/4096                      1370 us         1370 us          511 items_per_second=14.9537M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::db>/4096                      1369 us         1369 us          511 items_per_second=14.9599M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::db>/4096                      1368 us         1368 us          511 items_per_second=14.9664M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::db>/4096                      1370 us         1370 us          511 items_per_second=14.9507M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::db>/4096                      1370 us         1370 us          511 items_per_second=14.9524M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::db>/4096_mean                 1369 us         1369 us            9 items_per_second=14.9578M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::db>/4096_median               1369 us         1369 us            9 items_per_second=14.9581M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::db>/4096_stddev              0.619 us        0.619 us            9 items_per_second=6.76037k/s size=0
+minimal_node16_tree_full_scan<unodb::db>/16383                     6651 us         6651 us          106 items_per_second=12.3168M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::db>/16383                     6629 us         6629 us          106 items_per_second=12.3578M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::db>/16383                     6625 us         6625 us          106 items_per_second=12.3653M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::db>/16383                     6625 us         6625 us          106 items_per_second=12.3646M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::db>/16383                     6625 us         6625 us          106 items_per_second=12.3653M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::db>/16383                     6624 us         6624 us          106 items_per_second=12.3666M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::db>/16383                     6637 us         6637 us          106 items_per_second=12.3421M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::db>/16383                     6626 us         6626 us          106 items_per_second=12.3627M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::db>/16383                     6625 us         6625 us          106 items_per_second=12.3651M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::db>/16383_mean                6629 us         6629 us            9 items_per_second=12.3562M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::db>/16383_median              6625 us         6625 us            9 items_per_second=12.3646M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::db>/16383_stddev              8.92 us         8.96 us            9 items_per_second=16.6618k/s size=0
+minimal_node16_tree_random_gets<unodb::db>/10                     0.515 us        0.517 us      1354770 items_per_second=1.93562M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::db>/10                     0.516 us        0.517 us      1354770 items_per_second=1.93322M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::db>/10                     0.516 us        0.518 us      1354770 items_per_second=1.93208M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::db>/10                     0.516 us        0.518 us      1354770 items_per_second=1.93155M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::db>/10                     0.516 us        0.517 us      1354770 items_per_second=1.93312M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::db>/10                     0.515 us        0.517 us      1354770 items_per_second=1.93548M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::db>/10                     0.513 us        0.514 us      1354770 items_per_second=1.94458M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::db>/10                     0.511 us        0.512 us      1354770 items_per_second=1.95349M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::db>/10                     0.511 us        0.513 us      1354770 items_per_second=1.95119M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::db>/10_mean                0.514 us        0.516 us            9 items_per_second=1.93893M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::db>/10_median              0.515 us        0.517 us            9 items_per_second=1.93548M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::db>/10_stddev              0.002 us        0.002 us            9 items_per_second=8.55023k/s size=0
+minimal_node16_tree_random_gets<unodb::db>/64                     0.523 us        0.525 us      1331677 items_per_second=1.90387M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::db>/64                     0.524 us        0.526 us      1331677 items_per_second=1.90279M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::db>/64                     0.523 us        0.525 us      1331677 items_per_second=1.9055M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::db>/64                     0.524 us        0.525 us      1331677 items_per_second=1.90434M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::db>/64                     0.524 us        0.525 us      1331677 items_per_second=1.9042M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::db>/64                     0.524 us        0.525 us      1331677 items_per_second=1.90447M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::db>/64                     0.523 us        0.525 us      1331677 items_per_second=1.90455M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::db>/64                     0.524 us        0.526 us      1331677 items_per_second=1.9019M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::db>/64                     0.524 us        0.525 us      1331677 items_per_second=1.90307M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::db>/64_mean                0.524 us        0.525 us            9 items_per_second=1.90385M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::db>/64_median              0.524 us        0.525 us            9 items_per_second=1.9042M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::db>/64_stddev              0.000 us        0.000 us            9 items_per_second=1090.75/s size=0
+minimal_node16_tree_random_gets<unodb::db>/512                    0.537 us        0.539 us      1298950 items_per_second=1.8553M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::db>/512                    0.538 us        0.539 us      1298950 items_per_second=1.8544M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::db>/512                    0.537 us        0.539 us      1298950 items_per_second=1.85634M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::db>/512                    0.538 us        0.539 us      1298950 items_per_second=1.85448M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::db>/512                    0.537 us        0.538 us      1298950 items_per_second=1.85791M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::db>/512                    0.537 us        0.539 us      1298950 items_per_second=1.85639M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::db>/512                    0.537 us        0.539 us      1298950 items_per_second=1.85584M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::db>/512                    0.538 us        0.539 us      1298950 items_per_second=1.85446M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::db>/512                    0.538 us        0.539 us      1298950 items_per_second=1.85465M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::db>/512_mean               0.537 us        0.539 us            9 items_per_second=1.85553M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::db>/512_median             0.537 us        0.539 us            9 items_per_second=1.8553M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::db>/512_stddev             0.000 us        0.000 us            9 items_per_second=1.19997k/s size=0
+minimal_node16_tree_random_gets<unodb::db>/4096                   0.576 us        0.578 us      1209157 items_per_second=1.72871M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::db>/4096                   0.576 us        0.578 us      1209157 items_per_second=1.73009M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::db>/4096                   0.576 us        0.578 us      1209157 items_per_second=1.72938M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::db>/4096                   0.577 us        0.579 us      1209157 items_per_second=1.72626M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::db>/4096                   0.577 us        0.579 us      1209157 items_per_second=1.72704M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::db>/4096                   0.576 us        0.578 us      1209157 items_per_second=1.729M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::db>/4096                   0.576 us        0.578 us      1209157 items_per_second=1.72899M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::db>/4096                   0.577 us        0.579 us      1209157 items_per_second=1.72714M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::db>/4096                   0.576 us        0.578 us      1209157 items_per_second=1.72865M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::db>/4096_mean              0.577 us        0.579 us            9 items_per_second=1.72836M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::db>/4096_median            0.576 us        0.578 us            9 items_per_second=1.72871M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::db>/4096_stddev            0.000 us        0.000 us            9 items_per_second=1.25982k/s size=0
+minimal_node16_tree_random_gets<unodb::db>/16383                  0.637 us        0.644 us      1074601 items_per_second=1.55258M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::db>/16383                  0.637 us        0.644 us      1074601 items_per_second=1.55203M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::db>/16383                  0.636 us        0.644 us      1074601 items_per_second=1.55291M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::db>/16383                  0.639 us        0.647 us      1074601 items_per_second=1.54678M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::db>/16383                  0.637 us        0.644 us      1074601 items_per_second=1.55249M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::db>/16383                  0.637 us        0.644 us      1074601 items_per_second=1.55185M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::db>/16383                  0.641 us        0.649 us      1074601 items_per_second=1.53998M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::db>/16383                  0.641 us        0.649 us      1074601 items_per_second=1.54083M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::db>/16383                  0.641 us        0.649 us      1074601 items_per_second=1.54001M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::db>/16383_mean             0.638 us        0.646 us            9 items_per_second=1.54772M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::db>/16383_median           0.637 us        0.644 us            9 items_per_second=1.55185M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::db>/16383_stddev           0.002 us        0.002 us            9 items_per_second=5.8797k/s size=0
+full_node16_tree_full_scan<unodb::db>/64                          0.886 us        0.886 us       786578 items_per_second=72.2302M/s size=7.9541k
+full_node16_tree_full_scan<unodb::db>/64                          0.887 us        0.887 us       786578 items_per_second=72.1701M/s size=7.9541k
+full_node16_tree_full_scan<unodb::db>/64                          0.886 us        0.886 us       786578 items_per_second=72.2042M/s size=7.9541k
+full_node16_tree_full_scan<unodb::db>/64                          0.886 us        0.886 us       786578 items_per_second=72.2187M/s size=7.9541k
+full_node16_tree_full_scan<unodb::db>/64                          0.886 us        0.886 us       786578 items_per_second=72.2515M/s size=7.9541k
+full_node16_tree_full_scan<unodb::db>/64                          0.887 us        0.887 us       786578 items_per_second=72.1612M/s size=7.9541k
+full_node16_tree_full_scan<unodb::db>/64                          0.887 us        0.887 us       786578 items_per_second=72.1619M/s size=7.9541k
+full_node16_tree_full_scan<unodb::db>/64                          0.888 us        0.888 us       786578 items_per_second=72.0664M/s size=7.9541k
+full_node16_tree_full_scan<unodb::db>/64                          0.886 us        0.886 us       786578 items_per_second=72.2149M/s size=7.9541k
+full_node16_tree_full_scan<unodb::db>/64_mean                     0.887 us        0.887 us            9 items_per_second=72.1866M/s size=7.9541k
+full_node16_tree_full_scan<unodb::db>/64_median                   0.886 us        0.886 us            9 items_per_second=72.2042M/s size=7.9541k
+full_node16_tree_full_scan<unodb::db>/64_stddev                   0.001 us        0.001 us            9 items_per_second=55.0321k/s size=0
+full_node16_tree_full_scan<unodb::db>/512                          10.7 us         10.7 us        65339 items_per_second=47.7999M/s size=61.9697k
+full_node16_tree_full_scan<unodb::db>/512                          10.7 us         10.7 us        65339 items_per_second=47.7948M/s size=61.9697k
+full_node16_tree_full_scan<unodb::db>/512                          10.7 us         10.7 us        65339 items_per_second=47.7286M/s size=61.9697k
+full_node16_tree_full_scan<unodb::db>/512                          10.7 us         10.7 us        65339 items_per_second=47.7486M/s size=61.9697k
+full_node16_tree_full_scan<unodb::db>/512                          10.7 us         10.7 us        65339 items_per_second=47.6949M/s size=61.9697k
+full_node16_tree_full_scan<unodb::db>/512                          10.7 us         10.7 us        65339 items_per_second=47.7332M/s size=61.9697k
+full_node16_tree_full_scan<unodb::db>/512                          10.7 us         10.7 us        65339 items_per_second=47.7022M/s size=61.9697k
+full_node16_tree_full_scan<unodb::db>/512                          10.7 us         10.7 us        65339 items_per_second=47.7781M/s size=61.9697k
+full_node16_tree_full_scan<unodb::db>/512                          10.7 us         10.7 us        65339 items_per_second=47.7032M/s size=61.9697k
+full_node16_tree_full_scan<unodb::db>/512_mean                     10.7 us         10.7 us            9 items_per_second=47.7426M/s size=61.9697k
+full_node16_tree_full_scan<unodb::db>/512_median                   10.7 us         10.7 us            9 items_per_second=47.7332M/s size=61.9697k
+full_node16_tree_full_scan<unodb::db>/512_stddev                  0.009 us        0.009 us            9 items_per_second=40.3905k/s size=0
+full_node16_tree_full_scan<unodb::db>/4096                          117 us          117 us         5996 items_per_second=35.0496M/s size=494.813k
+full_node16_tree_full_scan<unodb::db>/4096                          117 us          117 us         5996 items_per_second=35.0577M/s size=494.813k
+full_node16_tree_full_scan<unodb::db>/4096                          117 us          117 us         5996 items_per_second=35.0898M/s size=494.813k
+full_node16_tree_full_scan<unodb::db>/4096                          117 us          117 us         5996 items_per_second=35.0612M/s size=494.813k
+full_node16_tree_full_scan<unodb::db>/4096                          117 us          117 us         5996 items_per_second=35.0511M/s size=494.813k
+full_node16_tree_full_scan<unodb::db>/4096                          117 us          117 us         5996 items_per_second=35.0726M/s size=494.813k
+full_node16_tree_full_scan<unodb::db>/4096                          117 us          117 us         5996 items_per_second=35.0927M/s size=494.813k
+full_node16_tree_full_scan<unodb::db>/4096                          117 us          117 us         5996 items_per_second=35.1009M/s size=494.813k
+full_node16_tree_full_scan<unodb::db>/4096                          117 us          117 us         5996 items_per_second=35.1047M/s size=494.813k
+full_node16_tree_full_scan<unodb::db>/4096_mean                     117 us          117 us            9 items_per_second=35.0756M/s size=494.813k
+full_node16_tree_full_scan<unodb::db>/4096_median                   117 us          117 us            9 items_per_second=35.0726M/s size=494.813k
+full_node16_tree_full_scan<unodb::db>/4096_stddev                 0.073 us        0.073 us            9 items_per_second=21.7869k/s size=0
+full_node16_tree_full_scan<unodb::db>/32768                         945 us          945 us          740 items_per_second=34.683M/s size=3.86476M
+full_node16_tree_full_scan<unodb::db>/32768                         945 us          945 us          740 items_per_second=34.6775M/s size=3.86476M
+full_node16_tree_full_scan<unodb::db>/32768                         945 us          945 us          740 items_per_second=34.6832M/s size=3.86476M
+full_node16_tree_full_scan<unodb::db>/32768                         945 us          945 us          740 items_per_second=34.677M/s size=3.86476M
+full_node16_tree_full_scan<unodb::db>/32768                         945 us          945 us          740 items_per_second=34.6818M/s size=3.86476M
+full_node16_tree_full_scan<unodb::db>/32768                         947 us          947 us          740 items_per_second=34.6197M/s size=3.86476M
+full_node16_tree_full_scan<unodb::db>/32768                         945 us          945 us          740 items_per_second=34.6811M/s size=3.86476M
+full_node16_tree_full_scan<unodb::db>/32768                         945 us          945 us          740 items_per_second=34.6827M/s size=3.86476M
+full_node16_tree_full_scan<unodb::db>/32768                         947 us          947 us          740 items_per_second=34.5873M/s size=3.86476M
+full_node16_tree_full_scan<unodb::db>/32768_mean                    945 us          945 us            9 items_per_second=34.6637M/s size=3.86476M
+full_node16_tree_full_scan<unodb::db>/32768_median                  945 us          945 us            9 items_per_second=34.6811M/s size=3.86476M
+full_node16_tree_full_scan<unodb::db>/32768_stddev                0.961 us        0.960 us            9 items_per_second=35.1421k/s size=0
+full_node16_tree_full_scan<unodb::db>/246000                       9860 us         9860 us           71 items_per_second=24.9498M/s size=29.0128M
+full_node16_tree_full_scan<unodb::db>/246000                       9855 us         9855 us           71 items_per_second=24.9617M/s size=29.0128M
+full_node16_tree_full_scan<unodb::db>/246000                       9856 us         9856 us           71 items_per_second=24.9594M/s size=29.0128M
+full_node16_tree_full_scan<unodb::db>/246000                       9886 us         9886 us           71 items_per_second=24.8828M/s size=29.0128M
+full_node16_tree_full_scan<unodb::db>/246000                       9857 us         9857 us           71 items_per_second=24.9579M/s size=29.0128M
+full_node16_tree_full_scan<unodb::db>/246000                       9856 us         9856 us           71 items_per_second=24.9595M/s size=29.0128M
+full_node16_tree_full_scan<unodb::db>/246000                       9861 us         9861 us           71 items_per_second=24.9468M/s size=29.0128M
+full_node16_tree_full_scan<unodb::db>/246000                       9879 us         9879 us           71 items_per_second=24.9012M/s size=29.0128M
+full_node16_tree_full_scan<unodb::db>/246000                       9854 us         9855 us           71 items_per_second=24.9631M/s size=29.0128M
+full_node16_tree_full_scan<unodb::db>/246000_mean                  9863 us         9863 us            9 items_per_second=24.9425M/s size=29.0128M
+full_node16_tree_full_scan<unodb::db>/246000_median                9857 us         9857 us            9 items_per_second=24.9579M/s size=29.0128M
+full_node16_tree_full_scan<unodb::db>/246000_stddev                11.7 us         11.7 us            9 items_per_second=29.4817k/s size=0
+full_node16_tree_random_gets<unodb::db>/64                         31.4 us         31.5 us        22232 items_per_second=2.03187M/s size=7.9541k
+full_node16_tree_random_gets<unodb::db>/64                         31.4 us         31.5 us        22232 items_per_second=2.03382M/s size=7.9541k
+full_node16_tree_random_gets<unodb::db>/64                         31.4 us         31.5 us        22232 items_per_second=2.03231M/s size=7.9541k
+full_node16_tree_random_gets<unodb::db>/64                         31.4 us         31.5 us        22232 items_per_second=2.03381M/s size=7.9541k
+full_node16_tree_random_gets<unodb::db>/64                         31.4 us         31.5 us        22232 items_per_second=2.03253M/s size=7.9541k
+full_node16_tree_random_gets<unodb::db>/64                         31.4 us         31.5 us        22232 items_per_second=2.03313M/s size=7.9541k
+full_node16_tree_random_gets<unodb::db>/64                         31.4 us         31.5 us        22232 items_per_second=2.03258M/s size=7.9541k
+full_node16_tree_random_gets<unodb::db>/64                         31.4 us         31.5 us        22232 items_per_second=2.03277M/s size=7.9541k
+full_node16_tree_random_gets<unodb::db>/64                         31.4 us         31.5 us        22232 items_per_second=2.03345M/s size=7.9541k
+full_node16_tree_random_gets<unodb::db>/64_mean                    31.4 us         31.5 us            9 items_per_second=2.03292M/s size=7.9541k
+full_node16_tree_random_gets<unodb::db>/64_median                  31.4 us         31.5 us            9 items_per_second=2.03277M/s size=7.9541k
+full_node16_tree_random_gets<unodb::db>/64_stddev                 0.010 us        0.011 us            9 items_per_second=680.514/s size=0
+full_node16_tree_random_gets<unodb::db>/512                         258 us          258 us         2710 items_per_second=1.98247M/s size=61.9697k
+full_node16_tree_random_gets<unodb::db>/512                         258 us          259 us         2710 items_per_second=1.97829M/s size=61.9697k
+full_node16_tree_random_gets<unodb::db>/512                         258 us          259 us         2710 items_per_second=1.98025M/s size=61.9697k
+full_node16_tree_random_gets<unodb::db>/512                         258 us          259 us         2710 items_per_second=1.98035M/s size=61.9697k
+full_node16_tree_random_gets<unodb::db>/512                         258 us          259 us         2710 items_per_second=1.97909M/s size=61.9697k
+full_node16_tree_random_gets<unodb::db>/512                         258 us          258 us         2710 items_per_second=1.9819M/s size=61.9697k
+full_node16_tree_random_gets<unodb::db>/512                         258 us          258 us         2710 items_per_second=1.98299M/s size=61.9697k
+full_node16_tree_random_gets<unodb::db>/512                         258 us          258 us         2710 items_per_second=1.9807M/s size=61.9697k
+full_node16_tree_random_gets<unodb::db>/512                         258 us          258 us         2710 items_per_second=1.98089M/s size=61.9697k
+full_node16_tree_random_gets<unodb::db>/512_mean                    258 us          258 us            9 items_per_second=1.98077M/s size=61.9697k
+full_node16_tree_random_gets<unodb::db>/512_median                  258 us          258 us            9 items_per_second=1.9807M/s size=61.9697k
+full_node16_tree_random_gets<unodb::db>/512_stddev                0.201 us        0.198 us            9 items_per_second=1.52056k/s size=0
+full_node16_tree_random_gets<unodb::db>/4096                       2124 us         2130 us          327 items_per_second=1.92275M/s size=494.813k
+full_node16_tree_random_gets<unodb::db>/4096                       2124 us         2130 us          327 items_per_second=1.92285M/s size=494.813k
+full_node16_tree_random_gets<unodb::db>/4096                       2124 us         2130 us          327 items_per_second=1.92296M/s size=494.813k
+full_node16_tree_random_gets<unodb::db>/4096                       2126 us         2132 us          327 items_per_second=1.92135M/s size=494.813k
+full_node16_tree_random_gets<unodb::db>/4096                       2125 us         2131 us          327 items_per_second=1.92244M/s size=494.813k
+full_node16_tree_random_gets<unodb::db>/4096                       2125 us         2130 us          327 items_per_second=1.92267M/s size=494.813k
+full_node16_tree_random_gets<unodb::db>/4096                       2124 us         2130 us          327 items_per_second=1.92275M/s size=494.813k
+full_node16_tree_random_gets<unodb::db>/4096                       2125 us         2131 us          327 items_per_second=1.92234M/s size=494.813k
+full_node16_tree_random_gets<unodb::db>/4096                       2125 us         2130 us          327 items_per_second=1.9227M/s size=494.813k
+full_node16_tree_random_gets<unodb::db>/4096_mean                  2125 us         2131 us            9 items_per_second=1.92253M/s size=494.813k
+full_node16_tree_random_gets<unodb::db>/4096_median                2125 us         2130 us            9 items_per_second=1.9227M/s size=494.813k
+full_node16_tree_random_gets<unodb::db>/4096_stddev               0.473 us        0.537 us            9 items_per_second=484.548/s size=0
+full_node16_tree_random_gets<unodb::db>/24600                     13063 us        13098 us           54 items_per_second=1.87818M/s size=2.90157M
+full_node16_tree_random_gets<unodb::db>/24600                     13053 us        13085 us           54 items_per_second=1.88005M/s size=2.90157M
+full_node16_tree_random_gets<unodb::db>/24600                     13053 us        13086 us           54 items_per_second=1.87988M/s size=2.90157M
+full_node16_tree_random_gets<unodb::db>/24600                     13042 us        13074 us           54 items_per_second=1.88164M/s size=2.90157M
+full_node16_tree_random_gets<unodb::db>/24600                     13053 us        13085 us           54 items_per_second=1.87998M/s size=2.90157M
+full_node16_tree_random_gets<unodb::db>/24600                     13050 us        13082 us           54 items_per_second=1.88047M/s size=2.90157M
+full_node16_tree_random_gets<unodb::db>/24600                     13049 us        13081 us           54 items_per_second=1.88055M/s size=2.90157M
+full_node16_tree_random_gets<unodb::db>/24600                     13049 us        13080 us           54 items_per_second=1.88079M/s size=2.90157M
+full_node16_tree_random_gets<unodb::db>/24600                     13039 us        13070 us           54 items_per_second=1.88223M/s size=2.90157M
+full_node16_tree_random_gets<unodb::db>/24600_mean                13050 us        13082 us            9 items_per_second=1.88042M/s size=2.90157M
+full_node16_tree_random_gets<unodb::db>/24600_median              13050 us        13082 us            9 items_per_second=1.88047M/s size=2.90157M
+full_node16_tree_random_gets<unodb::db>/24600_stddev               7.02 us         7.99 us            9 items_per_second=1.14815k/s size=0
+full_node16_tree_sequential_delete<unodb::db>/64                   3.38 us         3.37 us       206841 items_per_second=13.0374M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::db>/64                   3.37 us         3.37 us       206841 items_per_second=13.0553M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::db>/64                   3.38 us         3.38 us       206841 items_per_second=13.0262M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::db>/64                   3.41 us         3.40 us       206841 items_per_second=12.9326M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::db>/64                   3.41 us         3.40 us       206841 items_per_second=12.9313M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::db>/64                   3.42 us         3.42 us       206841 items_per_second=12.8649M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::db>/64                   3.42 us         3.42 us       206841 items_per_second=12.8663M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::db>/64                   3.40 us         3.40 us       206841 items_per_second=12.9299M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::db>/64                   3.42 us         3.42 us       206841 items_per_second=12.8499M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::db>/64_mean              3.40 us         3.40 us            9 items_per_second=12.9438M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::db>/64_median            3.41 us         3.40 us            9 items_per_second=12.9313M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::db>/64_stddev           0.021 us        0.021 us            9 items_per_second=78.6702k/s size=0
+full_node16_tree_sequential_delete<unodb::db>/512                  7.96 us         7.91 us        88516 items_per_second=13.8991M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::db>/512                  7.95 us         7.91 us        88516 items_per_second=13.9128M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::db>/512                  7.95 us         7.91 us        88516 items_per_second=13.9118M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::db>/512                  8.06 us         8.01 us        88516 items_per_second=13.7337M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::db>/512                  8.06 us         8.01 us        88516 items_per_second=13.7402M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::db>/512                  7.99 us         7.95 us        88516 items_per_second=13.8365M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::db>/512                  8.00 us         7.96 us        88516 items_per_second=13.8255M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::db>/512                  8.00 us         7.96 us        88516 items_per_second=13.8273M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::db>/512                  8.00 us         7.96 us        88516 items_per_second=13.8253M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::db>/512_mean             8.00 us         7.95 us            9 items_per_second=13.8347M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::db>/512_median           8.00 us         7.96 us            9 items_per_second=13.8273M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::db>/512_stddev          0.039 us        0.038 us            9 items_per_second=66.655k/s size=0
+full_node16_tree_sequential_delete<unodb::db>/4096                 21.2 us         21.0 us        33291 items_per_second=13.0891M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::db>/4096                 21.2 us         21.0 us        33291 items_per_second=13.0807M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::db>/4096                 21.2 us         21.1 us        33291 items_per_second=13.0597M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::db>/4096                 21.3 us         21.1 us        33291 items_per_second=13.0196M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::db>/4096                 21.2 us         21.1 us        33291 items_per_second=13.029M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::db>/4096                 21.1 us         20.9 us        33291 items_per_second=13.1451M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::db>/4096                 21.1 us         20.9 us        33291 items_per_second=13.1429M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::db>/4096                 21.2 us         21.0 us        33291 items_per_second=13.0871M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::db>/4096                 21.2 us         21.0 us        33291 items_per_second=13.0752M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::db>/4096_mean            21.2 us         21.0 us            9 items_per_second=13.0809M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::db>/4096_median          21.2 us         21.0 us            9 items_per_second=13.0807M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::db>/4096_stddev         0.060 us        0.070 us            9 items_per_second=43.2907k/s size=0
+full_node16_tree_sequential_delete<unodb::db>/32768                 102 us          102 us         6887 items_per_second=13.5333M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::db>/32768                 102 us          101 us         6887 items_per_second=13.5468M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::db>/32768                 102 us          102 us         6887 items_per_second=13.503M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::db>/32768                 102 us          101 us         6887 items_per_second=13.5562M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::db>/32768                 102 us          101 us         6887 items_per_second=13.5576M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::db>/32768                 102 us          102 us         6887 items_per_second=13.5378M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::db>/32768                 102 us          102 us         6887 items_per_second=13.5353M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::db>/32768                 102 us          101 us         6887 items_per_second=13.5632M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::db>/32768                 102 us          101 us         6887 items_per_second=13.5602M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::db>/32768_mean            102 us          102 us            9 items_per_second=13.5437M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::db>/32768_median          102 us          101 us            9 items_per_second=13.5468M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::db>/32768_stddev        0.138 us        0.142 us            9 items_per_second=18.9769k/s size=0
+full_node16_tree_sequential_delete<unodb::db>/246000                521 us          520 us         1350 items_per_second=10.5859M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::db>/246000                521 us          520 us         1350 items_per_second=10.5865M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::db>/246000                520 us          518 us         1350 items_per_second=10.6212M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::db>/246000                517 us          515 us         1350 items_per_second=10.6724M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::db>/246000                517 us          515 us         1350 items_per_second=10.6697M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::db>/246000                519 us          517 us         1350 items_per_second=10.6462M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::db>/246000                518 us          516 us         1350 items_per_second=10.6551M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::db>/246000                515 us          513 us         1350 items_per_second=10.7168M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::db>/246000                515 us          513 us         1350 items_per_second=10.7168M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::db>/246000_mean           518 us          516 us            9 items_per_second=10.6523M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::db>/246000_median         518 us          516 us            9 items_per_second=10.6551M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::db>/246000_stddev        2.36 us         2.35 us            9 items_per_second=48.4474k/s size=0
+full_node16_tree_random_delete<unodb::db>/64                       3.28 us         3.27 us       213758 items_per_second=13.4362M/s size=7.9541k
+full_node16_tree_random_delete<unodb::db>/64                       3.28 us         3.27 us       213758 items_per_second=13.4395M/s size=7.9541k
+full_node16_tree_random_delete<unodb::db>/64                       3.28 us         3.27 us       213758 items_per_second=13.4524M/s size=7.9541k
+full_node16_tree_random_delete<unodb::db>/64                       3.26 us         3.26 us       213758 items_per_second=13.5118M/s size=7.9541k
+full_node16_tree_random_delete<unodb::db>/64                       3.26 us         3.26 us       213758 items_per_second=13.501M/s size=7.9541k
+full_node16_tree_random_delete<unodb::db>/64                       3.28 us         3.27 us       213758 items_per_second=13.4454M/s size=7.9541k
+full_node16_tree_random_delete<unodb::db>/64                       3.28 us         3.28 us       213758 items_per_second=13.4338M/s size=7.9541k
+full_node16_tree_random_delete<unodb::db>/64                       3.29 us         3.28 us       213758 items_per_second=13.4028M/s size=7.9541k
+full_node16_tree_random_delete<unodb::db>/64                       3.28 us         3.27 us       213758 items_per_second=13.4401M/s size=7.9541k
+full_node16_tree_random_delete<unodb::db>/64_mean                  3.28 us         3.27 us            9 items_per_second=13.4514M/s size=7.9541k
+full_node16_tree_random_delete<unodb::db>/64_median                3.28 us         3.27 us            9 items_per_second=13.4401M/s size=7.9541k
+full_node16_tree_random_delete<unodb::db>/64_stddev               0.009 us        0.008 us            9 items_per_second=34.1016k/s size=0
+full_node16_tree_random_delete<unodb::db>/512                      7.85 us         7.80 us        89743 items_per_second=14.1078M/s size=61.9697k
+full_node16_tree_random_delete<unodb::db>/512                      7.84 us         7.79 us        89743 items_per_second=14.1134M/s size=61.9697k
+full_node16_tree_random_delete<unodb::db>/512                      7.85 us         7.80 us        89743 items_per_second=14.0978M/s size=61.9697k
+full_node16_tree_random_delete<unodb::db>/512                      7.86 us         7.81 us        89743 items_per_second=14.0853M/s size=61.9697k
+full_node16_tree_random_delete<unodb::db>/512                      7.86 us         7.81 us        89743 items_per_second=14.0872M/s size=61.9697k
+full_node16_tree_random_delete<unodb::db>/512                      7.85 us         7.80 us        89743 items_per_second=14.0942M/s size=61.9697k
+full_node16_tree_random_delete<unodb::db>/512                      7.85 us         7.80 us        89743 items_per_second=14.0959M/s size=61.9697k
+full_node16_tree_random_delete<unodb::db>/512                      7.85 us         7.80 us        89743 items_per_second=14.0992M/s size=61.9697k
+full_node16_tree_random_delete<unodb::db>/512                      7.85 us         7.80 us        89743 items_per_second=14.1027M/s size=61.9697k
+full_node16_tree_random_delete<unodb::db>/512_mean                 7.85 us         7.80 us            9 items_per_second=14.0982M/s size=61.9697k
+full_node16_tree_random_delete<unodb::db>/512_median               7.85 us         7.80 us            9 items_per_second=14.0978M/s size=61.9697k
+full_node16_tree_random_delete<unodb::db>/512_stddev              0.006 us        0.005 us            9 items_per_second=9.05257k/s size=0
+full_node16_tree_random_delete<unodb::db>/4096                     21.0 us         20.8 us        33702 items_per_second=13.2396M/s size=494.813k
+full_node16_tree_random_delete<unodb::db>/4096                     21.0 us         20.8 us        33702 items_per_second=13.2439M/s size=494.813k
+full_node16_tree_random_delete<unodb::db>/4096                     21.0 us         20.8 us        33702 items_per_second=13.2303M/s size=494.813k
+full_node16_tree_random_delete<unodb::db>/4096                     21.0 us         20.8 us        33702 items_per_second=13.2446M/s size=494.813k
+full_node16_tree_random_delete<unodb::db>/4096                     21.0 us         20.8 us        33702 items_per_second=13.2466M/s size=494.813k
+full_node16_tree_random_delete<unodb::db>/4096                     21.0 us         20.8 us        33702 items_per_second=13.2484M/s size=494.813k
+full_node16_tree_random_delete<unodb::db>/4096                     21.0 us         20.8 us        33702 items_per_second=13.239M/s size=494.813k
+full_node16_tree_random_delete<unodb::db>/4096                     21.0 us         20.8 us        33702 items_per_second=13.2276M/s size=494.813k
+full_node16_tree_random_delete<unodb::db>/4096                     21.0 us         20.8 us        33702 items_per_second=13.2359M/s size=494.813k
+full_node16_tree_random_delete<unodb::db>/4096_mean                21.0 us         20.8 us            9 items_per_second=13.2395M/s size=494.813k
+full_node16_tree_random_delete<unodb::db>/4096_median              21.0 us         20.8 us            9 items_per_second=13.2396M/s size=494.813k
+full_node16_tree_random_delete<unodb::db>/4096_stddev             0.013 us        0.011 us            9 items_per_second=7.19221k/s size=0
+full_node16_tree_random_delete<unodb::db>/32768                     108 us          107 us         6515 items_per_second=12.7955M/s size=3.86476M
+full_node16_tree_random_delete<unodb::db>/32768                     108 us          107 us         6515 items_per_second=12.8014M/s size=3.86476M
+full_node16_tree_random_delete<unodb::db>/32768                     108 us          107 us         6515 items_per_second=12.8137M/s size=3.86476M
+full_node16_tree_random_delete<unodb::db>/32768                     108 us          107 us         6515 items_per_second=12.7919M/s size=3.86476M
+full_node16_tree_random_delete<unodb::db>/32768                     108 us          108 us         6515 items_per_second=12.7798M/s size=3.86476M
+full_node16_tree_random_delete<unodb::db>/32768                     108 us          107 us         6515 items_per_second=12.8184M/s size=3.86476M
+full_node16_tree_random_delete<unodb::db>/32768                     108 us          107 us         6515 items_per_second=12.8327M/s size=3.86476M
+full_node16_tree_random_delete<unodb::db>/32768                     108 us          107 us         6515 items_per_second=12.8272M/s size=3.86476M
+full_node16_tree_random_delete<unodb::db>/32768                     108 us          107 us         6515 items_per_second=12.8278M/s size=3.86476M
+full_node16_tree_random_delete<unodb::db>/32768_mean                108 us          107 us            9 items_per_second=12.8098M/s size=3.86476M
+full_node16_tree_random_delete<unodb::db>/32768_median              108 us          107 us            9 items_per_second=12.8137M/s size=3.86476M
+full_node16_tree_random_delete<unodb::db>/32768_stddev            0.158 us        0.155 us            9 items_per_second=18.5021k/s size=0
+full_node16_tree_random_delete<unodb::db>/246000                    956 us          953 us          738 items_per_second=5.77195M/s size=29.0128M
+full_node16_tree_random_delete<unodb::db>/246000                    950 us          947 us          738 items_per_second=5.80919M/s size=29.0128M
+full_node16_tree_random_delete<unodb::db>/246000                    945 us          941 us          738 items_per_second=5.8425M/s size=29.0128M
+full_node16_tree_random_delete<unodb::db>/246000                    942 us          938 us          738 items_per_second=5.86138M/s size=29.0128M
+full_node16_tree_random_delete<unodb::db>/246000                    954 us          950 us          738 items_per_second=5.78795M/s size=29.0128M
+full_node16_tree_random_delete<unodb::db>/246000                    947 us          943 us          738 items_per_second=5.83025M/s size=29.0128M
+full_node16_tree_random_delete<unodb::db>/246000                    944 us          941 us          738 items_per_second=5.84708M/s size=29.0128M
+full_node16_tree_random_delete<unodb::db>/246000                    949 us          946 us          738 items_per_second=5.81656M/s size=29.0128M
+full_node16_tree_random_delete<unodb::db>/246000                    955 us          952 us          738 items_per_second=5.77903M/s size=29.0128M
+full_node16_tree_random_delete<unodb::db>/246000_mean               949 us          946 us            9 items_per_second=5.81621M/s size=29.0128M
+full_node16_tree_random_delete<unodb::db>/246000_median             949 us          946 us            9 items_per_second=5.81656M/s size=29.0128M
+full_node16_tree_random_delete<unodb::db>/246000_stddev            5.17 us         5.17 us            9 items_per_second=31.7616k/s size=0
+shrink_node48_to_node16_sequentially<unodb::db>/4                  1.35 us         1.34 us       521547 items_per_second=2.97821M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::db>/4                  1.35 us         1.34 us       521547 items_per_second=2.97871M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::db>/4                  1.35 us         1.34 us       521547 items_per_second=2.97708M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::db>/4                  1.35 us         1.34 us       521547 items_per_second=2.98865M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::db>/4                  1.35 us         1.34 us       521547 items_per_second=2.9837M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::db>/4                  1.34 us         1.34 us       521547 items_per_second=2.9923M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::db>/4                  1.35 us         1.34 us       521547 items_per_second=2.9829M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::db>/4                  1.35 us         1.34 us       521547 items_per_second=2.9835M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::db>/4                  1.35 us         1.34 us       521547 items_per_second=2.98062M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::db>/4_mean             1.35 us         1.34 us            9 items_per_second=2.98285M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::db>/4_median           1.35 us         1.34 us            9 items_per_second=2.9829M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::db>/4_stddev          0.003 us        0.002 us            9 items_per_second=5.01364k/s size=0
+shrink_node48_to_node16_sequentially<unodb::db>/8                  1.74 us         1.72 us       407617 items_per_second=4.654M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::db>/8                  1.74 us         1.72 us       407617 items_per_second=4.66228M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::db>/8                  1.74 us         1.72 us       407617 items_per_second=4.66005M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::db>/8                  1.75 us         1.72 us       407617 items_per_second=4.64618M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::db>/8                  1.75 us         1.72 us       407617 items_per_second=4.6482M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::db>/8                  1.75 us         1.72 us       407617 items_per_second=4.65353M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::db>/8                  1.74 us         1.72 us       407617 items_per_second=4.66172M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::db>/8                  1.74 us         1.72 us       407617 items_per_second=4.66368M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::db>/8                  1.74 us         1.72 us       407617 items_per_second=4.6571M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::db>/8_mean             1.74 us         1.72 us            9 items_per_second=4.6563M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::db>/8_median           1.74 us         1.72 us            9 items_per_second=4.6571M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::db>/8_stddev          0.004 us        0.002 us            9 items_per_second=6.27565k/s size=0
+shrink_node48_to_node16_sequentially<unodb::db>/64                 7.90 us         7.85 us        89302 items_per_second=8.15273M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::db>/64                 7.89 us         7.84 us        89302 items_per_second=8.15945M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::db>/64                 7.88 us         7.84 us        89302 items_per_second=8.16564M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::db>/64                 7.86 us         7.81 us        89302 items_per_second=8.18974M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::db>/64                 7.85 us         7.81 us        89302 items_per_second=8.19861M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::db>/64                 7.91 us         7.85 us        89302 items_per_second=8.15538M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::db>/64                 7.88 us         7.82 us        89302 items_per_second=8.18167M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::db>/64                 7.88 us         7.81 us        89302 items_per_second=8.18965M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::db>/64                 7.87 us         7.82 us        89302 items_per_second=8.18669M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::db>/64_mean            7.88 us         7.83 us            9 items_per_second=8.17551M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::db>/64_median          7.88 us         7.82 us            9 items_per_second=8.18167M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::db>/64_stddev         0.018 us        0.017 us            9 items_per_second=17.2415k/s size=0
+shrink_node48_to_node16_sequentially<unodb::db>/512                63.9 us         63.6 us        11015 items_per_second=8.04921M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::db>/512                63.8 us         63.6 us        11015 items_per_second=8.05579M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::db>/512                63.8 us         63.6 us        11015 items_per_second=8.05267M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::db>/512                63.7 us         63.4 us        11015 items_per_second=8.07562M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::db>/512                63.6 us         63.4 us        11015 items_per_second=8.07908M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::db>/512                63.0 us         62.7 us        11015 items_per_second=8.16597M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::db>/512                63.0 us         62.8 us        11015 items_per_second=8.15346M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::db>/512                63.0 us         62.7 us        11015 items_per_second=8.16129M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::db>/512                62.9 us         62.6 us        11015 items_per_second=8.17604M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::db>/512_mean           63.4 us         63.2 us            9 items_per_second=8.10768M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::db>/512_median         63.6 us         63.4 us            9 items_per_second=8.07908M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::db>/512_stddev        0.429 us        0.426 us            9 items_per_second=54.7994k/s size=0
+shrink_node48_to_node16_sequentially<unodb::db>/4096                545 us          542 us         1292 items_per_second=7.55714M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::db>/4096                545 us          541 us         1292 items_per_second=7.56613M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::db>/4096                544 us          541 us         1292 items_per_second=7.56938M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::db>/4096                545 us          542 us         1292 items_per_second=7.55372M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::db>/4096                545 us          542 us         1292 items_per_second=7.56102M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::db>/4096                545 us          542 us         1292 items_per_second=7.56306M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::db>/4096                544 us          541 us         1292 items_per_second=7.56809M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::db>/4096                544 us          541 us         1292 items_per_second=7.57411M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::db>/4096                544 us          541 us         1292 items_per_second=7.56843M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::db>/4096_mean           545 us          541 us            9 items_per_second=7.56456M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::db>/4096_median         545 us          541 us            9 items_per_second=7.56613M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::db>/4096_stddev       0.489 us        0.461 us            9 items_per_second=6.43917k/s size=0
+shrink_node48_to_node16_sequentially<unodb::db>/16383              2928 us         2926 us          239 items_per_second=5.59923M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::db>/16383              2925 us         2923 us          239 items_per_second=5.60542M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::db>/16383              2921 us         2919 us          239 items_per_second=5.61345M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::db>/16383              2924 us         2922 us          239 items_per_second=5.60773M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::db>/16383              2922 us         2920 us          239 items_per_second=5.61117M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::db>/16383              2921 us         2918 us          239 items_per_second=5.61354M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::db>/16383              2925 us         2923 us          239 items_per_second=5.60542M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::db>/16383              2925 us         2923 us          239 items_per_second=5.60561M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::db>/16383              2925 us         2923 us          239 items_per_second=5.60534M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::db>/16383_mean         2924 us         2922 us            9 items_per_second=5.60743M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::db>/16383_median       2925 us         2923 us            9 items_per_second=5.60561M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::db>/16383_stddev       2.41 us         2.41 us            9 items_per_second=4.61872k/s size=0
+shrink_node48_to_node16_randomly<unodb::db>/4                      1.41 us         1.40 us       498340 items_per_second=2.84742M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::db>/4                      1.42 us         1.41 us       498340 items_per_second=2.83112M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::db>/4                      1.43 us         1.42 us       498340 items_per_second=2.81973M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::db>/4                      1.42 us         1.42 us       498340 items_per_second=2.82612M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::db>/4                      1.43 us         1.42 us       498340 items_per_second=2.82611M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::db>/4                      1.43 us         1.41 us       498340 items_per_second=2.82972M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::db>/4                      1.42 us         1.41 us       498340 items_per_second=2.83053M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::db>/4                      1.43 us         1.42 us       498340 items_per_second=2.82535M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::db>/4                      1.42 us         1.41 us       498340 items_per_second=2.83297M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::db>/4_mean                 1.42 us         1.41 us            9 items_per_second=2.8299M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::db>/4_median               1.42 us         1.41 us            9 items_per_second=2.82972M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::db>/4_stddev              0.004 us        0.004 us            9 items_per_second=7.67391k/s size=0
+shrink_node48_to_node16_randomly<unodb::db>/8                      1.85 us         1.82 us       383557 items_per_second=4.38691M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::db>/8                      1.84 us         1.82 us       383557 items_per_second=4.39018M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::db>/8                      1.84 us         1.82 us       383557 items_per_second=4.3877M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::db>/8                      1.84 us         1.82 us       383557 items_per_second=4.39021M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::db>/8                      1.84 us         1.82 us       383557 items_per_second=4.38787M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::db>/8                      1.84 us         1.82 us       383557 items_per_second=4.401M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::db>/8                      1.84 us         1.82 us       383557 items_per_second=4.40422M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::db>/8                      1.84 us         1.82 us       383557 items_per_second=4.40294M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::db>/8                      1.84 us         1.81 us       383557 items_per_second=4.41383M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::db>/8_mean                 1.84 us         1.82 us            9 items_per_second=4.3961M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::db>/8_median               1.84 us         1.82 us            9 items_per_second=4.39021M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::db>/8_stddev              0.004 us        0.004 us            9 items_per_second=9.64105k/s size=0
+shrink_node48_to_node16_randomly<unodb::db>/64                     8.58 us         8.52 us        82229 items_per_second=7.51103M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::db>/64                     8.59 us         8.53 us        82229 items_per_second=7.50218M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::db>/64                     8.58 us         8.52 us        82229 items_per_second=7.51348M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::db>/64                     8.59 us         8.52 us        82229 items_per_second=7.50837M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::db>/64                     8.60 us         8.53 us        82229 items_per_second=7.50463M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::db>/64                     8.57 us         8.51 us        82229 items_per_second=7.52152M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::db>/64                     8.58 us         8.52 us        82229 items_per_second=7.51583M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::db>/64                     8.58 us         8.51 us        82229 items_per_second=7.51828M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::db>/64                     8.57 us         8.51 us        82229 items_per_second=7.52131M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::db>/64_mean                8.58 us         8.52 us            9 items_per_second=7.51296M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::db>/64_median              8.58 us         8.52 us            9 items_per_second=7.51348M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::db>/64_stddev             0.008 us        0.008 us            9 items_per_second=6.98456k/s size=0
+shrink_node48_to_node16_randomly<unodb::db>/512                    66.7 us         66.5 us        10529 items_per_second=7.70497M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::db>/512                    66.7 us         66.5 us        10529 items_per_second=7.70103M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::db>/512                    66.7 us         66.5 us        10529 items_per_second=7.70003M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::db>/512                    66.7 us         66.5 us        10529 items_per_second=7.70336M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::db>/512                    66.8 us         66.6 us        10529 items_per_second=7.69106M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::db>/512                    66.7 us         66.4 us        10529 items_per_second=7.70561M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::db>/512                    66.7 us         66.5 us        10529 items_per_second=7.701M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::db>/512                    66.7 us         66.5 us        10529 items_per_second=7.6961M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::db>/512                    66.8 us         66.6 us        10529 items_per_second=7.69066M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::db>/512_mean               66.7 us         66.5 us            9 items_per_second=7.69931M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::db>/512_median             66.7 us         66.5 us            9 items_per_second=7.701M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::db>/512_stddev            0.048 us        0.048 us            9 items_per_second=5.56233k/s size=0
+shrink_node48_to_node16_randomly<unodb::db>/4096                    567 us          563 us         1240 items_per_second=7.27216M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::db>/4096                    566 us          563 us         1240 items_per_second=7.27377M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::db>/4096                    567 us          563 us         1240 items_per_second=7.26938M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::db>/4096                    566 us          562 us         1240 items_per_second=7.2842M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::db>/4096                    565 us          562 us         1240 items_per_second=7.28577M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::db>/4096                    565 us          562 us         1240 items_per_second=7.28555M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::db>/4096                    566 us          563 us         1240 items_per_second=7.2791M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::db>/4096                    566 us          563 us         1240 items_per_second=7.27656M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::db>/4096                    565 us          562 us         1240 items_per_second=7.28518M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::db>/4096_mean               566 us          563 us            9 items_per_second=7.27907M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::db>/4096_median             566 us          563 us            9 items_per_second=7.2791M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::db>/4096_stddev           0.515 us        0.494 us            9 items_per_second=6.3896k/s size=0
+shrink_node48_to_node16_randomly<unodb::db>/16383                  3624 us         3622 us          193 items_per_second=4.52292M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::db>/16383                  3625 us         3623 us          193 items_per_second=4.52207M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::db>/16383                  3627 us         3625 us          193 items_per_second=4.51913M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::db>/16383                  3626 us         3624 us          193 items_per_second=4.52106M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::db>/16383                  3624 us         3622 us          193 items_per_second=4.52302M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::db>/16383                  3628 us         3626 us          193 items_per_second=4.51768M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::db>/16383                  3628 us         3626 us          193 items_per_second=4.51805M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::db>/16383                  3621 us         3619 us          193 items_per_second=4.52681M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::db>/16383                  3624 us         3622 us          193 items_per_second=4.52312M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::db>/16383_mean             3625 us         3623 us            9 items_per_second=4.52154M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::db>/16383_median           3625 us         3623 us            9 items_per_second=4.52207M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::db>/16383_stddev           2.32 us         2.33 us            9 items_per_second=2.91069k/s size=0
+RUNNING: ./micro_benchmark_node16 --benchmark_repetitions=9 --benchmark_filter=unodb::mutex_db --benchmark_out=/tmp/tmpk0jadq9h
+2021-03-08T19:01:19+01:00
+Running ./micro_benchmark_node16
+Run on (8 X 3800 MHz CPU s)
+CPU Caches:
+  L1 Data 32 KiB (x4)
+  L1 Instruction 32 KiB (x4)
+  L2 Unified 256 KiB (x4)
+  L3 Unified 8192 KiB (x1)
+Load Average: 1.00, 1.00, 1.00
+-----------------------------------------------------------------------------------------------------------------------------
+Benchmark                                                                   Time             CPU   Iterations UserCounters...
+-----------------------------------------------------------------------------------------------------------------------------
+grow_node4_to_node16_sequentially<unodb::mutex_db>/20                    3.61 us         3.60 us       194309 items_per_second=5.55005M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/20                    3.61 us         3.60 us       194309 items_per_second=5.55041M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/20                    3.57 us         3.57 us       194309 items_per_second=5.59725M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/20                    3.56 us         3.56 us       194309 items_per_second=5.61974M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/20                    3.55 us         3.55 us       194309 items_per_second=5.63058M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/20                    3.61 us         3.61 us       194309 items_per_second=5.5446M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/20                    3.60 us         3.60 us       194309 items_per_second=5.55985M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/20                    3.59 us         3.59 us       194309 items_per_second=5.57328M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/20                    3.58 us         3.58 us       194309 items_per_second=5.59326M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/20_mean               3.59 us         3.58 us            9 items_per_second=5.57989M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/20_median             3.59 us         3.59 us            9 items_per_second=5.57328M/s size=14.6455k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/20_stddev            0.022 us        0.020 us            9 items_per_second=31.7963k/s size=0
+grow_node4_to_node16_sequentially<unodb::mutex_db>/64                    9.95 us         9.91 us        70611 items_per_second=6.45803M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/64                    9.95 us         9.91 us        70611 items_per_second=6.45989M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/64                    9.92 us         9.89 us        70611 items_per_second=6.47322M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/64                    9.88 us         9.83 us        70611 items_per_second=6.50828M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/64                    9.88 us         9.84 us        70611 items_per_second=6.50111M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/64                    9.87 us         9.84 us        70611 items_per_second=6.5068M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/64                    9.84 us         9.81 us        70611 items_per_second=6.52316M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/64                    9.82 us         9.78 us        70611 items_per_second=6.54259M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/64                    9.80 us         9.76 us        70611 items_per_second=6.55711M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/64_mean               9.88 us         9.84 us            9 items_per_second=6.50336M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/64_median             9.88 us         9.84 us            9 items_per_second=6.5068M/s size=46.4541k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/64_stddev            0.054 us        0.053 us            9 items_per_second=34.847k/s size=0
+grow_node4_to_node16_sequentially<unodb::mutex_db>/512                   75.1 us         74.9 us         9334 items_per_second=6.83256M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/512                   75.2 us         75.0 us         9334 items_per_second=6.82553M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/512                   75.1 us         74.9 us         9334 items_per_second=6.83571M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/512                   75.1 us         74.9 us         9334 items_per_second=6.83141M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/512                   75.1 us         74.9 us         9334 items_per_second=6.83156M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/512                   75.1 us         74.9 us         9334 items_per_second=6.8342M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/512                   75.1 us         74.9 us         9334 items_per_second=6.83409M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/512                   75.1 us         74.9 us         9334 items_per_second=6.83419M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/512                   75.1 us         75.0 us         9334 items_per_second=6.82945M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/512_mean              75.1 us         74.9 us            9 items_per_second=6.83208M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/512_median            75.1 us         74.9 us            9 items_per_second=6.83256M/s size=370.626k
+grow_node4_to_node16_sequentially<unodb::mutex_db>/512_stddev           0.035 us        0.034 us            9 items_per_second=3.09945k/s size=0
+grow_node4_to_node16_sequentially<unodb::mutex_db>/4096                   685 us          685 us         1022 items_per_second=5.97834M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/4096                   686 us          686 us         1022 items_per_second=5.97468M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/4096                   685 us          685 us         1022 items_per_second=5.98241M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/4096                   687 us          687 us         1022 items_per_second=5.962M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/4096                   684 us          684 us         1022 items_per_second=5.98805M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/4096                   685 us          684 us         1022 items_per_second=5.98593M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/4096                   684 us          684 us         1022 items_per_second=5.98641M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/4096                   684 us          684 us         1022 items_per_second=5.98805M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/4096                   685 us          684 us         1022 items_per_second=5.98619M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/4096_mean              685 us          685 us            9 items_per_second=5.98134M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/4096_median            685 us          684 us            9 items_per_second=5.98593M/s size=2.89467M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/4096_stddev          0.988 us        0.984 us            9 items_per_second=8.57949k/s size=0
+grow_node4_to_node16_sequentially<unodb::mutex_db>/16383                 3452 us         3450 us          203 items_per_second=4.74874M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/16383                 3458 us         3456 us          203 items_per_second=4.74036M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/16383                 3454 us         3452 us          203 items_per_second=4.74609M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/16383                 3457 us         3454 us          203 items_per_second=4.74265M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/16383                 3454 us         3451 us          203 items_per_second=4.74666M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/16383                 3458 us         3456 us          203 items_per_second=4.74024M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/16383                 3455 us         3452 us          203 items_per_second=4.74527M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/16383                 3452 us         3450 us          203 items_per_second=4.74937M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/16383                 3453 us         3451 us          203 items_per_second=4.74762M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/16383_mean            3455 us         3453 us            9 items_per_second=4.74522M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/16383_median          3454 us         3452 us            9 items_per_second=4.74609M/s size=11.5775M
+grow_node4_to_node16_sequentially<unodb::mutex_db>/16383_stddev          2.47 us         2.48 us            9 items_per_second=3.41256k/s size=0
+grow_node4_to_node16_randomly<unodb::mutex_db>/20                        3.91 us         3.90 us       179840 items_per_second=5.12887M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::mutex_db>/20                        3.90 us         3.90 us       179840 items_per_second=5.13413M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::mutex_db>/20                        3.91 us         3.90 us       179840 items_per_second=5.12934M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::mutex_db>/20                        3.89 us         3.88 us       179840 items_per_second=5.15222M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::mutex_db>/20                        3.89 us         3.88 us       179840 items_per_second=5.15186M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::mutex_db>/20                        3.90 us         3.90 us       179840 items_per_second=5.13433M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::mutex_db>/20                        3.89 us         3.89 us       179840 items_per_second=5.14532M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::mutex_db>/20                        3.90 us         3.89 us       179840 items_per_second=5.14162M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::mutex_db>/20                        3.89 us         3.88 us       179840 items_per_second=5.14996M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::mutex_db>/20_mean                   3.90 us         3.89 us            9 items_per_second=5.14085M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::mutex_db>/20_median                 3.90 us         3.89 us            9 items_per_second=5.14162M/s size=14.4883k
+grow_node4_to_node16_randomly<unodb::mutex_db>/20_stddev                0.008 us        0.007 us            9 items_per_second=9.47231k/s size=0
+grow_node4_to_node16_randomly<unodb::mutex_db>/64                        9.78 us         9.73 us        71750 items_per_second=6.5797M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::mutex_db>/64                        9.81 us         9.76 us        71750 items_per_second=6.55544M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::mutex_db>/64                        9.80 us         9.76 us        71750 items_per_second=6.55894M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::mutex_db>/64                        9.81 us         9.76 us        71750 items_per_second=6.55785M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::mutex_db>/64                        9.81 us         9.76 us        71750 items_per_second=6.55987M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::mutex_db>/64                        9.80 us         9.75 us        71750 items_per_second=6.56436M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::mutex_db>/64                        9.80 us         9.75 us        71750 items_per_second=6.56336M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::mutex_db>/64                        9.79 us         9.74 us        71750 items_per_second=6.57211M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::mutex_db>/64                        9.79 us         9.74 us        71750 items_per_second=6.56946M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::mutex_db>/64_mean                   9.80 us         9.75 us            9 items_per_second=6.56457M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::mutex_db>/64_median                 9.80 us         9.75 us            9 items_per_second=6.56336M/s size=46.2969k
+grow_node4_to_node16_randomly<unodb::mutex_db>/64_stddev                0.011 us        0.012 us            9 items_per_second=7.85544k/s size=0
+grow_node4_to_node16_randomly<unodb::mutex_db>/512                       80.2 us         80.1 us         8718 items_per_second=6.39431M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::mutex_db>/512                       80.4 us         80.2 us         8718 items_per_second=6.38441M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::mutex_db>/512                       80.3 us         80.1 us         8718 items_per_second=6.3897M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::mutex_db>/512                       80.3 us         80.1 us         8718 items_per_second=6.38997M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::mutex_db>/512                       80.4 us         80.2 us         8718 items_per_second=6.38429M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::mutex_db>/512                       80.3 us         80.1 us         8718 items_per_second=6.38845M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::mutex_db>/512                       80.3 us         80.1 us         8718 items_per_second=6.39043M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::mutex_db>/512                       80.2 us         80.0 us         8718 items_per_second=6.39642M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::mutex_db>/512                       80.3 us         80.1 us         8718 items_per_second=6.38892M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::mutex_db>/512_mean                  80.3 us         80.1 us            9 items_per_second=6.38966M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::mutex_db>/512_median                80.3 us         80.1 us            9 items_per_second=6.3897M/s size=370.516k
+grow_node4_to_node16_randomly<unodb::mutex_db>/512_stddev               0.050 us        0.050 us            9 items_per_second=3.97518k/s size=0
+grow_node4_to_node16_randomly<unodb::mutex_db>/4096                       731 us          730 us          958 items_per_second=5.60907M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::mutex_db>/4096                       732 us          732 us          958 items_per_second=5.5985M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::mutex_db>/4096                       731 us          731 us          958 items_per_second=5.60576M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::mutex_db>/4096                       731 us          730 us          958 items_per_second=5.60816M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::mutex_db>/4096                       731 us          731 us          958 items_per_second=5.60586M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::mutex_db>/4096                       730 us          730 us          958 items_per_second=5.6099M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::mutex_db>/4096                       731 us          731 us          958 items_per_second=5.60574M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::mutex_db>/4096                       731 us          730 us          958 items_per_second=5.60827M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::mutex_db>/4096                       731 us          730 us          958 items_per_second=5.60875M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::mutex_db>/4096_mean                  731 us          731 us            9 items_per_second=5.60667M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::mutex_db>/4096_median                731 us          730 us            9 items_per_second=5.60816M/s size=2.89452M
+grow_node4_to_node16_randomly<unodb::mutex_db>/4096_stddev              0.451 us        0.448 us            9 items_per_second=3.43584k/s size=0
+grow_node4_to_node16_randomly<unodb::mutex_db>/16383                     3729 us         3726 us          190 items_per_second=4.39658M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::mutex_db>/16383                     3686 us         3684 us          190 items_per_second=4.44736M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::mutex_db>/16383                     3704 us         3701 us          190 items_per_second=4.42616M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::mutex_db>/16383                     3699 us         3697 us          190 items_per_second=4.4317M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::mutex_db>/16383                     3723 us         3721 us          190 items_per_second=4.40325M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::mutex_db>/16383                     3706 us         3704 us          190 items_per_second=4.4236M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::mutex_db>/16383                     3700 us         3697 us          190 items_per_second=4.43111M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::mutex_db>/16383                     3688 us         3686 us          190 items_per_second=4.44478M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::mutex_db>/16383                     3671 us         3668 us          190 items_per_second=4.46587M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::mutex_db>/16383_mean                3701 us         3698 us            9 items_per_second=4.43005M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::mutex_db>/16383_median              3700 us         3697 us            9 items_per_second=4.43111M/s size=11.5774M
+grow_node4_to_node16_randomly<unodb::mutex_db>/16383_stddev              17.9 us         18.0 us            9 items_per_second=21.5019k/s size=0
+node16_sequential_add<unodb::mutex_db>/10                                11.1 us         11.1 us        62653 items_per_second=10.8616M/s size=22.2549k
+node16_sequential_add<unodb::mutex_db>/10                                11.1 us         11.1 us        62653 items_per_second=10.8655M/s size=22.2549k
+node16_sequential_add<unodb::mutex_db>/10                                11.1 us         11.1 us        62653 items_per_second=10.8663M/s size=22.2549k
+node16_sequential_add<unodb::mutex_db>/10                                11.1 us         11.1 us        62653 items_per_second=10.8647M/s size=22.2549k
+node16_sequential_add<unodb::mutex_db>/10                                11.1 us         11.1 us        62653 items_per_second=10.873M/s size=22.2549k
+node16_sequential_add<unodb::mutex_db>/10                                11.0 us         11.0 us        62653 items_per_second=10.9618M/s size=22.2549k
+node16_sequential_add<unodb::mutex_db>/10                                11.1 us         11.1 us        62653 items_per_second=10.9391M/s size=22.2549k
+node16_sequential_add<unodb::mutex_db>/10                                11.1 us         11.1 us        62653 items_per_second=10.9431M/s size=22.2549k
+node16_sequential_add<unodb::mutex_db>/10                                11.0 us         11.0 us        62653 items_per_second=10.9754M/s size=22.2549k
+node16_sequential_add<unodb::mutex_db>/10_mean                           11.1 us         11.1 us            9 items_per_second=10.9056M/s size=22.2549k
+node16_sequential_add<unodb::mutex_db>/10_median                         11.1 us         11.1 us            9 items_per_second=10.873M/s size=22.2549k
+node16_sequential_add<unodb::mutex_db>/10_stddev                        0.048 us        0.049 us            9 items_per_second=47.9405k/s size=0
+node16_sequential_add<unodb::mutex_db>/64                                75.7 us         75.7 us         9245 items_per_second=11.0428M/s size=149.457k
+node16_sequential_add<unodb::mutex_db>/64                                75.8 us         75.7 us         9245 items_per_second=11.04M/s size=149.457k
+node16_sequential_add<unodb::mutex_db>/64                                76.0 us         76.0 us         9245 items_per_second=11.0031M/s size=149.457k
+node16_sequential_add<unodb::mutex_db>/64                                75.7 us         75.7 us         9245 items_per_second=11.0482M/s size=149.457k
+node16_sequential_add<unodb::mutex_db>/64                                75.8 us         75.8 us         9245 items_per_second=11.032M/s size=149.457k
+node16_sequential_add<unodb::mutex_db>/64                                75.7 us         75.7 us         9245 items_per_second=11.0465M/s size=149.457k
+node16_sequential_add<unodb::mutex_db>/64                                75.8 us         75.7 us         9245 items_per_second=11.0411M/s size=149.457k
+node16_sequential_add<unodb::mutex_db>/64                                75.7 us         75.6 us         9245 items_per_second=11.0516M/s size=149.457k
+node16_sequential_add<unodb::mutex_db>/64                                75.7 us         75.7 us         9245 items_per_second=11.0432M/s size=149.457k
+node16_sequential_add<unodb::mutex_db>/64_mean                           75.8 us         75.7 us            9 items_per_second=11.0387M/s size=149.457k
+node16_sequential_add<unodb::mutex_db>/64_median                         75.7 us         75.7 us            9 items_per_second=11.0428M/s size=149.457k
+node16_sequential_add<unodb::mutex_db>/64_stddev                        0.099 us        0.099 us            9 items_per_second=14.4629k/s size=0
+node16_sequential_add<unodb::mutex_db>/512                                663 us          663 us         1054 items_per_second=10.1864M/s size=1.17603M
+node16_sequential_add<unodb::mutex_db>/512                                662 us          662 us         1054 items_per_second=10.208M/s size=1.17603M
+node16_sequential_add<unodb::mutex_db>/512                                662 us          662 us         1054 items_per_second=10.1973M/s size=1.17603M
+node16_sequential_add<unodb::mutex_db>/512                                663 us          663 us         1054 items_per_second=10.1875M/s size=1.17603M
+node16_sequential_add<unodb::mutex_db>/512                                662 us          662 us         1054 items_per_second=10.202M/s size=1.17603M
+node16_sequential_add<unodb::mutex_db>/512                                662 us          661 us         1054 items_per_second=10.2112M/s size=1.17603M
+node16_sequential_add<unodb::mutex_db>/512                                662 us          662 us         1054 items_per_second=10.2069M/s size=1.17603M
+node16_sequential_add<unodb::mutex_db>/512                                662 us          662 us         1054 items_per_second=10.2023M/s size=1.17603M
+node16_sequential_add<unodb::mutex_db>/512                                661 us          661 us         1054 items_per_second=10.2123M/s size=1.17603M
+node16_sequential_add<unodb::mutex_db>/512_mean                           662 us          662 us            9 items_per_second=10.2015M/s size=1.17603M
+node16_sequential_add<unodb::mutex_db>/512_median                         662 us          662 us            9 items_per_second=10.2023M/s size=1.17603M
+node16_sequential_add<unodb::mutex_db>/512_stddev                       0.613 us        0.617 us            9 items_per_second=9.50121k/s size=0
+node16_sequential_add<unodb::mutex_db>/4096                              6313 us         6312 us          111 items_per_second=8.56503M/s size=9.41214M
+node16_sequential_add<unodb::mutex_db>/4096                              6313 us         6312 us          111 items_per_second=8.56512M/s size=9.41214M
+node16_sequential_add<unodb::mutex_db>/4096                              6315 us         6314 us          111 items_per_second=8.56249M/s size=9.41214M
+node16_sequential_add<unodb::mutex_db>/4096                              6332 us         6332 us          111 items_per_second=8.53875M/s size=9.41214M
+node16_sequential_add<unodb::mutex_db>/4096                              6319 us         6318 us          111 items_per_second=8.55682M/s size=9.41214M
+node16_sequential_add<unodb::mutex_db>/4096                              6318 us         6317 us          111 items_per_second=8.55857M/s size=9.41214M
+node16_sequential_add<unodb::mutex_db>/4096                              6334 us         6333 us          111 items_per_second=8.53748M/s size=9.41214M
+node16_sequential_add<unodb::mutex_db>/4096                              6315 us         6315 us          111 items_per_second=8.56187M/s size=9.41214M
+node16_sequential_add<unodb::mutex_db>/4096                              6319 us         6319 us          111 items_per_second=8.55651M/s size=9.41214M
+node16_sequential_add<unodb::mutex_db>/4096_mean                         6320 us         6319 us            9 items_per_second=8.55585M/s size=9.41214M
+node16_sequential_add<unodb::mutex_db>/4096_median                       6318 us         6317 us            9 items_per_second=8.55857M/s size=9.41214M
+node16_sequential_add<unodb::mutex_db>/4096_stddev                       7.81 us         7.80 us            9 items_per_second=10.5432k/s size=0
+node16_sequential_add<unodb::mutex_db>/16383                            35338 us        35336 us           20 items_per_second=6.11988M/s size=37.6469M
+node16_sequential_add<unodb::mutex_db>/16383                            35332 us        35329 us           20 items_per_second=6.12093M/s size=37.6469M
+node16_sequential_add<unodb::mutex_db>/16383                            35325 us        35322 us           20 items_per_second=6.12213M/s size=37.6469M
+node16_sequential_add<unodb::mutex_db>/16383                            35321 us        35319 us           20 items_per_second=6.12282M/s size=37.6469M
+node16_sequential_add<unodb::mutex_db>/16383                            35309 us        35307 us           20 items_per_second=6.12482M/s size=37.6469M
+node16_sequential_add<unodb::mutex_db>/16383                            35262 us        35259 us           20 items_per_second=6.13313M/s size=37.6469M
+node16_sequential_add<unodb::mutex_db>/16383                            35256 us        35254 us           20 items_per_second=6.13411M/s size=37.6469M
+node16_sequential_add<unodb::mutex_db>/16383                            35246 us        35244 us           20 items_per_second=6.13579M/s size=37.6469M
+node16_sequential_add<unodb::mutex_db>/16383                            35300 us        35298 us           20 items_per_second=6.1264M/s size=37.6469M
+node16_sequential_add<unodb::mutex_db>/16383_mean                       35299 us        35296 us            9 items_per_second=6.12667M/s size=37.6469M
+node16_sequential_add<unodb::mutex_db>/16383_median                     35309 us        35307 us            9 items_per_second=6.12482M/s size=37.6469M
+node16_sequential_add<unodb::mutex_db>/16383_stddev                      35.1 us         35.2 us            9 items_per_second=6.10745k/s size=0
+node16_random_add<unodb::mutex_db>/10                                    11.9 us         11.9 us        58950 items_per_second=10.1635M/s size=22.2549k
+node16_random_add<unodb::mutex_db>/10                                    11.9 us         11.9 us        58950 items_per_second=10.1738M/s size=22.2549k
+node16_random_add<unodb::mutex_db>/10                                    11.9 us         11.9 us        58950 items_per_second=10.1679M/s size=22.2549k
+node16_random_add<unodb::mutex_db>/10                                    11.8 us         11.8 us        58950 items_per_second=10.2296M/s size=22.2549k
+node16_random_add<unodb::mutex_db>/10                                    11.8 us         11.8 us        58950 items_per_second=10.2422M/s size=22.2549k
+node16_random_add<unodb::mutex_db>/10                                    11.9 us         11.9 us        58950 items_per_second=10.1778M/s size=22.2549k
+node16_random_add<unodb::mutex_db>/10                                    11.9 us         11.9 us        58950 items_per_second=10.1928M/s size=22.2549k
+node16_random_add<unodb::mutex_db>/10                                    11.9 us         11.9 us        58950 items_per_second=10.2037M/s size=22.2549k
+node16_random_add<unodb::mutex_db>/10                                    11.9 us         11.9 us        58950 items_per_second=10.2027M/s size=22.2549k
+node16_random_add<unodb::mutex_db>/10_mean                               11.9 us         11.9 us            9 items_per_second=10.1949M/s size=22.2549k
+node16_random_add<unodb::mutex_db>/10_median                             11.9 us         11.9 us            9 items_per_second=10.1928M/s size=22.2549k
+node16_random_add<unodb::mutex_db>/10_stddev                            0.032 us        0.032 us            9 items_per_second=27.4612k/s size=0
+node16_random_add<unodb::mutex_db>/64                                    78.0 us         77.9 us         8950 items_per_second=10.7301M/s size=149.457k
+node16_random_add<unodb::mutex_db>/64                                    77.9 us         77.9 us         8950 items_per_second=10.7367M/s size=149.457k
+node16_random_add<unodb::mutex_db>/64                                    77.9 us         77.9 us         8950 items_per_second=10.7371M/s size=149.457k
+node16_random_add<unodb::mutex_db>/64                                    78.0 us         78.0 us         8950 items_per_second=10.7222M/s size=149.457k
+node16_random_add<unodb::mutex_db>/64                                    77.9 us         77.9 us         8950 items_per_second=10.7314M/s size=149.457k
+node16_random_add<unodb::mutex_db>/64                                    77.9 us         77.9 us         8950 items_per_second=10.7374M/s size=149.457k
+node16_random_add<unodb::mutex_db>/64                                    78.0 us         78.0 us         8950 items_per_second=10.7199M/s size=149.457k
+node16_random_add<unodb::mutex_db>/64                                    77.9 us         77.8 us         8950 items_per_second=10.7399M/s size=149.457k
+node16_random_add<unodb::mutex_db>/64                                    78.0 us         77.9 us         8950 items_per_second=10.7279M/s size=149.457k
+node16_random_add<unodb::mutex_db>/64_mean                               77.9 us         77.9 us            9 items_per_second=10.7314M/s size=149.457k
+node16_random_add<unodb::mutex_db>/64_median                             77.9 us         77.9 us            9 items_per_second=10.7314M/s size=149.457k
+node16_random_add<unodb::mutex_db>/64_stddev                            0.052 us        0.051 us            9 items_per_second=7.07896k/s size=0
+node16_random_add<unodb::mutex_db>/512                                    689 us          689 us         1015 items_per_second=9.7997M/s size=1.17603M
+node16_random_add<unodb::mutex_db>/512                                    689 us          689 us         1015 items_per_second=9.79874M/s size=1.17603M
+node16_random_add<unodb::mutex_db>/512                                    690 us          689 us         1015 items_per_second=9.79717M/s size=1.17603M
+node16_random_add<unodb::mutex_db>/512                                    690 us          690 us         1015 items_per_second=9.78595M/s size=1.17603M
+node16_random_add<unodb::mutex_db>/512                                    690 us          689 us         1015 items_per_second=9.79708M/s size=1.17603M
+node16_random_add<unodb::mutex_db>/512                                    689 us          689 us         1015 items_per_second=9.79966M/s size=1.17603M
+node16_random_add<unodb::mutex_db>/512                                    690 us          690 us         1015 items_per_second=9.78694M/s size=1.17603M
+node16_random_add<unodb::mutex_db>/512                                    690 us          689 us         1015 items_per_second=9.79689M/s size=1.17603M
+node16_random_add<unodb::mutex_db>/512                                    691 us          691 us         1015 items_per_second=9.77973M/s size=1.17603M
+node16_random_add<unodb::mutex_db>/512_mean                               690 us          690 us            9 items_per_second=9.79354M/s size=1.17603M
+node16_random_add<unodb::mutex_db>/512_median                             690 us          689 us            9 items_per_second=9.79708M/s size=1.17603M
+node16_random_add<unodb::mutex_db>/512_stddev                           0.515 us        0.517 us            9 items_per_second=7.34064k/s size=0
+node16_random_add<unodb::mutex_db>/4096                                  7586 us         7585 us           93 items_per_second=7.12752M/s size=9.41214M
+node16_random_add<unodb::mutex_db>/4096                                  7616 us         7615 us           93 items_per_second=7.10019M/s size=9.41214M
+node16_random_add<unodb::mutex_db>/4096                                  7563 us         7562 us           93 items_per_second=7.14952M/s size=9.41214M
+node16_random_add<unodb::mutex_db>/4096                                  7611 us         7610 us           93 items_per_second=7.10451M/s size=9.41214M
+node16_random_add<unodb::mutex_db>/4096                                  7585 us         7584 us           93 items_per_second=7.12888M/s size=9.41214M
+node16_random_add<unodb::mutex_db>/4096                                  7601 us         7600 us           93 items_per_second=7.1138M/s size=9.41214M
+node16_random_add<unodb::mutex_db>/4096                                  7599 us         7598 us           93 items_per_second=7.11566M/s size=9.41214M
+node16_random_add<unodb::mutex_db>/4096                                  7580 us         7579 us           93 items_per_second=7.13396M/s size=9.41214M
+node16_random_add<unodb::mutex_db>/4096                                  7572 us         7571 us           93 items_per_second=7.14119M/s size=9.41214M
+node16_random_add<unodb::mutex_db>/4096_mean                             7590 us         7589 us            9 items_per_second=7.12392M/s size=9.41214M
+node16_random_add<unodb::mutex_db>/4096_median                           7586 us         7585 us            9 items_per_second=7.12752M/s size=9.41214M
+node16_random_add<unodb::mutex_db>/4096_stddev                           17.8 us         17.7 us            9 items_per_second=16.5931k/s size=0
+node16_random_add<unodb::mutex_db>/16383                                40027 us        40026 us           18 items_per_second=5.4027M/s size=37.6469M
+node16_random_add<unodb::mutex_db>/16383                                39855 us        39854 us           18 items_per_second=5.42606M/s size=37.6469M
+node16_random_add<unodb::mutex_db>/16383                                39524 us        39524 us           18 items_per_second=5.4714M/s size=37.6469M
+node16_random_add<unodb::mutex_db>/16383                                39822 us        39821 us           18 items_per_second=5.43054M/s size=37.6469M
+node16_random_add<unodb::mutex_db>/16383                                39829 us        39828 us           18 items_per_second=5.42958M/s size=37.6469M
+node16_random_add<unodb::mutex_db>/16383                                39861 us        39858 us           18 items_per_second=5.42544M/s size=37.6469M
+node16_random_add<unodb::mutex_db>/16383                                39373 us        39372 us           18 items_per_second=5.49248M/s size=37.6469M
+node16_random_add<unodb::mutex_db>/16383                                39240 us        39238 us           18 items_per_second=5.5112M/s size=37.6469M
+node16_random_add<unodb::mutex_db>/16383                                40116 us        40114 us           18 items_per_second=5.39086M/s size=37.6469M
+node16_random_add<unodb::mutex_db>/16383_mean                           39739 us        39737 us            9 items_per_second=5.44225M/s size=37.6469M
+node16_random_add<unodb::mutex_db>/16383_median                         39829 us        39828 us            9 items_per_second=5.42958M/s size=37.6469M
+node16_random_add<unodb::mutex_db>/16383_stddev                           295 us          295 us            9 items_per_second=40.5824k/s size=0
+minimal_node16_tree_full_scan<unodb::mutex_db>/10                        2.35 us         2.35 us       298113 items_per_second=21.3123M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::mutex_db>/10                        2.35 us         2.35 us       298113 items_per_second=21.3074M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::mutex_db>/10                        2.35 us         2.35 us       298113 items_per_second=21.2881M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::mutex_db>/10                        2.35 us         2.35 us       298113 items_per_second=21.3207M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::mutex_db>/10                        2.34 us         2.34 us       298113 items_per_second=21.3232M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::mutex_db>/10                        2.35 us         2.35 us       298113 items_per_second=21.2825M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::mutex_db>/10                        2.35 us         2.35 us       298113 items_per_second=21.2971M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::mutex_db>/10                        2.35 us         2.35 us       298113 items_per_second=21.3023M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::mutex_db>/10                        2.35 us         2.35 us       298113 items_per_second=21.3179M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::mutex_db>/10_mean                   2.35 us         2.35 us            9 items_per_second=21.3057M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::mutex_db>/10_median                 2.35 us         2.35 us            9 items_per_second=21.3074M/s size=7.43945k
+minimal_node16_tree_full_scan<unodb::mutex_db>/10_stddev                0.002 us        0.002 us            9 items_per_second=14.4226k/s size=0
+minimal_node16_tree_full_scan<unodb::mutex_db>/64                        17.6 us         17.6 us        39743 items_per_second=18.1768M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::mutex_db>/64                        17.7 us         17.7 us        39743 items_per_second=18.1261M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::mutex_db>/64                        17.6 us         17.6 us        39743 items_per_second=18.1752M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::mutex_db>/64                        17.6 us         17.6 us        39743 items_per_second=18.2007M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::mutex_db>/64                        17.6 us         17.6 us        39743 items_per_second=18.209M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::mutex_db>/64                        17.6 us         17.6 us        39743 items_per_second=18.1778M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::mutex_db>/64                        17.6 us         17.6 us        39743 items_per_second=18.2012M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::mutex_db>/64                        17.6 us         17.6 us        39743 items_per_second=18.1765M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::mutex_db>/64                        17.6 us         17.6 us        39743 items_per_second=18.1924M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::mutex_db>/64_mean                   17.6 us         17.6 us            9 items_per_second=18.1817M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::mutex_db>/64_median                 17.6 us         17.6 us            9 items_per_second=18.1778M/s size=47.6406k
+minimal_node16_tree_full_scan<unodb::mutex_db>/64_stddev                0.024 us        0.024 us            9 items_per_second=24.4804k/s size=0
+minimal_node16_tree_full_scan<unodb::mutex_db>/512                        161 us          161 us         4358 items_per_second=15.9437M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::mutex_db>/512                        160 us          160 us         4358 items_per_second=15.9762M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::mutex_db>/512                        161 us          161 us         4358 items_per_second=15.9398M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::mutex_db>/512                        160 us          160 us         4358 items_per_second=15.9856M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::mutex_db>/512                        160 us          160 us         4358 items_per_second=15.9806M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::mutex_db>/512                        160 us          160 us         4358 items_per_second=15.983M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::mutex_db>/512                        160 us          160 us         4358 items_per_second=15.9532M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::mutex_db>/512                        160 us          160 us         4358 items_per_second=15.9588M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::mutex_db>/512                        160 us          160 us         4358 items_per_second=15.982M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::mutex_db>/512_mean                   160 us          160 us            9 items_per_second=15.967M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::mutex_db>/512_median                 160 us          160 us            9 items_per_second=15.9762M/s size=382.438k
+minimal_node16_tree_full_scan<unodb::mutex_db>/512_stddev               0.182 us        0.182 us            9 items_per_second=18.1623k/s size=0
+minimal_node16_tree_full_scan<unodb::mutex_db>/4096                      1587 us         1587 us          442 items_per_second=12.9079M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::mutex_db>/4096                      1582 us         1582 us          442 items_per_second=12.9418M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::mutex_db>/4096                      1583 us         1583 us          442 items_per_second=12.9377M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::mutex_db>/4096                      1583 us         1583 us          442 items_per_second=12.939M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::mutex_db>/4096                      1583 us         1583 us          442 items_per_second=12.9396M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::mutex_db>/4096                      1582 us         1582 us          442 items_per_second=12.9431M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::mutex_db>/4096                      1583 us         1583 us          442 items_per_second=12.9369M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::mutex_db>/4096                      1589 us         1589 us          442 items_per_second=12.8912M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::mutex_db>/4096                      1584 us         1584 us          442 items_per_second=12.9272M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::mutex_db>/4096_mean                 1584 us         1584 us            9 items_per_second=12.9294M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::mutex_db>/4096_median               1583 us         1583 us            9 items_per_second=12.9377M/s size=2.98816M
+minimal_node16_tree_full_scan<unodb::mutex_db>/4096_stddev               2.21 us         2.21 us            9 items_per_second=17.9902k/s size=0
+minimal_node16_tree_full_scan<unodb::mutex_db>/16383                     7511 us         7511 us           93 items_per_second=10.9055M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::mutex_db>/16383                     7512 us         7511 us           93 items_per_second=10.9053M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::mutex_db>/16383                     7509 us         7509 us           93 items_per_second=10.909M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::mutex_db>/16383                     7509 us         7509 us           93 items_per_second=10.9083M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::mutex_db>/16383                     7510 us         7510 us           93 items_per_second=10.9069M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::mutex_db>/16383                     7513 us         7513 us           93 items_per_second=10.9029M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::mutex_db>/16383                     7519 us         7519 us           93 items_per_second=10.8945M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::mutex_db>/16383                     7527 us         7527 us           93 items_per_second=10.8832M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::mutex_db>/16383                     7518 us         7518 us           93 items_per_second=10.8964M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::mutex_db>/16383_mean                7514 us         7514 us            9 items_per_second=10.9013M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::mutex_db>/16383_median              7512 us         7511 us            9 items_per_second=10.9053M/s size=11.9524M
+minimal_node16_tree_full_scan<unodb::mutex_db>/16383_stddev              5.81 us         5.85 us            9 items_per_second=8.47699k/s size=0
+minimal_node16_tree_random_gets<unodb::mutex_db>/10                     0.524 us        0.526 us      1331153 items_per_second=1.90113M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::mutex_db>/10                     0.525 us        0.526 us      1331153 items_per_second=1.90015M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::mutex_db>/10                     0.525 us        0.526 us      1331153 items_per_second=1.90012M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::mutex_db>/10                     0.524 us        0.526 us      1331153 items_per_second=1.90134M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::mutex_db>/10                     0.525 us        0.527 us      1331153 items_per_second=1.89842M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::mutex_db>/10                     0.525 us        0.527 us      1331153 items_per_second=1.89843M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::mutex_db>/10                     0.525 us        0.527 us      1331153 items_per_second=1.89835M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::mutex_db>/10                     0.525 us        0.527 us      1331153 items_per_second=1.89841M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::mutex_db>/10                     0.524 us        0.526 us      1331153 items_per_second=1.90023M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::mutex_db>/10_mean                0.525 us        0.526 us            9 items_per_second=1.89962M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::mutex_db>/10_median              0.525 us        0.526 us            9 items_per_second=1.90012M/s size=7.43945k
+minimal_node16_tree_random_gets<unodb::mutex_db>/10_stddev              0.000 us        0.000 us            9 items_per_second=1.22644k/s size=0
+minimal_node16_tree_random_gets<unodb::mutex_db>/64                     0.538 us        0.539 us      1300064 items_per_second=1.85426M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::mutex_db>/64                     0.537 us        0.538 us      1300064 items_per_second=1.8576M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::mutex_db>/64                     0.537 us        0.538 us      1300064 items_per_second=1.85797M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::mutex_db>/64                     0.537 us        0.538 us      1300064 items_per_second=1.85797M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::mutex_db>/64                     0.538 us        0.539 us      1300064 items_per_second=1.85439M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::mutex_db>/64                     0.537 us        0.539 us      1300064 items_per_second=1.85674M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::mutex_db>/64                     0.537 us        0.539 us      1300064 items_per_second=1.8557M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::mutex_db>/64                     0.538 us        0.539 us      1300064 items_per_second=1.85486M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::mutex_db>/64                     0.537 us        0.539 us      1300064 items_per_second=1.8558M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::mutex_db>/64_mean                0.537 us        0.539 us            9 items_per_second=1.85614M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::mutex_db>/64_median              0.537 us        0.539 us            9 items_per_second=1.8558M/s size=47.6406k
+minimal_node16_tree_random_gets<unodb::mutex_db>/64_stddev              0.000 us        0.000 us            9 items_per_second=1.4902k/s size=0
+minimal_node16_tree_random_gets<unodb::mutex_db>/512                    0.552 us        0.553 us      1267693 items_per_second=1.80828M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::mutex_db>/512                    0.552 us        0.553 us      1267693 items_per_second=1.80722M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::mutex_db>/512                    0.551 us        0.552 us      1267693 items_per_second=1.81024M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::mutex_db>/512                    0.551 us        0.552 us      1267693 items_per_second=1.81118M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::mutex_db>/512                    0.551 us        0.553 us      1267693 items_per_second=1.80947M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::mutex_db>/512                    0.551 us        0.552 us      1267693 items_per_second=1.81064M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::mutex_db>/512                    0.552 us        0.553 us      1267693 items_per_second=1.80731M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::mutex_db>/512                    0.552 us        0.553 us      1267693 items_per_second=1.80817M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::mutex_db>/512                    0.551 us        0.552 us      1267693 items_per_second=1.81054M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::mutex_db>/512_mean               0.551 us        0.553 us            9 items_per_second=1.80923M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::mutex_db>/512_median             0.551 us        0.553 us            9 items_per_second=1.80947M/s size=382.438k
+minimal_node16_tree_random_gets<unodb::mutex_db>/512_stddev             0.000 us        0.000 us            9 items_per_second=1.51404k/s size=0
+minimal_node16_tree_random_gets<unodb::mutex_db>/4096                   0.591 us        0.592 us      1172406 items_per_second=1.68886M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::mutex_db>/4096                   0.593 us        0.594 us      1172406 items_per_second=1.68317M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::mutex_db>/4096                   0.591 us        0.592 us      1172406 items_per_second=1.68779M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::mutex_db>/4096                   0.591 us        0.592 us      1172406 items_per_second=1.68806M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::mutex_db>/4096                   0.592 us        0.594 us      1172406 items_per_second=1.68463M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::mutex_db>/4096                   0.591 us        0.593 us      1172406 items_per_second=1.6873M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::mutex_db>/4096                   0.590 us        0.592 us      1172406 items_per_second=1.68901M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::mutex_db>/4096                   0.591 us        0.593 us      1172406 items_per_second=1.6864M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::mutex_db>/4096                   0.591 us        0.592 us      1172406 items_per_second=1.6886M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::mutex_db>/4096_mean              0.591 us        0.593 us            9 items_per_second=1.68709M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::mutex_db>/4096_median            0.591 us        0.592 us            9 items_per_second=1.68779M/s size=2.98816M
+minimal_node16_tree_random_gets<unodb::mutex_db>/4096_stddev            0.001 us        0.001 us            9 items_per_second=2.01606k/s size=0
+minimal_node16_tree_random_gets<unodb::mutex_db>/16383                  0.655 us        0.660 us      1055607 items_per_second=1.51531M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::mutex_db>/16383                  0.654 us        0.659 us      1055607 items_per_second=1.5177M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::mutex_db>/16383                  0.653 us        0.658 us      1055607 items_per_second=1.51954M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::mutex_db>/16383                  0.651 us        0.656 us      1055607 items_per_second=1.52406M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::mutex_db>/16383                  0.654 us        0.659 us      1055607 items_per_second=1.5175M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::mutex_db>/16383                  0.652 us        0.657 us      1055607 items_per_second=1.52285M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::mutex_db>/16383                  0.651 us        0.656 us      1055607 items_per_second=1.5238M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::mutex_db>/16383                  0.653 us        0.658 us      1055607 items_per_second=1.52044M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::mutex_db>/16383                  0.653 us        0.658 us      1055607 items_per_second=1.51982M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::mutex_db>/16383_mean             0.653 us        0.658 us            9 items_per_second=1.52011M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::mutex_db>/16383_median           0.653 us        0.658 us            9 items_per_second=1.51982M/s size=11.9524M
+minimal_node16_tree_random_gets<unodb::mutex_db>/16383_stddev           0.001 us        0.001 us            9 items_per_second=3.02142k/s size=0
+full_node16_tree_full_scan<unodb::mutex_db>/64                           2.24 us         2.24 us       312796 items_per_second=28.6165M/s size=7.9541k
+full_node16_tree_full_scan<unodb::mutex_db>/64                           2.24 us         2.24 us       312796 items_per_second=28.6122M/s size=7.9541k
+full_node16_tree_full_scan<unodb::mutex_db>/64                           2.24 us         2.24 us       312796 items_per_second=28.6222M/s size=7.9541k
+full_node16_tree_full_scan<unodb::mutex_db>/64                           2.24 us         2.24 us       312796 items_per_second=28.5527M/s size=7.9541k
+full_node16_tree_full_scan<unodb::mutex_db>/64                           2.24 us         2.24 us       312796 items_per_second=28.5595M/s size=7.9541k
+full_node16_tree_full_scan<unodb::mutex_db>/64                           2.24 us         2.24 us       312796 items_per_second=28.5604M/s size=7.9541k
+full_node16_tree_full_scan<unodb::mutex_db>/64                           2.25 us         2.25 us       312796 items_per_second=28.4797M/s size=7.9541k
+full_node16_tree_full_scan<unodb::mutex_db>/64                           2.24 us         2.24 us       312796 items_per_second=28.5238M/s size=7.9541k
+full_node16_tree_full_scan<unodb::mutex_db>/64                           2.24 us         2.24 us       312796 items_per_second=28.5497M/s size=7.9541k
+full_node16_tree_full_scan<unodb::mutex_db>/64_mean                      2.24 us         2.24 us            9 items_per_second=28.5641M/s size=7.9541k
+full_node16_tree_full_scan<unodb::mutex_db>/64_median                    2.24 us         2.24 us            9 items_per_second=28.5595M/s size=7.9541k
+full_node16_tree_full_scan<unodb::mutex_db>/64_stddev                   0.004 us        0.004 us            9 items_per_second=46.8368k/s size=0
+full_node16_tree_full_scan<unodb::mutex_db>/512                          17.3 us         17.3 us        40500 items_per_second=29.6301M/s size=61.9697k
+full_node16_tree_full_scan<unodb::mutex_db>/512                          17.2 us         17.2 us        40500 items_per_second=29.7039M/s size=61.9697k
+full_node16_tree_full_scan<unodb::mutex_db>/512                          17.2 us         17.2 us        40500 items_per_second=29.7049M/s size=61.9697k
+full_node16_tree_full_scan<unodb::mutex_db>/512                          17.3 us         17.3 us        40500 items_per_second=29.656M/s size=61.9697k
+full_node16_tree_full_scan<unodb::mutex_db>/512                          17.3 us         17.3 us        40500 items_per_second=29.5586M/s size=61.9697k
+full_node16_tree_full_scan<unodb::mutex_db>/512                          17.3 us         17.3 us        40500 items_per_second=29.6377M/s size=61.9697k
+full_node16_tree_full_scan<unodb::mutex_db>/512                          17.3 us         17.3 us        40500 items_per_second=29.6783M/s size=61.9697k
+full_node16_tree_full_scan<unodb::mutex_db>/512                          17.3 us         17.3 us        40500 items_per_second=29.625M/s size=61.9697k
+full_node16_tree_full_scan<unodb::mutex_db>/512                          17.2 us         17.2 us        40500 items_per_second=29.6953M/s size=61.9697k
+full_node16_tree_full_scan<unodb::mutex_db>/512_mean                     17.3 us         17.3 us            9 items_per_second=29.6544M/s size=61.9697k
+full_node16_tree_full_scan<unodb::mutex_db>/512_median                   17.3 us         17.3 us            9 items_per_second=29.656M/s size=61.9697k
+full_node16_tree_full_scan<unodb::mutex_db>/512_stddev                  0.028 us        0.028 us            9 items_per_second=47.6462k/s size=0
+full_node16_tree_full_scan<unodb::mutex_db>/4096                          159 us          159 us         4402 items_per_second=25.7639M/s size=494.813k
+full_node16_tree_full_scan<unodb::mutex_db>/4096                          159 us          159 us         4402 items_per_second=25.7628M/s size=494.813k
+full_node16_tree_full_scan<unodb::mutex_db>/4096                          159 us          159 us         4402 items_per_second=25.7317M/s size=494.813k
+full_node16_tree_full_scan<unodb::mutex_db>/4096                          159 us          159 us         4402 items_per_second=25.7455M/s size=494.813k
+full_node16_tree_full_scan<unodb::mutex_db>/4096                          159 us          159 us         4402 items_per_second=25.7738M/s size=494.813k
+full_node16_tree_full_scan<unodb::mutex_db>/4096                          159 us          159 us         4402 items_per_second=25.7553M/s size=494.813k
+full_node16_tree_full_scan<unodb::mutex_db>/4096                          159 us          159 us         4402 items_per_second=25.7586M/s size=494.813k
+full_node16_tree_full_scan<unodb::mutex_db>/4096                          159 us          159 us         4402 items_per_second=25.7553M/s size=494.813k
+full_node16_tree_full_scan<unodb::mutex_db>/4096                          159 us          159 us         4402 items_per_second=25.7122M/s size=494.813k
+full_node16_tree_full_scan<unodb::mutex_db>/4096_mean                     159 us          159 us            9 items_per_second=25.751M/s size=494.813k
+full_node16_tree_full_scan<unodb::mutex_db>/4096_median                   159 us          159 us            9 items_per_second=25.7553M/s size=494.813k
+full_node16_tree_full_scan<unodb::mutex_db>/4096_stddev                 0.116 us        0.116 us            9 items_per_second=18.8065k/s size=0
+full_node16_tree_full_scan<unodb::mutex_db>/32768                        1269 us         1269 us          552 items_per_second=25.8276M/s size=3.86476M
+full_node16_tree_full_scan<unodb::mutex_db>/32768                        1269 us         1269 us          552 items_per_second=25.8311M/s size=3.86476M
+full_node16_tree_full_scan<unodb::mutex_db>/32768                        1269 us         1269 us          552 items_per_second=25.8312M/s size=3.86476M
+full_node16_tree_full_scan<unodb::mutex_db>/32768                        1268 us         1268 us          552 items_per_second=25.8338M/s size=3.86476M
+full_node16_tree_full_scan<unodb::mutex_db>/32768                        1268 us         1268 us          552 items_per_second=25.8331M/s size=3.86476M
+full_node16_tree_full_scan<unodb::mutex_db>/32768                        1268 us         1268 us          552 items_per_second=25.8355M/s size=3.86476M
+full_node16_tree_full_scan<unodb::mutex_db>/32768                        1269 us         1269 us          552 items_per_second=25.8253M/s size=3.86476M
+full_node16_tree_full_scan<unodb::mutex_db>/32768                        1271 us         1271 us          552 items_per_second=25.78M/s size=3.86476M
+full_node16_tree_full_scan<unodb::mutex_db>/32768                        1268 us         1268 us          552 items_per_second=25.8344M/s size=3.86476M
+full_node16_tree_full_scan<unodb::mutex_db>/32768_mean                   1269 us         1269 us            9 items_per_second=25.8258M/s size=3.86476M
+full_node16_tree_full_scan<unodb::mutex_db>/32768_median                 1269 us         1269 us            9 items_per_second=25.8312M/s size=3.86476M
+full_node16_tree_full_scan<unodb::mutex_db>/32768_stddev                0.858 us        0.859 us            9 items_per_second=17.4644k/s size=0
+full_node16_tree_full_scan<unodb::mutex_db>/246000                      12355 us        12355 us           57 items_per_second=19.9117M/s size=29.0128M
+full_node16_tree_full_scan<unodb::mutex_db>/246000                      12352 us        12352 us           57 items_per_second=19.9163M/s size=29.0128M
+full_node16_tree_full_scan<unodb::mutex_db>/246000                      12352 us        12352 us           57 items_per_second=19.9151M/s size=29.0128M
+full_node16_tree_full_scan<unodb::mutex_db>/246000                      12350 us        12350 us           57 items_per_second=19.9184M/s size=29.0128M
+full_node16_tree_full_scan<unodb::mutex_db>/246000                      12354 us        12354 us           57 items_per_second=19.9126M/s size=29.0128M
+full_node16_tree_full_scan<unodb::mutex_db>/246000                      12372 us        12373 us           57 items_per_second=19.8828M/s size=29.0128M
+full_node16_tree_full_scan<unodb::mutex_db>/246000                      12367 us        12367 us           57 items_per_second=19.8923M/s size=29.0128M
+full_node16_tree_full_scan<unodb::mutex_db>/246000                      12384 us        12384 us           57 items_per_second=19.8648M/s size=29.0128M
+full_node16_tree_full_scan<unodb::mutex_db>/246000                      12367 us        12367 us           57 items_per_second=19.8915M/s size=29.0128M
+full_node16_tree_full_scan<unodb::mutex_db>/246000_mean                 12361 us        12361 us            9 items_per_second=19.9006M/s size=29.0128M
+full_node16_tree_full_scan<unodb::mutex_db>/246000_median               12355 us        12355 us            9 items_per_second=19.9117M/s size=29.0128M
+full_node16_tree_full_scan<unodb::mutex_db>/246000_stddev                11.6 us         11.6 us            9 items_per_second=18.699k/s size=0
+full_node16_tree_random_gets<unodb::mutex_db>/64                         32.5 us         32.6 us        21498 items_per_second=1.96517M/s size=7.9541k
+full_node16_tree_random_gets<unodb::mutex_db>/64                         32.6 us         32.6 us        21498 items_per_second=1.96245M/s size=7.9541k
+full_node16_tree_random_gets<unodb::mutex_db>/64                         32.5 us         32.6 us        21498 items_per_second=1.96431M/s size=7.9541k
+full_node16_tree_random_gets<unodb::mutex_db>/64                         32.5 us         32.6 us        21498 items_per_second=1.96449M/s size=7.9541k
+full_node16_tree_random_gets<unodb::mutex_db>/64                         32.6 us         32.6 us        21498 items_per_second=1.96355M/s size=7.9541k
+full_node16_tree_random_gets<unodb::mutex_db>/64                         32.6 us         32.6 us        21498 items_per_second=1.96045M/s size=7.9541k
+full_node16_tree_random_gets<unodb::mutex_db>/64                         32.5 us         32.6 us        21498 items_per_second=1.96411M/s size=7.9541k
+full_node16_tree_random_gets<unodb::mutex_db>/64                         32.6 us         32.6 us        21498 items_per_second=1.96261M/s size=7.9541k
+full_node16_tree_random_gets<unodb::mutex_db>/64                         32.6 us         32.6 us        21498 items_per_second=1.9622M/s size=7.9541k
+full_node16_tree_random_gets<unodb::mutex_db>/64_mean                    32.6 us         32.6 us            9 items_per_second=1.96326M/s size=7.9541k
+full_node16_tree_random_gets<unodb::mutex_db>/64_median                  32.6 us         32.6 us            9 items_per_second=1.96355M/s size=7.9541k
+full_node16_tree_random_gets<unodb::mutex_db>/64_stddev                 0.026 us        0.024 us            9 items_per_second=1.46435k/s size=0
+full_node16_tree_random_gets<unodb::mutex_db>/512                         265 us          266 us         2633 items_per_second=1.92772M/s size=61.9697k
+full_node16_tree_random_gets<unodb::mutex_db>/512                         265 us          266 us         2633 items_per_second=1.92831M/s size=61.9697k
+full_node16_tree_random_gets<unodb::mutex_db>/512                         265 us          266 us         2633 items_per_second=1.92819M/s size=61.9697k
+full_node16_tree_random_gets<unodb::mutex_db>/512                         265 us          266 us         2633 items_per_second=1.92681M/s size=61.9697k
+full_node16_tree_random_gets<unodb::mutex_db>/512                         265 us          266 us         2633 items_per_second=1.92653M/s size=61.9697k
+full_node16_tree_random_gets<unodb::mutex_db>/512                         266 us          266 us         2633 items_per_second=1.92531M/s size=61.9697k
+full_node16_tree_random_gets<unodb::mutex_db>/512                         265 us          266 us         2633 items_per_second=1.92668M/s size=61.9697k
+full_node16_tree_random_gets<unodb::mutex_db>/512                         265 us          266 us         2633 items_per_second=1.92719M/s size=61.9697k
+full_node16_tree_random_gets<unodb::mutex_db>/512                         265 us          266 us         2633 items_per_second=1.92671M/s size=61.9697k
+full_node16_tree_random_gets<unodb::mutex_db>/512_mean                    265 us          266 us            9 items_per_second=1.92705M/s size=61.9697k
+full_node16_tree_random_gets<unodb::mutex_db>/512_median                  265 us          266 us            9 items_per_second=1.92681M/s size=61.9697k
+full_node16_tree_random_gets<unodb::mutex_db>/512_stddev                0.145 us        0.129 us            9 items_per_second=932.972/s size=0
+full_node16_tree_random_gets<unodb::mutex_db>/4096                       2185 us         2188 us          320 items_per_second=1.87223M/s size=494.813k
+full_node16_tree_random_gets<unodb::mutex_db>/4096                       2188 us         2191 us          320 items_per_second=1.86983M/s size=494.813k
+full_node16_tree_random_gets<unodb::mutex_db>/4096                       2192 us         2194 us          320 items_per_second=1.86663M/s size=494.813k
+full_node16_tree_random_gets<unodb::mutex_db>/4096                       2187 us         2189 us          320 items_per_second=1.87138M/s size=494.813k
+full_node16_tree_random_gets<unodb::mutex_db>/4096                       2187 us         2189 us          320 items_per_second=1.87136M/s size=494.813k
+full_node16_tree_random_gets<unodb::mutex_db>/4096                       2190 us         2192 us          320 items_per_second=1.8685M/s size=494.813k
+full_node16_tree_random_gets<unodb::mutex_db>/4096                       2186 us         2189 us          320 items_per_second=1.87142M/s size=494.813k
+full_node16_tree_random_gets<unodb::mutex_db>/4096                       2186 us         2188 us          320 items_per_second=1.87168M/s size=494.813k
+full_node16_tree_random_gets<unodb::mutex_db>/4096                       2186 us         2189 us          320 items_per_second=1.87159M/s size=494.813k
+full_node16_tree_random_gets<unodb::mutex_db>/4096_mean                  2187 us         2190 us            9 items_per_second=1.87051M/s size=494.813k
+full_node16_tree_random_gets<unodb::mutex_db>/4096_median                2187 us         2189 us            9 items_per_second=1.87138M/s size=494.813k
+full_node16_tree_random_gets<unodb::mutex_db>/4096_stddev                2.21 us         2.17 us            9 items_per_second=1.84749k/s size=0
+full_node16_tree_random_gets<unodb::mutex_db>/24600                     13434 us        13448 us           52 items_per_second=1.82924M/s size=2.90157M
+full_node16_tree_random_gets<unodb::mutex_db>/24600                     13414 us        13434 us           52 items_per_second=1.83117M/s size=2.90157M
+full_node16_tree_random_gets<unodb::mutex_db>/24600                     13422 us        13439 us           52 items_per_second=1.83054M/s size=2.90157M
+full_node16_tree_random_gets<unodb::mutex_db>/24600                     13432 us        13449 us           52 items_per_second=1.82908M/s size=2.90157M
+full_node16_tree_random_gets<unodb::mutex_db>/24600                     13427 us        13445 us           52 items_per_second=1.82963M/s size=2.90157M
+full_node16_tree_random_gets<unodb::mutex_db>/24600                     13423 us        13440 us           52 items_per_second=1.83039M/s size=2.90157M
+full_node16_tree_random_gets<unodb::mutex_db>/24600                     13421 us        13438 us           52 items_per_second=1.83057M/s size=2.90157M
+full_node16_tree_random_gets<unodb::mutex_db>/24600                     13471 us        13487 us           52 items_per_second=1.82396M/s size=2.90157M
+full_node16_tree_random_gets<unodb::mutex_db>/24600                     13457 us        13476 us           52 items_per_second=1.82541M/s size=2.90157M
+full_node16_tree_random_gets<unodb::mutex_db>/24600_mean                13434 us        13451 us            9 items_per_second=1.82889M/s size=2.90157M
+full_node16_tree_random_gets<unodb::mutex_db>/24600_median              13427 us        13445 us            9 items_per_second=1.82963M/s size=2.90157M
+full_node16_tree_random_gets<unodb::mutex_db>/24600_stddev               18.5 us         18.4 us            9 items_per_second=2.50127k/s size=0
+full_node16_tree_sequential_delete<unodb::mutex_db>/64                   3.98 us         3.98 us       175966 items_per_second=11.0417M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::mutex_db>/64                   3.98 us         3.98 us       175966 items_per_second=11.049M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::mutex_db>/64                   3.98 us         3.99 us       175966 items_per_second=11.0408M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::mutex_db>/64                   3.98 us         3.98 us       175966 items_per_second=11.0441M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::mutex_db>/64                   3.98 us         3.99 us       175966 items_per_second=11.041M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::mutex_db>/64                   3.98 us         3.98 us       175966 items_per_second=11.0579M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::mutex_db>/64                   3.97 us         3.97 us       175966 items_per_second=11.0757M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::mutex_db>/64                   3.97 us         3.97 us       175966 items_per_second=11.0932M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::mutex_db>/64                   3.98 us         3.98 us       175966 items_per_second=11.046M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::mutex_db>/64_mean              3.98 us         3.98 us            9 items_per_second=11.0544M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::mutex_db>/64_median            3.98 us         3.98 us            9 items_per_second=11.046M/s size=7.9541k
+full_node16_tree_sequential_delete<unodb::mutex_db>/64_stddev           0.006 us        0.007 us            9 items_per_second=18.385k/s size=0
+full_node16_tree_sequential_delete<unodb::mutex_db>/512                  9.37 us         9.32 us        74925 items_per_second=11.8021M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::mutex_db>/512                  9.36 us         9.31 us        74925 items_per_second=11.8098M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::mutex_db>/512                  9.37 us         9.31 us        74925 items_per_second=11.8092M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::mutex_db>/512                  9.44 us         9.39 us        74925 items_per_second=11.7114M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::mutex_db>/512                  9.43 us         9.38 us        74925 items_per_second=11.7309M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::mutex_db>/512                  9.35 us         9.30 us        74925 items_per_second=11.8249M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::mutex_db>/512                  9.34 us         9.30 us        74925 items_per_second=11.8309M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::mutex_db>/512                  9.34 us         9.30 us        74925 items_per_second=11.8311M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::mutex_db>/512                  9.35 us         9.30 us        74925 items_per_second=11.8273M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::mutex_db>/512_mean             9.37 us         9.32 us            9 items_per_second=11.7975M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::mutex_db>/512_median           9.36 us         9.31 us            9 items_per_second=11.8098M/s size=61.9697k
+full_node16_tree_sequential_delete<unodb::mutex_db>/512_stddev          0.038 us        0.036 us            9 items_per_second=44.7876k/s size=0
+full_node16_tree_sequential_delete<unodb::mutex_db>/4096                 24.9 us         24.7 us        28375 items_per_second=11.1488M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::mutex_db>/4096                 24.8 us         24.7 us        28375 items_per_second=11.1549M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::mutex_db>/4096                 24.9 us         24.7 us        28375 items_per_second=11.1305M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::mutex_db>/4096                 24.9 us         24.7 us        28375 items_per_second=11.1533M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::mutex_db>/4096                 24.8 us         24.6 us        28375 items_per_second=11.1676M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::mutex_db>/4096                 24.9 us         24.7 us        28375 items_per_second=11.1554M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::mutex_db>/4096                 24.8 us         24.6 us        28375 items_per_second=11.1569M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::mutex_db>/4096                 25.0 us         24.8 us        28375 items_per_second=11.1063M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::mutex_db>/4096                 24.8 us         24.6 us        28375 items_per_second=11.1601M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::mutex_db>/4096_mean            24.9 us         24.7 us            9 items_per_second=11.1482M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::mutex_db>/4096_median          24.9 us         24.7 us            9 items_per_second=11.1549M/s size=494.813k
+full_node16_tree_sequential_delete<unodb::mutex_db>/4096_stddev         0.043 us        0.041 us            9 items_per_second=18.6652k/s size=0
+full_node16_tree_sequential_delete<unodb::mutex_db>/32768                 120 us          120 us         5856 items_per_second=11.4809M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::mutex_db>/32768                 120 us          120 us         5856 items_per_second=11.492M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::mutex_db>/32768                 120 us          119 us         5856 items_per_second=11.5119M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::mutex_db>/32768                 120 us          120 us         5856 items_per_second=11.4946M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::mutex_db>/32768                 120 us          120 us         5856 items_per_second=11.4953M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::mutex_db>/32768                 120 us          120 us         5856 items_per_second=11.4983M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::mutex_db>/32768                 120 us          120 us         5856 items_per_second=11.5057M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::mutex_db>/32768                 120 us          119 us         5856 items_per_second=11.5094M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::mutex_db>/32768                 120 us          120 us         5856 items_per_second=11.5025M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::mutex_db>/32768_mean            120 us          120 us            9 items_per_second=11.499M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::mutex_db>/32768_median          120 us          120 us            9 items_per_second=11.4983M/s size=3.86476M
+full_node16_tree_sequential_delete<unodb::mutex_db>/32768_stddev        0.095 us        0.100 us            9 items_per_second=9.62559k/s size=0
+full_node16_tree_sequential_delete<unodb::mutex_db>/246000                595 us          591 us         1183 items_per_second=9.30432M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::mutex_db>/246000                595 us          591 us         1183 items_per_second=9.30214M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::mutex_db>/246000                595 us          591 us         1183 items_per_second=9.30001M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::mutex_db>/246000                598 us          595 us         1183 items_per_second=9.24792M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::mutex_db>/246000                598 us          595 us         1183 items_per_second=9.24458M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::mutex_db>/246000                590 us          586 us         1183 items_per_second=9.38351M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::mutex_db>/246000                592 us          588 us         1183 items_per_second=9.34981M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::mutex_db>/246000                598 us          594 us         1183 items_per_second=9.2541M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::mutex_db>/246000                596 us          592 us         1183 items_per_second=9.29024M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::mutex_db>/246000_mean           595 us          592 us            9 items_per_second=9.2974M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::mutex_db>/246000_median         595 us          591 us            9 items_per_second=9.30001M/s size=29.0128M
+full_node16_tree_sequential_delete<unodb::mutex_db>/246000_stddev        2.94 us         2.96 us            9 items_per_second=46.6418k/s size=0
+full_node16_tree_random_delete<unodb::mutex_db>/64                       3.97 us         3.97 us       176304 items_per_second=11.0919M/s size=7.9541k
+full_node16_tree_random_delete<unodb::mutex_db>/64                       3.93 us         3.93 us       176304 items_per_second=11.2013M/s size=7.9541k
+full_node16_tree_random_delete<unodb::mutex_db>/64                       3.97 us         3.97 us       176304 items_per_second=11.0827M/s size=7.9541k
+full_node16_tree_random_delete<unodb::mutex_db>/64                       3.97 us         3.96 us       176304 items_per_second=11.0993M/s size=7.9541k
+full_node16_tree_random_delete<unodb::mutex_db>/64                       3.97 us         3.96 us       176304 items_per_second=11.1004M/s size=7.9541k
+full_node16_tree_random_delete<unodb::mutex_db>/64                       3.98 us         3.98 us       176304 items_per_second=11.0502M/s size=7.9541k
+full_node16_tree_random_delete<unodb::mutex_db>/64                       3.97 us         3.97 us       176304 items_per_second=11.0838M/s size=7.9541k
+full_node16_tree_random_delete<unodb::mutex_db>/64                       3.98 us         3.98 us       176304 items_per_second=11.0549M/s size=7.9541k
+full_node16_tree_random_delete<unodb::mutex_db>/64                       3.99 us         3.99 us       176304 items_per_second=11.0403M/s size=7.9541k
+full_node16_tree_random_delete<unodb::mutex_db>/64_mean                  3.97 us         3.97 us            9 items_per_second=11.0894M/s size=7.9541k
+full_node16_tree_random_delete<unodb::mutex_db>/64_median                3.97 us         3.97 us            9 items_per_second=11.0838M/s size=7.9541k
+full_node16_tree_random_delete<unodb::mutex_db>/64_stddev               0.018 us        0.017 us            9 items_per_second=47.3952k/s size=0
+full_node16_tree_random_delete<unodb::mutex_db>/512                      9.35 us         9.30 us        75169 items_per_second=11.8342M/s size=61.9697k
+full_node16_tree_random_delete<unodb::mutex_db>/512                      9.35 us         9.30 us        75169 items_per_second=11.8331M/s size=61.9697k
+full_node16_tree_random_delete<unodb::mutex_db>/512                      9.36 us         9.31 us        75169 items_per_second=11.8188M/s size=61.9697k
+full_node16_tree_random_delete<unodb::mutex_db>/512                      9.36 us         9.30 us        75169 items_per_second=11.8246M/s size=61.9697k
+full_node16_tree_random_delete<unodb::mutex_db>/512                      9.36 us         9.30 us        75169 items_per_second=11.8262M/s size=61.9697k
+full_node16_tree_random_delete<unodb::mutex_db>/512                      9.36 us         9.30 us        75169 items_per_second=11.8231M/s size=61.9697k
+full_node16_tree_random_delete<unodb::mutex_db>/512                      9.38 us         9.32 us        75169 items_per_second=11.8063M/s size=61.9697k
+full_node16_tree_random_delete<unodb::mutex_db>/512                      9.37 us         9.31 us        75169 items_per_second=11.8142M/s size=61.9697k
+full_node16_tree_random_delete<unodb::mutex_db>/512                      9.35 us         9.29 us        75169 items_per_second=11.8407M/s size=61.9697k
+full_node16_tree_random_delete<unodb::mutex_db>/512_mean                 9.36 us         9.30 us            9 items_per_second=11.8246M/s size=61.9697k
+full_node16_tree_random_delete<unodb::mutex_db>/512_median               9.36 us         9.30 us            9 items_per_second=11.8246M/s size=61.9697k
+full_node16_tree_random_delete<unodb::mutex_db>/512_stddev              0.009 us        0.008 us            9 items_per_second=10.634k/s size=0
+full_node16_tree_random_delete<unodb::mutex_db>/4096                     25.0 us         24.7 us        28320 items_per_second=11.118M/s size=494.813k
+full_node16_tree_random_delete<unodb::mutex_db>/4096                     25.0 us         24.7 us        28320 items_per_second=11.1162M/s size=494.813k
+full_node16_tree_random_delete<unodb::mutex_db>/4096                     24.9 us         24.7 us        28320 items_per_second=11.128M/s size=494.813k
+full_node16_tree_random_delete<unodb::mutex_db>/4096                     25.0 us         24.7 us        28320 items_per_second=11.1149M/s size=494.813k
+full_node16_tree_random_delete<unodb::mutex_db>/4096                     25.0 us         24.7 us        28320 items_per_second=11.1114M/s size=494.813k
+full_node16_tree_random_delete<unodb::mutex_db>/4096                     25.0 us         24.7 us        28320 items_per_second=11.1167M/s size=494.813k
+full_node16_tree_random_delete<unodb::mutex_db>/4096                     24.9 us         24.7 us        28320 items_per_second=11.1239M/s size=494.813k
+full_node16_tree_random_delete<unodb::mutex_db>/4096                     25.0 us         24.8 us        28320 items_per_second=11.1008M/s size=494.813k
+full_node16_tree_random_delete<unodb::mutex_db>/4096                     24.9 us         24.7 us        28320 items_per_second=11.1261M/s size=494.813k
+full_node16_tree_random_delete<unodb::mutex_db>/4096_mean                25.0 us         24.7 us            9 items_per_second=11.1173M/s size=494.813k
+full_node16_tree_random_delete<unodb::mutex_db>/4096_median              25.0 us         24.7 us            9 items_per_second=11.1167M/s size=494.813k
+full_node16_tree_random_delete<unodb::mutex_db>/4096_stddev             0.016 us        0.019 us            9 items_per_second=8.31241k/s size=0
+full_node16_tree_random_delete<unodb::mutex_db>/32768                     126 us          126 us         5562 items_per_second=10.9252M/s size=3.86476M
+full_node16_tree_random_delete<unodb::mutex_db>/32768                     126 us          126 us         5562 items_per_second=10.9162M/s size=3.86476M
+full_node16_tree_random_delete<unodb::mutex_db>/32768                     126 us          126 us         5562 items_per_second=10.9253M/s size=3.86476M
+full_node16_tree_random_delete<unodb::mutex_db>/32768                     127 us          126 us         5562 items_per_second=10.9018M/s size=3.86476M
+full_node16_tree_random_delete<unodb::mutex_db>/32768                     127 us          126 us         5562 items_per_second=10.8992M/s size=3.86476M
+full_node16_tree_random_delete<unodb::mutex_db>/32768                     127 us          126 us         5562 items_per_second=10.8844M/s size=3.86476M
+full_node16_tree_random_delete<unodb::mutex_db>/32768                     127 us          126 us         5562 items_per_second=10.8907M/s size=3.86476M
+full_node16_tree_random_delete<unodb::mutex_db>/32768                     126 us          126 us         5562 items_per_second=10.9123M/s size=3.86476M
+full_node16_tree_random_delete<unodb::mutex_db>/32768                     127 us          126 us         5562 items_per_second=10.9052M/s size=3.86476M
+full_node16_tree_random_delete<unodb::mutex_db>/32768_mean                127 us          126 us            9 items_per_second=10.9067M/s size=3.86476M
+full_node16_tree_random_delete<unodb::mutex_db>/32768_median              127 us          126 us            9 items_per_second=10.9052M/s size=3.86476M
+full_node16_tree_random_delete<unodb::mutex_db>/32768_stddev            0.166 us        0.166 us            9 items_per_second=14.3463k/s size=0
+full_node16_tree_random_delete<unodb::mutex_db>/246000                   1017 us         1014 us          672 items_per_second=5.42338M/s size=29.0128M
+full_node16_tree_random_delete<unodb::mutex_db>/246000                   1025 us         1022 us          672 items_per_second=5.3828M/s size=29.0128M
+full_node16_tree_random_delete<unodb::mutex_db>/246000                   1024 us         1021 us          672 items_per_second=5.38892M/s size=29.0128M
+full_node16_tree_random_delete<unodb::mutex_db>/246000                   1015 us         1011 us          672 items_per_second=5.43748M/s size=29.0128M
+full_node16_tree_random_delete<unodb::mutex_db>/246000                   1022 us         1018 us          672 items_per_second=5.40102M/s size=29.0128M
+full_node16_tree_random_delete<unodb::mutex_db>/246000                   1017 us         1014 us          672 items_per_second=5.42515M/s size=29.0128M
+full_node16_tree_random_delete<unodb::mutex_db>/246000                   1013 us         1010 us          672 items_per_second=5.448M/s size=29.0128M
+full_node16_tree_random_delete<unodb::mutex_db>/246000                   1016 us         1012 us          672 items_per_second=5.43293M/s size=29.0128M
+full_node16_tree_random_delete<unodb::mutex_db>/246000                   1020 us         1017 us          672 items_per_second=5.40892M/s size=29.0128M
+full_node16_tree_random_delete<unodb::mutex_db>/246000_mean              1019 us         1015 us            9 items_per_second=5.41651M/s size=29.0128M
+full_node16_tree_random_delete<unodb::mutex_db>/246000_median            1017 us         1014 us            9 items_per_second=5.42338M/s size=29.0128M
+full_node16_tree_random_delete<unodb::mutex_db>/246000_stddev            4.21 us         4.20 us            9 items_per_second=22.4116k/s size=0
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4                  1.44 us         1.43 us       489557 items_per_second=2.79547M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4                  1.44 us         1.43 us       489557 items_per_second=2.79355M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4                  1.44 us         1.43 us       489557 items_per_second=2.79549M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4                  1.44 us         1.43 us       489557 items_per_second=2.79394M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4                  1.44 us         1.43 us       489557 items_per_second=2.79314M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4                  1.44 us         1.43 us       489557 items_per_second=2.78942M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4                  1.44 us         1.43 us       489557 items_per_second=2.79042M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4                  1.44 us         1.43 us       489557 items_per_second=2.78807M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4                  1.44 us         1.43 us       489557 items_per_second=2.79186M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4_mean             1.44 us         1.43 us            9 items_per_second=2.79237M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4_median           1.44 us         1.43 us            9 items_per_second=2.79314M/s size=10.333k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4_stddev          0.001 us        0.001 us            9 items_per_second=2.62432k/s size=0
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/8                  1.90 us         1.87 us       374279 items_per_second=4.26715M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/8                  1.89 us         1.87 us       374279 items_per_second=4.26884M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/8                  1.89 us         1.87 us       374279 items_per_second=4.2693M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/8                  1.90 us         1.88 us       374279 items_per_second=4.25243M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/8                  1.90 us         1.88 us       374279 items_per_second=4.26124M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/8                  1.90 us         1.88 us       374279 items_per_second=4.2543M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/8                  1.90 us         1.88 us       374279 items_per_second=4.25004M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/8                  1.90 us         1.88 us       374279 items_per_second=4.25246M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/8                  1.89 us         1.87 us       374279 items_per_second=4.27769M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/8_mean             1.90 us         1.88 us            9 items_per_second=4.26149M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/8_median           1.90 us         1.88 us            9 items_per_second=4.26124M/s size=20.3994k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/8_stddev          0.005 us        0.004 us            9 items_per_second=9.72163k/s size=0
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/64                 8.84 us         8.77 us        79779 items_per_second=7.3007M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/64                 8.84 us         8.76 us        79779 items_per_second=7.30312M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/64                 8.85 us         8.77 us        79779 items_per_second=7.30106M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/64                 8.87 us         8.78 us        79779 items_per_second=7.28652M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/64                 8.87 us         8.78 us        79779 items_per_second=7.29019M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/64                 8.84 us         8.76 us        79779 items_per_second=7.30819M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/64                 8.82 us         8.75 us        79779 items_per_second=7.31633M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/64                 8.82 us         8.75 us        79779 items_per_second=7.31773M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/64                 8.83 us         8.74 us        79779 items_per_second=7.31901M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/64_mean            8.84 us         8.76 us            9 items_per_second=7.30476M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/64_median          8.84 us         8.76 us            9 items_per_second=7.30312M/s size=161.954k
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/64_stddev         0.018 us        0.014 us            9 items_per_second=11.6977k/s size=0
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/512                69.2 us         69.0 us        10146 items_per_second=7.42225M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/512                69.2 us         69.0 us        10146 items_per_second=7.42173M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/512                69.2 us         69.0 us        10146 items_per_second=7.41899M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/512                69.0 us         68.8 us        10146 items_per_second=7.44548M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/512                69.0 us         68.8 us        10146 items_per_second=7.44542M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/512                69.0 us         68.8 us        10146 items_per_second=7.43841M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/512                69.0 us         68.8 us        10146 items_per_second=7.44144M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/512                69.1 us         68.9 us        10146 items_per_second=7.43495M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/512                68.9 us         68.7 us        10146 items_per_second=7.45082M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/512_mean           69.0 us         68.9 us            9 items_per_second=7.4355M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/512_median         69.0 us         68.8 us            9 items_per_second=7.43841M/s size=1.26364M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/512_stddev        0.110 us        0.109 us            9 items_per_second=11.804k/s size=0
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4096                599 us          596 us         1174 items_per_second=6.87169M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4096                599 us          596 us         1174 items_per_second=6.87016M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4096                600 us          597 us         1174 items_per_second=6.86517M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4096                598 us          595 us         1174 items_per_second=6.88558M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4096                597 us          594 us         1174 items_per_second=6.89472M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4096                597 us          594 us         1174 items_per_second=6.89355M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4096                597 us          594 us         1174 items_per_second=6.89517M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4096                597 us          594 us         1174 items_per_second=6.8938M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4096                597 us          594 us         1174 items_per_second=6.89321M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4096_mean           598 us          595 us            9 items_per_second=6.88478M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4096_median         597 us          594 us            9 items_per_second=6.89321M/s size=10.1082M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/4096_stddev        1.06 us         1.06 us            9 items_per_second=12.2796k/s size=0
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/16383              3132 us         3130 us          223 items_per_second=5.23444M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/16383              3133 us         3130 us          223 items_per_second=5.23392M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/16383              3135 us         3132 us          223 items_per_second=5.23019M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/16383              3128 us         3126 us          223 items_per_second=5.24121M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/16383              3128 us         3126 us          223 items_per_second=5.2415M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/16383              3131 us         3129 us          223 items_per_second=5.23666M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/16383              3127 us         3124 us          223 items_per_second=5.24358M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/16383              3123 us         3121 us          223 items_per_second=5.2499M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/16383              3124 us         3122 us          223 items_per_second=5.2478M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/16383_mean         3129 us         3127 us            9 items_per_second=5.23991M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/16383_median       3128 us         3126 us            9 items_per_second=5.24121M/s size=40.4299M
+shrink_node48_to_node16_sequentially<unodb::mutex_db>/16383_stddev       3.97 us         3.95 us            9 items_per_second=6.61927k/s size=0
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4                      1.50 us         1.49 us       470157 items_per_second=2.68719M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4                      1.50 us         1.49 us       470157 items_per_second=2.68488M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4                      1.50 us         1.49 us       470157 items_per_second=2.68759M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4                      1.50 us         1.49 us       470157 items_per_second=2.68835M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4                      1.50 us         1.49 us       470157 items_per_second=2.68806M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4                      1.49 us         1.49 us       470157 items_per_second=2.69215M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4                      1.49 us         1.49 us       470157 items_per_second=2.68871M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4                      1.50 us         1.49 us       470157 items_per_second=2.68884M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4                      1.50 us         1.49 us       470157 items_per_second=2.68974M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4_mean                 1.50 us         1.49 us            9 items_per_second=2.68839M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4_median               1.50 us         1.49 us            9 items_per_second=2.68835M/s size=10.1133k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4_stddev              0.001 us        0.001 us            9 items_per_second=1.96178k/s size=0
+shrink_node48_to_node16_randomly<unodb::mutex_db>/8                      2.03 us         2.00 us       349371 items_per_second=3.99149M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/8                      2.03 us         2.00 us       349371 items_per_second=3.99288M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/8                      2.03 us         2.00 us       349371 items_per_second=3.99297M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/8                      2.03 us         2.00 us       349371 items_per_second=3.9927M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/8                      2.03 us         2.01 us       349371 items_per_second=3.98655M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/8                      2.03 us         2.00 us       349371 items_per_second=3.99459M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/8                      2.03 us         2.00 us       349371 items_per_second=3.99792M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/8                      2.03 us         2.00 us       349371 items_per_second=3.99754M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/8                      2.03 us         2.00 us       349371 items_per_second=3.99153M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/8_mean                 2.03 us         2.00 us            9 items_per_second=3.99313M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/8_median               2.03 us         2.00 us            9 items_per_second=3.99288M/s size=20.2891k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/8_stddev              0.002 us        0.002 us            9 items_per_second=3.41525k/s size=0
+shrink_node48_to_node16_randomly<unodb::mutex_db>/64                     9.39 us         9.31 us        75078 items_per_second=6.8743M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/64                     9.40 us         9.32 us        75078 items_per_second=6.86962M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/64                     9.39 us         9.31 us        75078 items_per_second=6.87099M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/64                     9.39 us         9.30 us        75078 items_per_second=6.8822M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/64                     9.39 us         9.30 us        75078 items_per_second=6.88058M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/64                     9.38 us         9.30 us        75078 items_per_second=6.88419M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/64                     9.38 us         9.30 us        75078 items_per_second=6.88314M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/64                     9.37 us         9.29 us        75078 items_per_second=6.88827M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/64                     9.36 us         9.28 us        75078 items_per_second=6.89721M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/64_mean                9.38 us         9.30 us            9 items_per_second=6.88117M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/64_median              9.39 us         9.30 us            9 items_per_second=6.8822M/s size=161.734k
+shrink_node48_to_node16_randomly<unodb::mutex_db>/64_stddev             0.011 us        0.012 us            9 items_per_second=8.70563k/s size=0
+shrink_node48_to_node16_randomly<unodb::mutex_db>/512                    73.1 us         72.7 us         9621 items_per_second=7.04001M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/512                    73.1 us         72.8 us         9621 items_per_second=7.03492M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/512                    73.1 us         72.7 us         9621 items_per_second=7.03899M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/512                    73.3 us         72.9 us         9621 items_per_second=7.02567M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/512                    73.3 us         72.9 us         9621 items_per_second=7.01968M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/512                    73.5 us         73.1 us         9621 items_per_second=7.0007M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/512                    73.5 us         73.1 us         9621 items_per_second=7.00339M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/512                    73.5 us         73.1 us         9621 items_per_second=7.00453M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/512                    73.5 us         73.1 us         9621 items_per_second=7.00314M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/512_mean               73.3 us         72.9 us            9 items_per_second=7.019M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/512_median             73.3 us         72.9 us            9 items_per_second=7.01968M/s size=1.26353M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/512_stddev            0.183 us        0.171 us            9 items_per_second=16.5042k/s size=0
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4096                    623 us          620 us         1130 items_per_second=6.60565M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4096                    623 us          620 us         1130 items_per_second=6.60513M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4096                    624 us          620 us         1130 items_per_second=6.60196M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4096                    623 us          620 us         1130 items_per_second=6.60476M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4096                    624 us          620 us         1130 items_per_second=6.60191M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4096                    625 us          622 us         1130 items_per_second=6.58976M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4096                    624 us          621 us         1130 items_per_second=6.59473M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4096                    625 us          621 us         1130 items_per_second=6.5929M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4096                    624 us          621 us         1130 items_per_second=6.59835M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4096_mean               624 us          621 us            9 items_per_second=6.59946M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4096_median             624 us          620 us            9 items_per_second=6.60191M/s size=10.1081M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/4096_stddev           0.574 us        0.548 us            9 items_per_second=5.82536k/s size=0
+shrink_node48_to_node16_randomly<unodb::mutex_db>/16383                  3827 us         3824 us          183 items_per_second=4.28398M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/16383                  3825 us         3823 us          183 items_per_second=4.28577M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/16383                  3822 us         3820 us          183 items_per_second=4.28844M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/16383                  3818 us         3816 us          183 items_per_second=4.29309M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/16383                  3818 us         3816 us          183 items_per_second=4.29365M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/16383                  3822 us         3820 us          183 items_per_second=4.28819M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/16383                  3825 us         3823 us          183 items_per_second=4.28517M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/16383                  3820 us         3818 us          183 items_per_second=4.29125M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/16383                  3820 us         3818 us          183 items_per_second=4.29079M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/16383_mean             3822 us         3820 us            9 items_per_second=4.28893M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/16383_median           3822 us         3820 us            9 items_per_second=4.28844M/s size=40.4298M
+shrink_node48_to_node16_randomly<unodb::mutex_db>/16383_stddev           3.16 us         3.12 us            9 items_per_second=3.49766k/s size=0
+Comparing unodb::db to unodb::mutex_db (from ./micro_benchmark_node16)
+Benchmark                                                                                            Time             CPU      Time Old      Time New       CPU Old       CPU New
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20                             +0.0945         +0.0941             3             4             3             4
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20                             +0.0945         +0.0944             3             4             3             4
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20                             +0.0914         +0.0939             3             4             3             4
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20                             +0.0846         +0.0876             3             4             3             4
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20                             +0.0869         +0.0885             3             4             3             4
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20                             +0.0875         +0.0895             3             4             3             4
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20                             +0.0857         +0.0884             3             4             3             4
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20                             +0.0929         +0.0942             3             4             3             4
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20                             +0.0904         +0.0912             3             4             3             4
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20_pvalue                       0.0004          0.0004      U Test, Repetitions: 9 vs 9
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20_mean                        +0.0898         +0.0913             3             4             3             4
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20_median                      +0.0929         +0.0942             3             4             3             4
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/20_stddev                      +0.2568         +0.2113             0             0             0             0
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                             +0.1128         +0.1141             9            10             9            10
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                             +0.1116         +0.1131             9            10             9            10
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                             +0.1110         +0.1115             9            10             9            10
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                             +0.1087         +0.1086             9            10             9            10
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                             +0.1115         +0.1118             9            10             9            10
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                             +0.1062         +0.1074             9            10             9            10
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                             +0.1032         +0.1044             9            10             9            10
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                             +0.1018         +0.1025             9            10             9            10
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                             +0.1017         +0.1028             9            10             9            10
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64_pvalue                       0.0004          0.0004      U Test, Repetitions: 9 vs 9
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64_mean                        +0.1076         +0.1085             9            10             9            10
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64_median                      +0.1070         +0.1074             9            10             9            10
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64_stddev                      +1.6545         +1.9363             0             0             0             0
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                            +0.1001         +0.1001            68            75            68            75
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                            +0.1008         +0.1008            68            75            68            75
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                            +0.0999         +0.0999            68            75            68            75
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                            +0.1001         +0.1001            68            75            68            75
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                            +0.0981         +0.0980            68            75            68            75
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                            +0.1020         +0.1019            68            75            68            75
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                            +0.1006         +0.1006            68            75            68            75
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                            +0.1006         +0.1006            68            75            68            75
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                            +0.1006         +0.1006            68            75            68            75
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512_pvalue                      0.0004          0.0004      U Test, Repetitions: 9 vs 9
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512_mean                       +0.1003         +0.1003            68            75            68            75
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512_median                     +0.1001         +0.1001            68            75            68            75
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512_stddev                     -0.5103         -0.5209             0             0             0             0
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                           +0.1418         +0.1417           600           685           600           685
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                           +0.1430         +0.1430           600           686           600           686
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                           +0.1414         +0.1414           600           685           600           685
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                           +0.1460         +0.1460           600           687           599           687
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                           +0.1411         +0.1411           600           684           599           684
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                           +0.1419         +0.1419           599           685           599           684
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                           +0.1409         +0.1409           600           684           600           684
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                           +0.1413         +0.1413           600           684           599           684
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                           +0.1417         +0.1417           600           685           599           684
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096_pvalue                     0.0004          0.0004      U Test, Repetitions: 9 vs 9
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096_mean                      +0.1421         +0.1421           600           685           600           685
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096_median                    +0.1415         +0.1414           600           685           599           684
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096_stddev                    +2.4406         +2.4435             0             1             0             1
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                          +0.0756         +0.0756          3210          3452          3207          3450
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                          +0.0762         +0.0762          3213          3458          3211          3456
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                          +0.0734         +0.0735          3218          3454          3216          3452
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                          +0.0745         +0.0746          3217          3457          3215          3454
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                          +0.0746         +0.0746          3214          3454          3212          3451
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                          +0.0756         +0.0756          3215          3458          3213          3456
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                          +0.0753         +0.0753          3213          3455          3211          3452
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                          +0.0751         +0.0750          3211          3452          3209          3450
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                          +0.0749         +0.0748          3213          3453          3211          3451
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383_pvalue                    0.0004          0.0004      U Test, Repetitions: 9 vs 9
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383_mean                     +0.0750         +0.0750          3214          3455          3212          3453
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383_median                   +0.0749         +0.0749          3213          3454          3211          3452
+grow_node4_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383_stddev                   -0.0870         -0.0650             3             2             3             2
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20                                 +0.0908         +0.0929             4             4             4             4
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20                                 +0.0887         +0.0905             4             4             4             4
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20                                 +0.0895         +0.0915             4             4             4             4
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20                                 +0.1008         +0.1037             4             4             4             4
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20                                 +0.1005         +0.1035             4             4             4             4
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20                                 +0.0977         +0.0997             4             4             4             4
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20                                 +0.0964         +0.0993             4             4             4             4
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20                                 +0.0995         +0.1027             4             4             4             4
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20                                 +0.1001         +0.1030             4             4             4             4
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20_pvalue                           0.0004          0.0004      U Test, Repetitions: 9 vs 9
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20_mean                            +0.0960         +0.0985             4             4             4             4
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20_median                          +0.0969         +0.1001             4             4             4             4
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/20_stddev                          -0.6519         -0.6930             0             0             0             0
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                                 +0.1185         +0.1181             9            10             9            10
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                                 +0.1209         +0.1208             9            10             9            10
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                                 +0.1213         +0.1210             9            10             9            10
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                                 +0.1207         +0.1202             9            10             9            10
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                                 +0.1198         +0.1193             9            10             9            10
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                                 +0.1201         +0.1193             9            10             9            10
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                                 +0.1194         +0.1185             9            10             9            10
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                                 +0.1187         +0.1178             9            10             9            10
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                                 +0.1193         +0.1184             9            10             9            10
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64_pvalue                           0.0004          0.0004      U Test, Repetitions: 9 vs 9
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64_mean                            +0.1199         +0.1193             9            10             9            10
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64_median                          +0.1202         +0.1194             9            10             9            10
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64_stddev                          +1.1175         +1.0755             0             0             0             0
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                                +0.1124         +0.1126            72            80            72            80
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                                +0.1138         +0.1140            72            80            72            80
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                                +0.1136         +0.1139            72            80            72            80
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                                +0.1132         +0.1135            72            80            72            80
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                                +0.1150         +0.1152            72            80            72            80
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                                +0.1138         +0.1141            72            80            72            80
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                                +0.1129         +0.1132            72            80            72            80
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                                +0.1131         +0.1134            72            80            72            80
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                                +0.1146         +0.1149            72            80            72            80
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512_pvalue                          0.0004          0.0004      U Test, Repetitions: 9 vs 9
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512_mean                           +0.1136         +0.1139            72            80            72            80
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512_median                         +0.1136         +0.1139            72            80            72            80
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512_stddev                         +0.3156         +0.3232             0             0             0             0
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1242         +0.1243           650           731           650           730
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1250         +0.1250           651           732           650           732
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1242         +0.1242           650           731           650           731
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1240         +0.1240           650           731           650           730
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1246         +0.1246           650           731           650           731
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1238         +0.1239           650           730           650           730
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1235         +0.1235           651           731           650           731
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1230         +0.1231           651           731           650           730
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1233         +0.1234           650           731           650           730
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096_pvalue                         0.0004          0.0004      U Test, Repetitions: 9 vs 9
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096_mean                          +0.1240         +0.1240           650           731           650           731
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096_median                        +0.1237         +0.1237           650           731           650           730
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096_stddev                        +0.3901         +0.4001             0             0             0             0
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                              +0.0928         +0.0929          3412          3729          3410          3726
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                              +0.0783         +0.0783          3419          3686          3416          3684
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                              +0.0909         +0.0909          3395          3704          3393          3701
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                              +0.0778         +0.0778          3432          3699          3430          3697
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                              +0.0844         +0.0845          3433          3723          3431          3721
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                              +0.0870         +0.0871          3409          3706          3407          3704
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                              +0.0826         +0.0827          3417          3700          3415          3697
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                              +0.0649         +0.0649          3463          3688          3461          3686
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                              +0.0788         +0.0788          3403          3671          3401          3668
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383_pvalue                        0.0004          0.0004      U Test, Repetitions: 9 vs 9
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383_mean                         +0.0819         +0.0819          3420          3701          3418          3698
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383_median                       +0.0826         +0.0827          3417          3700          3415          3697
+grow_node4_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383_stddev                       -0.1222         -0.1185            20            18            20            18
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10                                         +0.2243         +0.2249             9            11             9            11
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10                                         +0.2242         +0.2246             9            11             9            11
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10                                         +0.2230         +0.2236             9            11             9            11
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10                                         +0.2192         +0.2204             9            11             9            11
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10                                         +0.2191         +0.2203             9            11             9            11
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10                                         +0.2033         +0.2031             9            11             9            11
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10                                         +0.2036         +0.2033             9            11             9            11
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10                                         +0.2068         +0.2067             9            11             9            11
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10                                         +0.2071         +0.2065             9            11             9            11
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10_pvalue                                   0.0004          0.0004      U Test, Repetitions: 9 vs 9
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10_mean                                    +0.2145         +0.2148             9            11             9            11
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10_median                                  +0.2182         +0.2194             9            11             9            11
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/10_stddev                                  +0.4438         +0.3478             0             0             0             0
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64                                         +0.2083         +0.2083            63            76            63            76
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64                                         +0.2088         +0.2087            63            76            63            76
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64                                         +0.2105         +0.2105            63            76            63            76
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64                                         +0.2081         +0.2082            63            76            63            76
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64                                         +0.2100         +0.2101            63            76            63            76
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64                                         +0.2067         +0.2065            63            76            63            76
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64                                         +0.2071         +0.2070            63            76            63            76
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64                                         +0.2066         +0.2065            63            76            63            76
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64                                         +0.2073         +0.2072            63            76            63            76
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64_pvalue                                   0.0004          0.0004      U Test, Repetitions: 9 vs 9
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64_mean                                    +0.2081         +0.2081            63            76            63            76
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64_median                                  +0.2075         +0.2074            63            76            63            76
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/64_stddev                                  +0.9829         +0.9388             0             0             0             0
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512                                        +0.2095         +0.2095           548           663           548           663
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512                                        +0.2059         +0.2060           549           662           549           662
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512                                        +0.2080         +0.2080           548           662           548           662
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512                                        +0.2082         +0.2083           549           663           549           663
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512                                        +0.2079         +0.2079           548           662           548           662
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512                                        +0.2069         +0.2070           548           662           548           661
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512                                        +0.2070         +0.2071           548           662           548           662
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512                                        +0.2075         +0.2075           548           662           548           662
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512                                        +0.2056         +0.2057           549           661           549           661
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512_pvalue                                  0.0004          0.0004      U Test, Repetitions: 9 vs 9
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512_mean                                   +0.2074         +0.2074           548           662           548           662
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512_median                                 +0.2075         +0.2075           548           662           548           662
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/512_stddev                                 +1.4624         +1.4941             0             1             0             1
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096                                       +0.1938         +0.1939          5288          6313          5287          6312
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096                                       +0.1934         +0.1935          5290          6313          5289          6312
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096                                       +0.1939         +0.1939          5290          6315          5289          6314
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096                                       +0.1968         +0.1969          5291          6332          5290          6332
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096                                       +0.1933         +0.1934          5296          6319          5295          6318
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096                                       +0.1943         +0.1943          5290          6318          5289          6317
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096                                       +0.1971         +0.1972          5291          6334          5289          6333
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096                                       +0.1933         +0.1934          5293          6315          5291          6315
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096                                       +0.1933         +0.1933          5296          6319          5295          6319
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096_pvalue                                 0.0004          0.0004      U Test, Repetitions: 9 vs 9
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096_mean                                  +0.1943         +0.1944          5292          6320          5290          6319
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096_median                                +0.1942         +0.1943          5291          6318          5289          6317
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/4096_stddev                                +1.8971         +1.9173             3             8             3             8
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383                                      +0.0964         +0.0964         32229         35338         32228         35336
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383                                      +0.0958         +0.0958         32242         35332         32240         35329
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383                                      +0.0958         +0.0958         32236         35325         32234         35322
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383                                      +0.0961         +0.0961         32224         35321         32222         35319
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383                                      +0.0961         +0.0961         32213         35309         32212         35307
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383                                      +0.0961         +0.0961         32170         35262         32169         35259
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383                                      +0.0958         +0.0958         32174         35256         32171         35254
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383                                      +0.0956         +0.0956         32170         35246         32169         35244
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383                                      +0.0967         +0.0967         32187         35300         32185         35298
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383_pvalue                                0.0004          0.0004      U Test, Repetitions: 9 vs 9
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383_mean                                 +0.0961         +0.0961         32205         35299         32203         35296
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383_median                               +0.0961         +0.0961         32213         35309         32212         35307
+node16_sequential_add<[unodb::db vs. unodb::mutex_db]>/16383_stddev                               +0.1766         +0.1841            30            35            30            35
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10                                             +0.1780         +0.1797            10            12            10            12
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10                                             +0.1788         +0.1799            10            12            10            12
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10                                             +0.1784         +0.1800            10            12            10            12
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10                                             +0.1778         +0.1791            10            12            10            12
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10                                             +0.1775         +0.1789            10            12            10            12
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10                                             +0.1816         +0.1831            10            12            10            12
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10                                             +0.1803         +0.1816            10            12            10            12
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10                                             +0.1806         +0.1819            10            12            10            12
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10                                             +0.1784         +0.1800            10            12            10            12
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10_pvalue                                       0.0004          0.0004      U Test, Repetitions: 9 vs 9
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10_mean                                        +0.1790         +0.1805            10            12            10            12
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10_median                                      +0.1799         +0.1813            10            12            10            12
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/10_stddev                                      +0.2236         +0.2514             0             0             0             0
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64                                             +0.1787         +0.1790            66            78            66            78
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64                                             +0.1777         +0.1781            66            78            66            78
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64                                             +0.1761         +0.1764            66            78            66            78
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64                                             +0.1810         +0.1812            66            78            66            78
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64                                             +0.1803         +0.1806            66            78            66            78
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64                                             +0.1785         +0.1788            66            78            66            78
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64                                             +0.1808         +0.1810            66            78            66            78
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64                                             +0.1790         +0.1793            66            78            66            78
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64                                             +0.1783         +0.1786            66            78            66            78
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64_pvalue                                       0.0004          0.0004      U Test, Repetitions: 9 vs 9
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64_mean                                        +0.1789         +0.1792            66            78            66            78
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64_median                                      +0.1792         +0.1795            66            78            66            78
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/64_stddev                                      -0.1896         -0.1936             0             0             0             0
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512                                            +0.1946         +0.1947           577           689           577           689
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512                                            +0.1940         +0.1941           577           689           577           689
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512                                            +0.1950         +0.1950           577           690           577           689
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512                                            +0.1953         +0.1954           578           690           577           690
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512                                            +0.1951         +0.1952           577           690           577           689
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512                                            +0.1949         +0.1950           577           689           577           689
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512                                            +0.1961         +0.1961           577           690           577           690
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512                                            +0.1952         +0.1953           577           690           577           689
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512                                            +0.1963         +0.1964           577           691           577           691
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512_pvalue                                      0.0004          0.0004      U Test, Repetitions: 9 vs 9
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512_mean                                       +0.1952         +0.1952           577           690           577           690
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512_median                                     +0.1949         +0.1950           577           690           577           689
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/512_stddev                                     +1.1900         +1.2073             0             1             0             1
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096                                           +0.1613         +0.1614          6533          7586          6531          7585
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096                                           +0.1650         +0.1649          6538          7616          6537          7615
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096                                           +0.1584         +0.1584          6529          7563          6528          7562
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096                                           +0.1654         +0.1655          6531          7611          6529          7610
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096                                           +0.1602         +0.1603          6538          7585          6536          7584
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096                                           +0.1621         +0.1621          6541          7601          6540          7600
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096                                           +0.1626         +0.1626          6537          7599          6536          7598
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096                                           +0.1605         +0.1605          6532          7580          6530          7579
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096                                           +0.1583         +0.1584          6537          7572          6536          7571
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096_pvalue                                     0.0004          0.0004      U Test, Repetitions: 9 vs 9
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096_mean                                      +0.1615         +0.1616          6535          7590          6534          7589
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096_median                                    +0.1606         +0.1606          6537          7586          6536          7585
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/4096_stddev                                    +3.4805         +3.3785             4            18             4            18
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383                                          +0.1342         +0.1342         35292         40027         35290         40026
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383                                          +0.1016         +0.1016         36180         39855         36177         39854
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383                                          +0.1132         +0.1132         35506         39524         35504         39524
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383                                          +0.1044         +0.1044         36058         39822         36057         39821
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383                                          +0.1312         +0.1312         35209         39829         35207         39828
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383                                          +0.0863         +0.0863         36694         39861         36691         39858
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383                                          +0.0869         +0.0869         36227         39373         36223         39372
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383                                          +0.0994         +0.0994         35692         39240         35689         39238
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383                                          +0.0959         +0.0959         36605         40116         36603         40114
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383_pvalue                                    0.0004          0.0004      U Test, Repetitions: 9 vs 9
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383_mean                                     +0.1057         +0.1057         35940         39739         35938         39737
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383_median                                   +0.1046         +0.1046         36058         39829         36057         39828
+node16_random_add<[unodb::db vs. unodb::mutex_db]>/16383_stddev                                   -0.4574         -0.4573           544           295           544           295
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10                                 +0.2958         +0.2958             2             2             2             2
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10                                 +0.2955         +0.2956             2             2             2             2
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10                                 +0.2987         +0.2987             2             2             2             2
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10                                 +0.2971         +0.2970             2             2             2             2
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10                                 +0.2971         +0.2971             2             2             2             2
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10                                 +0.2966         +0.2966             2             2             2             2
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10                                 +0.2989         +0.2989             2             2             2             2
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10                                 +0.2989         +0.2989             2             2             2             2
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10                                 +0.2979         +0.2979             2             2             2             2
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10_pvalue                           0.0004          0.0004      U Test, Repetitions: 9 vs 9
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10_mean                            +0.2974         +0.2974             2             2             2             2
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10_median                          +0.2979         +0.2979             2             2             2             2
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/10_stddev                          -0.1588         -0.1582             0             0             0             0
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                 +0.2541         +0.2542            14            18            14            18
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                 +0.2574         +0.2574            14            18            14            18
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                 +0.2541         +0.2541            14            18            14            18
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                 +0.2506         +0.2506            14            18            14            18
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                 +0.2491         +0.2491            14            18            14            18
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                 +0.2546         +0.2546            14            18            14            18
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                 +0.2540         +0.2540            14            18            14            18
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                 +0.2551         +0.2551            14            18            14            18
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                 +0.2549         +0.2549            14            18            14            18
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64_pvalue                           0.0004          0.0004      U Test, Repetitions: 9 vs 9
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64_mean                            +0.2538         +0.2538            14            18            14            18
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64_median                          +0.2541         +0.2541            14            18            14            18
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64_stddev                          +0.3958         +0.3919             0             0             0             0
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                +0.2149         +0.2150           132           161           132           161
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                +0.2126         +0.2126           132           160           132           160
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                +0.2152         +0.2152           132           161           132           161
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                +0.2116         +0.2116           132           160           132           160
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                +0.2121         +0.2121           132           160           132           160
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                +0.2124         +0.2124           132           160           132           160
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                +0.2148         +0.2148           132           160           132           160
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                +0.2127         +0.2127           132           160           132           160
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                +0.2116         +0.2116           132           160           132           160
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512_pvalue                          0.0004          0.0004      U Test, Repetitions: 9 vs 9
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512_mean                           +0.2131         +0.2131           132           160           132           160
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512_median                         +0.2125         +0.2125           132           160           132           160
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512_stddev                         +2.4495         +2.4367             0             0             0             0
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1593         +0.1594          1369          1587          1369          1587
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1551         +0.1551          1370          1582          1370          1582
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1562         +0.1562          1369          1583          1369          1583
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1566         +0.1566          1368          1583          1368          1583
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1557         +0.1557          1370          1583          1370          1583
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1558         +0.1558          1369          1582          1369          1582
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1569         +0.1569          1368          1583          1368          1583
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1598         +0.1598          1370          1589          1370          1589
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                               +0.1567         +0.1567          1370          1584          1370          1584
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096_pvalue                         0.0004          0.0004      U Test, Repetitions: 9 vs 9
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096_mean                          +0.1569         +0.1569          1369          1584          1369          1584
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096_median                        +0.1562         +0.1562          1369          1583          1369          1583
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096_stddev                        +2.5644         +2.5679             1             2             1             2
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383                              +0.1294         +0.1294          6651          7511          6651          7511
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383                              +0.1332         +0.1332          6629          7512          6629          7511
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383                              +0.1335         +0.1335          6625          7509          6625          7509
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383                              +0.1335         +0.1335          6625          7509          6625          7509
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383                              +0.1337         +0.1337          6625          7510          6625          7510
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383                              +0.1342         +0.1342          6624          7513          6624          7513
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383                              +0.1329         +0.1329          6637          7519          6637          7519
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383                              +0.1359         +0.1359          6626          7527          6626          7527
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383                              +0.1348         +0.1348          6625          7518          6625          7518
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383_pvalue                        0.0004          0.0004      U Test, Repetitions: 9 vs 9
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383_mean                         +0.1335         +0.1335          6629          7514          6629          7514
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383_median                       +0.1339         +0.1338          6625          7512          6625          7511
+minimal_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/16383_stddev                       -0.3487         -0.3472             9             6             9             6
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10                               +0.0179         +0.0181             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10                               +0.0172         +0.0174             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10                               +0.0168         +0.0168             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10                               +0.0157         +0.0159             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10                               +0.0181         +0.0183             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10                               +0.0188         +0.0195             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10                               +0.0235         +0.0243             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10                               +0.0280         +0.0290             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10                               +0.0259         +0.0268             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10_pvalue                         0.0004          0.0004      U Test, Repetitions: 9 vs 9
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10_mean                          +0.0202         +0.0207             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10_median                        +0.0179         +0.0186             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/10_stddev                        -0.8404         -0.8501             0             0             0             0
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                               +0.0275         +0.0268             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                               +0.0246         +0.0243             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                               +0.0259         +0.0256             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                               +0.0252         +0.0250             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                               +0.0270         +0.0269             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                               +0.0259         +0.0257             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                               +0.0266         +0.0263             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                               +0.0257         +0.0254             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                               +0.0258         +0.0255             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64_pvalue                         0.0004          0.0004      U Test, Repetitions: 9 vs 9
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64_mean                          +0.0260         +0.0257             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64_median                        +0.0264         +0.0261             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64_stddev                        +0.4149         +0.4370             0             0             0             0
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                              +0.0267         +0.0260             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                              +0.0268         +0.0261             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                              +0.0258         +0.0255             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                              +0.0245         +0.0239             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                              +0.0272         +0.0268             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                              +0.0257         +0.0253             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                              +0.0273         +0.0269             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                              +0.0259         +0.0256             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                              +0.0247         +0.0244             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512_pvalue                        0.0004          0.0004      U Test, Repetitions: 9 vs 9
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512_mean                         +0.0261         +0.0256             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512_median                       +0.0257         +0.0253             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512_stddev                       +0.4175         +0.3279             0             0             0             0
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                             +0.0247         +0.0236             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                             +0.0289         +0.0279             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                             +0.0255         +0.0246             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                             +0.0235         +0.0226             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                             +0.0257         +0.0252             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                             +0.0254         +0.0247             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                             +0.0243         +0.0237             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                             +0.0249         +0.0242             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                             +0.0246         +0.0237             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096_pvalue                       0.0004          0.0004      U Test, Repetitions: 9 vs 9
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096_mean                        +0.0253         +0.0245             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096_median                      +0.0251         +0.0242             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096_stddev                      +0.6463         +0.6808             0             0             0             0
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383                            +0.0290         +0.0246             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383                            +0.0270         +0.0226             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383                            +0.0263         +0.0220             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383                            +0.0199         +0.0149             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383                            +0.0275         +0.0231             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383                            +0.0235         +0.0190             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383                            +0.0156         +0.0106             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383                            +0.0184         +0.0134             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383                            +0.0181         +0.0133             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383_pvalue                      0.0004          0.0004      U Test, Repetitions: 9 vs 9
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383_mean                       +0.0228         +0.0182             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383_median                     +0.0255         +0.0211             1             1             1             1
+minimal_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/16383_stddev                     -0.4516         -0.4682             0             0             0             0
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                    +1.5241         +1.5241             1             2             1             2
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                    +1.5224         +1.5224             1             2             1             2
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                    +1.5227         +1.5227             1             2             1             2
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                    +1.5293         +1.5293             1             2             1             2
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                    +1.5298         +1.5299             1             2             1             2
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                    +1.5266         +1.5266             1             2             1             2
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                    +1.5338         +1.5338             1             2             1             2
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                    +1.5265         +1.5265             1             2             1             2
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64                                    +1.5294         +1.5294             1             2             1             2
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64_pvalue                              0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64_mean                               +1.5272         +1.5272             1             2             1             2
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64_median                             +1.5282         +1.5282             1             2             1             2
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/64_stddev                             +4.4295         +4.4337             0             0             0             0
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                   +0.6132         +0.6132            11            17            11            17
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                   +0.6091         +0.6090            11            17            11            17
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                   +0.6068         +0.6068            11            17            11            17
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                   +0.6101         +0.6101            11            17            11            17
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                   +0.6136         +0.6136            11            17            11            17
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                   +0.6106         +0.6106            11            17            11            17
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                   +0.6073         +0.6073            11            17            11            17
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                   +0.6128         +0.6128            11            17            11            17
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512                                   +0.6064         +0.6064            11            17            11            17
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512_pvalue                             0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512_mean                              +0.6100         +0.6100            11            17            11            17
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512_median                            +0.6096         +0.6096            11            17            11            17
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/512_stddev                            +2.0643         +2.0617             0             0             0             0
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                                  +0.3604         +0.3604           117           159           117           159
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                                  +0.3608         +0.3608           117           159           117           159
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                                  +0.3637         +0.3637           117           159           117           159
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                                  +0.3618         +0.3618           117           159           117           159
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                                  +0.3600         +0.3599           117           159           117           159
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                                  +0.3618         +0.3618           117           159           117           159
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                                  +0.3624         +0.3624           117           159           117           159
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                                  +0.3629         +0.3629           117           159           117           159
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096                                  +0.3653         +0.3653           117           159           117           159
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096_pvalue                            0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096_mean                             +0.3621         +0.3621           117           159           117           159
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096_median                           +0.3618         +0.3618           117           159           117           159
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/4096_stddev                           +0.5992         +0.6027             0             0             0             0
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768                                 +0.3429         +0.3429           945          1269           945          1269
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768                                 +0.3425         +0.3425           945          1269           945          1269
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768                                 +0.3427         +0.3427           945          1269           945          1269
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768                                 +0.3423         +0.3423           945          1268           945          1268
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768                                 +0.3425         +0.3425           945          1268           945          1268
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768                                 +0.3400         +0.3400           947          1268           947          1268
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768                                 +0.3429         +0.3429           945          1269           945          1269
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768                                 +0.3453         +0.3453           945          1271           945          1271
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768                                 +0.3388         +0.3388           947          1268           947          1268
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768_pvalue                           0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768_mean                            +0.3422         +0.3422           945          1269           945          1269
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768_median                          +0.3426         +0.3426           945          1269           945          1269
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/32768_stddev                          -0.1073         -0.1047             1             1             1             1
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000                                +0.2530         +0.2530          9860         12355          9860         12355
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000                                +0.2533         +0.2533          9855         12352          9855         12352
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000                                +0.2533         +0.2533          9856         12352          9856         12352
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000                                +0.2492         +0.2492          9886         12350          9886         12350
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000                                +0.2533         +0.2534          9857         12354          9857         12354
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000                                +0.2553         +0.2553          9856         12372          9856         12373
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000                                +0.2541         +0.2541          9861         12367          9861         12367
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000                                +0.2535         +0.2535          9879         12384          9879         12384
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000                                +0.2550         +0.2550          9854         12367          9855         12367
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000_pvalue                          0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000_mean                           +0.2533         +0.2534          9863         12361          9863         12361
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000_median                         +0.2534         +0.2534          9857         12355          9857         12355
+full_node16_tree_full_scan<[unodb::db vs. unodb::mutex_db]>/246000_stddev                         -0.0091         -0.0044            12            12            12            12
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                                  +0.0355         +0.0339            31            33            31            33
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                                  +0.0378         +0.0364            31            33            31            33
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                                  +0.0358         +0.0346            31            33            31            33
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                                  +0.0365         +0.0353            31            33            31            33
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                                  +0.0363         +0.0351            31            33            31            33
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                                  +0.0385         +0.0371            31            33            31            33
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                                  +0.0361         +0.0349            31            33            31            33
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                                  +0.0369         +0.0357            31            33            31            33
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64                                  +0.0374         +0.0363            31            33            31            33
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64_pvalue                            0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64_mean                             +0.0367         +0.0355            31            33            31            33
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64_median                           +0.0364         +0.0353            31            33            31            33
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/64_stddev                           +1.4670         +1.3082             0             0             0             0
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                                 +0.0298         +0.0284           258           265           258           266
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                                 +0.0272         +0.0259           258           265           259           266
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                                 +0.0284         +0.0270           258           265           259           266
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                                 +0.0292         +0.0278           258           265           259           266
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                                 +0.0288         +0.0273           258           265           259           266
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                                 +0.0309         +0.0294           258           266           258           266
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                                 +0.0306         +0.0292           258           265           258           266
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                                 +0.0290         +0.0278           258           265           258           266
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512                                 +0.0295         +0.0281           258           265           258           266
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512_pvalue                           0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512_mean                            +0.0293         +0.0279           258           265           258           266
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512_median                          +0.0293         +0.0280           258           265           258           266
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/512_stddev                          -0.2797         -0.3517             0             0             0             0
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                                +0.0285         +0.0270          2124          2185          2130          2188
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                                +0.0301         +0.0284          2124          2188          2130          2191
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                                +0.0320         +0.0302          2124          2192          2130          2194
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                                +0.0286         +0.0267          2126          2187          2132          2189
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                                +0.0291         +0.0273          2125          2187          2131          2189
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                                +0.0307         +0.0290          2125          2190          2130          2192
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                                +0.0292         +0.0274          2124          2186          2130          2189
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                                +0.0289         +0.0271          2125          2186          2131          2188
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096                                +0.0291         +0.0273          2125          2186          2130          2189
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096_pvalue                          0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096_mean                           +0.0296         +0.0278          2125          2187          2131          2190
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096_median                         +0.0292         +0.0274          2125          2187          2130          2189
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/4096_stddev                         +3.6758         +3.0306             0             2             1             2
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600                               +0.0284         +0.0268         13063         13434         13098         13448
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600                               +0.0277         +0.0267         13053         13414         13085         13434
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600                               +0.0283         +0.0270         13053         13422         13086         13439
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600                               +0.0300         +0.0287         13042         13432         13074         13449
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600                               +0.0287         +0.0275         13053         13427         13085         13445
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600                               +0.0286         +0.0274         13050         13423         13082         13440
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600                               +0.0285         +0.0273         13049         13421         13081         13438
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600                               +0.0323         +0.0312         13049         13471         13080         13487
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600                               +0.0321         +0.0311         13039         13457         13070         13476
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600_pvalue                         0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600_mean                          +0.0294         +0.0282         13050         13434         13082         13451
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600_median                        +0.0289         +0.0278         13050         13427         13082         13445
+full_node16_tree_random_gets<[unodb::db vs. unodb::mutex_db]>/24600_stddev                        +1.6285         +1.3060             7            18             8            18
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64                            +0.1801         +0.1807             3             4             3             4
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64                            +0.1809         +0.1816             3             4             3             4
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64                            +0.1786         +0.1798             3             4             3             4
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64                            +0.1683         +0.1710             3             4             3             4
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64                            +0.1688         +0.1712             3             4             3             4
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64                            +0.1624         +0.1634             3             4             3             4
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64                            +0.1613         +0.1617             3             4             3             4
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64                            +0.1648         +0.1656             3             4             3             4
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64                            +0.1633         +0.1633             3             4             3             4
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64_pvalue                      0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64_mean                       +0.1698         +0.1709             3             4             3             4
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64_median                     +0.1683         +0.1707             3             4             3             4
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/64_stddev                     -0.7092         -0.6798             0             0             0             0
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512                           +0.1769         +0.1777             8             9             8             9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512                           +0.1776         +0.1781             8             9             8             9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512                           +0.1776         +0.1781             8             9             8             9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512                           +0.1717         +0.1727             8             9             8             9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512                           +0.1703         +0.1713             8             9             8             9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512                           +0.1703         +0.1701             8             9             8             9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512                           +0.1685         +0.1686             8             9             8             9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512                           +0.1684         +0.1687             8             9             8             9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512                           +0.1687         +0.1689             8             9             8             9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512_pvalue                     0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512_mean                      +0.1722         +0.1727             8             9             8             9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512_median                    +0.1713         +0.1708             8             9             8             9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/512_stddev                    -0.0483         -0.0733             0             0             0             0
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096                          +0.1752         +0.1740            21            25            21            25
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096                          +0.1735         +0.1726            21            25            21            25
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096                          +0.1733         +0.1733            21            25            21            25
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096                          +0.1689         +0.1673            21            25            21            25
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096                          +0.1683         +0.1667            21            25            21            25
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096                          +0.1786         +0.1784            21            25            21            25
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096                          +0.1780         +0.1780            21            25            21            25
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096                          +0.1792         +0.1784            21            25            21            25
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096                          +0.1731         +0.1716            21            25            21            25
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096_pvalue                    0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096_mean                     +0.1742         +0.1734            21            25            21            25
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096_median                   +0.1737         +0.1726            21            25            21            25
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/4096_stddev                   -0.2926         -0.4047             0             0             0             0
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768                         +0.1800         +0.1788           102           120           102           120
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768                         +0.1801         +0.1788           102           120           101           120
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768                         +0.1744         +0.1730           102           120           102           119
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768                         +0.1806         +0.1794           102           120           101           120
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768                         +0.1807         +0.1794           102           120           101           120
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768                         +0.1783         +0.1774           102           120           102           120
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768                         +0.1773         +0.1764           102           120           102           120
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768                         +0.1795         +0.1784           102           120           101           119
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768                         +0.1802         +0.1789           102           120           101           120
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768_pvalue                   0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768_mean                    +0.1790         +0.1778           102           120           102           120
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768_median                  +0.1797         +0.1782           102           120           101           120
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/32768_stddev                  -0.3111         -0.2971             0             0             0             0
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000                        +0.1403         +0.1377           521           595           520           591
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000                        +0.1406         +0.1381           521           595           520           591
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000                        +0.1446         +0.1421           520           595           518           591
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000                        +0.1565         +0.1540           517           598           515           595
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000                        +0.1566         +0.1542           517           598           515           595
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000                        +0.1372         +0.1346           519           590           517           586
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000                        +0.1422         +0.1396           518           592           516           588
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000                        +0.1607         +0.1581           515           598           513           594
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000                        +0.1563         +0.1536           515           596           513           592
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000_pvalue                  0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000_mean                   +0.1483         +0.1457           518           595           516           592
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000_median                 +0.1482         +0.1457           518           595           516           591
+full_node16_tree_sequential_delete<[unodb::db vs. unodb::mutex_db]>/246000_stddev                 +0.2454         +0.2601             2             3             2             3
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64                                +0.2094         +0.2114             3             4             3             4
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64                                +0.1971         +0.1998             3             4             3             4
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64                                +0.2122         +0.2138             3             4             3             4
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64                                +0.2174         +0.2174             3             4             3             4
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64                                +0.2163         +0.2163             3             4             3             4
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64                                +0.2157         +0.2168             3             4             3             4
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64                                +0.2099         +0.2120             3             4             3             4
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64                                +0.2106         +0.2124             3             4             3             4
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64                                +0.2162         +0.2174             3             4             3             4
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64_pvalue                          0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64_mean                           +0.2116         +0.2130             3             4             3             4
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64_median                         +0.2113         +0.2126             3             4             3             4
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/64_stddev                         +0.9326         +1.0364             0             0             0             0
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512                               +0.1922         +0.1921             8             9             8             9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512                               +0.1924         +0.1927             8             9             8             9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512                               +0.1921         +0.1928             8             9             8             9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512                               +0.1912         +0.1912             8             9             8             9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512                               +0.1912         +0.1912             8             9             8             9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512                               +0.1925         +0.1921             8             9             8             9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512                               +0.1944         +0.1939             8             9             8             9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512                               +0.1938         +0.1934             8             9             8             9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512                               +0.1915         +0.1910             8             9             8             9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512_pvalue                         0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512_mean                          +0.1924         +0.1923             8             9             8             9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512_median                        +0.1926         +0.1922             8             9             8             9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/512_stddev                        +0.5420         +0.6703             0             0             0             0
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096                              +0.1904         +0.1908            21            25            21            25
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096                              +0.1911         +0.1914            21            25            21            25
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096                              +0.1886         +0.1889            21            25            21            25
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096                              +0.1911         +0.1916            21            25            21            25
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096                              +0.1917         +0.1922            21            25            21            25
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096                              +0.1914         +0.1918            21            25            21            25
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096                              +0.1896         +0.1901            21            25            21            25
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096                              +0.1908         +0.1916            21            25            21            25
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096                              +0.1889         +0.1896            21            25            21            25
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096_pvalue                        0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096_mean                         +0.1904         +0.1909            21            25            21            25
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096_median                       +0.1905         +0.1910            21            25            21            25
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/4096_stddev                       +0.2897         +0.6394             0             0             0             0
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768                             +0.1691         +0.1712           108           126           107           126
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768                             +0.1705         +0.1727           108           126           107           126
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768                             +0.1709         +0.1728           108           126           107           126
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768                             +0.1712         +0.1734           108           127           107           126
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768                             +0.1702         +0.1725           108           127           108           126
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768                             +0.1755         +0.1777           108           127           107           126
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768                             +0.1761         +0.1783           108           127           107           126
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768                             +0.1732         +0.1755           108           126           107           126
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768                             +0.1740         +0.1763           108           127           107           126
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768_pvalue                       0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768_mean                        +0.1723         +0.1745           108           127           107           126
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768_median                      +0.1731         +0.1750           108           127           107           126
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/32768_stddev                      +0.0535         +0.0693             0             0             0             0
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000                            +0.0640         +0.0643           956          1017           953          1014
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000                            +0.0789         +0.0792           950          1025           947          1022
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000                            +0.0839         +0.0842           945          1024           941          1021
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000                            +0.0776         +0.0780           942          1015           938          1011
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000                            +0.0713         +0.0716           954          1022           950          1018
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000                            +0.0743         +0.0747           947          1017           943          1014
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000                            +0.0728         +0.0733           944          1013           941          1010
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000                            +0.0703         +0.0706           949          1016           946          1012
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000                            +0.0679         +0.0684           955          1020           952          1017
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000_pvalue                      0.0004          0.0004      U Test, Repetitions: 9 vs 9
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000_mean                       +0.0734         +0.0738           949          1019           946          1015
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000_median                     +0.0722         +0.0725           949          1017           946          1014
+full_node16_tree_random_delete<[unodb::db vs. unodb::mutex_db]>/246000_stddev                     -0.1850         -0.1861             5             4             5             4
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4                           +0.0691         +0.0654             1             1             1             1
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4                           +0.0696         +0.0663             1             1             1             1
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4                           +0.0677         +0.0650             1             1             1             1
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4                           +0.0737         +0.0697             1             1             1             1
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4                           +0.0726         +0.0682             1             1             1             1
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4                           +0.0756         +0.0727             1             1             1             1
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4                           +0.0717         +0.0690             1             1             1             1
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4                           +0.0706         +0.0701             1             1             1             1
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4                           +0.0679         +0.0676             1             1             1             1
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4_pvalue                     0.0004          0.0004      U Test, Repetitions: 9 vs 9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4_mean                      +0.0709         +0.0682             1             1             1             1
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4_median                    +0.0710         +0.0679             1             1             1             1
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4_stddev                    -0.7191         -0.4019             0             0             0             0
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8                           +0.0898         +0.0907             2             2             2             2
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8                           +0.0906         +0.0922             2             2             2             2
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8                           +0.0895         +0.0915             2             2             2             2
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8                           +0.0892         +0.0926             2             2             2             2
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8                           +0.0867         +0.0908             2             2             2             2
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8                           +0.0899         +0.0938             2             2             2             2
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8                           +0.0948         +0.0969             2             2             2             2
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8                           +0.0945         +0.0967             2             2             2             2
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8                           +0.0863         +0.0887             2             2             2             2
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8_pvalue                     0.0004          0.0004      U Test, Repetitions: 9 vs 9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8_mean                      +0.0902         +0.0926             2             2             2             2
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8_median                    +0.0917         +0.0929             2             2             2             2
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/8_stddev                    +0.1308         +0.8474             0             0             0             0
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                          +0.1200         +0.1167             8             9             8             9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                          +0.1206         +0.1173             8             9             8             9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                          +0.1219         +0.1184             8             9             8             9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                          +0.1285         +0.1240             8             9             8             9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                          +0.1294         +0.1246             8             9             8             9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                          +0.1174         +0.1159             8             9             8             9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                          +0.1200         +0.1183             8             9             8             9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                          +0.1204         +0.1192             8             9             8             9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64                          +0.1214         +0.1186             8             9             8             9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64_pvalue                    0.0004          0.0004      U Test, Repetitions: 9 vs 9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64_mean                     +0.1222         +0.1192             8             9             8             9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64_median                   +0.1223         +0.1203             8             9             8             9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/64_stddev                   +0.0367         -0.1501             0             0             0             0
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                         +0.0831         +0.0845            64            69            64            69
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                         +0.0842         +0.0854            64            69            64            69
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                         +0.0841         +0.0854            64            69            64            69
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                         +0.0833         +0.0846            64            69            63            69
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                         +0.0838         +0.0851            64            69            63            69
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                         +0.0965         +0.0978            63            69            63            69
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                         +0.0944         +0.0957            63            69            63            69
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                         +0.0964         +0.0977            63            69            63            69
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512                         +0.0960         +0.0973            63            69            63            69
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512_pvalue                   0.0004          0.0004      U Test, Repetitions: 9 vs 9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512_mean                    +0.0890         +0.0904            63            69            63            69
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512_median                  +0.0849         +0.0861            64            69            63            69
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/512_stddev                  -0.7443         -0.7435             0             0             0             0
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                        +0.0992         +0.0997           545           599           542           596
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                        +0.1009         +0.1013           545           599           541           596
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                        +0.1021         +0.1026           544           600           541           597
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                        +0.0965         +0.0970           545           598           542           595
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                        +0.0963         +0.0966           545           597           542           594
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                        +0.0967         +0.0971           545           597           542           594
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                        +0.0971         +0.0976           544           597           541           594
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                        +0.0983         +0.0987           544           597           541           594
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096                        +0.0975         +0.0980           544           597           541           594
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096_pvalue                  0.0004          0.0004      U Test, Repetitions: 9 vs 9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096_mean                   +0.0983         +0.0987           545           598           541           595
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096_median                 +0.0972         +0.0976           545           597           541           594
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/4096_stddev                 +1.1603         +1.3040             0             1             0             1
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                       +0.0696         +0.0697          2928          3132          2926          3130
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                       +0.0710         +0.0710          2925          3133          2923          3130
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                       +0.0733         +0.0733          2921          3135          2919          3132
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                       +0.0699         +0.0699          2924          3128          2922          3126
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                       +0.0705         +0.0705          2922          3128          2920          3126
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                       +0.0719         +0.0720          2921          3131          2918          3129
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                       +0.0690         +0.0690          2925          3127          2923          3124
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                       +0.0677         +0.0678          2925          3123          2923          3121
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383                       +0.0681         +0.0681          2925          3124          2923          3122
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383_pvalue                 0.0004          0.0004      U Test, Repetitions: 9 vs 9
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383_mean                  +0.0701         +0.0701          2924          3129          2922          3127
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383_median                +0.0695         +0.0695          2925          3128          2923          3126
+shrink_node48_to_node16_sequentially<[unodb::db vs. unodb::mutex_db]>/16383_stddev                +0.6504         +0.6409             2             4             2             4
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4                               +0.0568         +0.0596             1             1             1             1
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4                               +0.0521         +0.0545             1             1             1             1
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4                               +0.0467         +0.0492             1             1             1             1
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4                               +0.0514         +0.0512             1             1             1             1
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4                               +0.0508         +0.0514             1             1             1             1
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4                               +0.0486         +0.0511             1             1             1             1
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4                               +0.0499         +0.0527             1             1             1             1
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4                               +0.0494         +0.0508             1             1             1             1
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4                               +0.0528         +0.0532             1             1             1             1
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4_pvalue                         0.0004          0.0004      U Test, Repetitions: 9 vs 9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4_mean                          +0.0509         +0.0526             1             1             1             1
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4_median                        +0.0500         +0.0526             1             1             1             1
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4_stddev                        -0.6499         -0.7159             0             0             0             0
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8                               +0.0986         +0.0991             2             2             2             2
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8                               +0.1015         +0.0995             2             2             2             2
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8                               +0.1011         +0.0989             2             2             2             2
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8                               +0.1014         +0.0996             2             2             2             2
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8                               +0.1018         +0.1007             2             2             2             2
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8                               +0.1037         +0.1017             2             2             2             2
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8                               +0.1039         +0.1016             2             2             2             2
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8                               +0.1023         +0.1014             2             2             2             2
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8                               +0.1081         +0.1058             2             2             2             2
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8_pvalue                         0.0004          0.0004      U Test, Repetitions: 9 vs 9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8_mean                          +0.1025         +0.1009             2             2             2             2
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8_median                        +0.1019         +0.0995             2             2             2             2
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/8_stddev                        -0.5311         -0.5700             0             0             0             0
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                              +0.0941         +0.0926             9             9             9             9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                              +0.0939         +0.0921             9             9             9             9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                              +0.0952         +0.0935             9             9             9             9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                              +0.0926         +0.0910             9             9             9             9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                              +0.0925         +0.0907             9             9             9             9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                              +0.0945         +0.0926             9             9             9             9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                              +0.0932         +0.0919             9             9             9             9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                              +0.0925         +0.0915             9             9             9             9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64                              +0.0921         +0.0905             9             9             9             9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64_pvalue                        0.0004          0.0004      U Test, Repetitions: 9 vs 9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64_mean                         +0.0934         +0.0918             9             9             9             9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64_median                       +0.0941         +0.0917             9             9             9             9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/64_stddev                       +0.3239         +0.4849             0             0             0             0
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                             +0.0964         +0.0945            67            73            66            73
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                             +0.0966         +0.0947            67            73            66            73
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                             +0.0957         +0.0939            67            73            66            73
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                             +0.0990         +0.0965            67            73            66            73
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                             +0.0981         +0.0956            67            73            67            73
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                             +0.1029         +0.1007            67            74            66            73
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                             +0.1018         +0.0996            67            74            66            73
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                             +0.1010         +0.0987            67            73            67            73
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512                             +0.1004         +0.0982            67            74            67            73
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512_pvalue                       0.0004          0.0004      U Test, Repetitions: 9 vs 9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512_mean                        +0.0991         +0.0969            67            73            66            73
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512_median                      +0.0993         +0.0971            67            73            66            73
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/512_stddev                      +2.7809         +2.5678             0             0             0             0
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                            +0.1002         +0.1009           567           623           563           620
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                            +0.1005         +0.1012           566           623           563           620
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                            +0.1003         +0.1011           567           624           563           620
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                            +0.1022         +0.1029           566           623           562           620
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                            +0.1028         +0.1036           565           624           562           620
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                            +0.1051         +0.1056           565           625           562           622
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                            +0.1032         +0.1038           566           624           563           621
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                            +0.1031         +0.1037           566           625           563           621
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096                            +0.1035         +0.1041           565           624           562           621
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096_pvalue                      0.0004          0.0004      U Test, Repetitions: 9 vs 9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096_mean                       +0.1023         +0.1030           566           624           563           621
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096_median                     +0.1020         +0.1026           566           624           563           620
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/4096_stddev                     +0.1163         +0.1094             1             1             0             1
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                           +0.0558         +0.0558          3624          3827          3622          3824
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                           +0.0551         +0.0551          3625          3825          3623          3823
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                           +0.0537         +0.0538          3627          3822          3625          3820
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                           +0.0530         +0.0531          3626          3818          3624          3816
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                           +0.0534         +0.0534          3624          3818          3622          3816
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                           +0.0534         +0.0535          3628          3822          3626          3820
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                           +0.0543         +0.0543          3628          3825          3626          3823
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                           +0.0548         +0.0549          3621          3820          3619          3818
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383                           +0.0541         +0.0541          3624          3820          3622          3818
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383_pvalue                     0.0004          0.0004      U Test, Repetitions: 9 vs 9
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383_mean                      +0.0542         +0.0542          3625          3822          3623          3820
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383_median                    +0.0544         +0.0545          3625          3822          3623          3820
+shrink_node48_to_node16_randomly<[unodb::db vs. unodb::mutex_db]>/16383_stddev                    +0.3651         +0.3358             2             3             2             3
+````
+</details>
+
+<details>
 <summary>micro_benchmark_node48 unodb::db unodb::mutex_db --benchmark_repetitions=9</summary>
 
 ````
