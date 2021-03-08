@@ -244,4 +244,27 @@ TODO
 ````
 </details>
 
+<details>
+<summary>perf stat micro_benchmark_node4 --benchmark_filter=unodb::db</summary>
 
+````
+ Performance counter stats for './micro_benchmark_node4 --benchmark_filter=unodb::db':
+
+        127,946.90 msec task-clock                #    1.000 CPUs utilized          
+               349      context-switches          #    0.003 K/sec                  
+                 5      cpu-migrations            #    0.000 K/sec                  
+         1,701,088      page-faults               #    0.013 M/sec                  
+   465,823,938,629      cycles                    #    3.641 GHz                      (83.33%)
+   168,082,842,731      stalled-cycles-frontend   #   36.08% frontend cycles idle     (83.33%)
+    90,666,407,109      stalled-cycles-backend    #   19.46% backend cycles idle      (66.67%)
+   875,174,230,754      instructions              #    1.88  insn per cycle         
+                                                  #    0.19  stalled cycles per insn  (83.33%)
+   161,632,972,708      branches                  # 1263.282 M/sec                    (83.33%)
+     1,039,109,815      branch-misses             #    0.64% of all branches          (83.33%)
+
+     127.968321302 seconds time elapsed
+
+     119.581106000 seconds user
+       8.368077000 seconds sys
+````
+</details>
