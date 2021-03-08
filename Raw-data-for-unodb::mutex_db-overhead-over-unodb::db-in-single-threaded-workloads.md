@@ -209,3 +209,28 @@ unpredictable_prepend_key_prefix<[unodb::db vs. unodb::mutex_db]>_stddev        
        0.836075000 seconds sys
 ````
 </details>
+
+<details>
+<summary>perf stat ./micro_benchmark_key_prefix --benchmark_filter=unodb::mutex_db</summary>
+
+````
+ Performance counter stats for './micro_benchmark_key_prefix --benchmark_filter=unodb::mutex_db':
+
+         13,476.56 msec task-clock                #    0.998 CPUs utilized          
+               563      context-switches          #    0.042 K/sec                  
+                 1      cpu-migrations            #    0.000 K/sec                  
+               188      page-faults               #    0.014 K/sec                  
+    48,719,574,197      cycles                    #    3.615 GHz                      (83.34%)
+    12,062,233,886      stalled-cycles-frontend   #   24.76% frontend cycles idle     (83.33%)
+     6,364,944,820      stalled-cycles-backend    #   13.06% backend cycles idle      (66.65%)
+    99,717,021,872      instructions              #    2.05  insn per cycle         
+                                                  #    0.12  stalled cycles per insn  (83.33%)
+    19,679,856,480      branches                  # 1460.302 M/sec                    (83.33%)
+       134,354,714      branch-misses             #    0.68% of all branches          (83.35%)
+
+      13.500866871 seconds time elapsed
+
+      12.867674000 seconds user
+       0.611984000 seconds sys
+````
+</details>
