@@ -268,3 +268,28 @@ TODO
        8.368077000 seconds sys
 ````
 </details>
+
+<details>
+<summary>perf stat ./micro_benchmark_node4 --benchmark_filter=unodb::olc_db</summary>
+
+````
+ Performance counter stats for './micro_benchmark_node4 --benchmark_filter=unodb::olc_db':
+
+        109,643.35 msec task-clock                #    1.000 CPUs utilized          
+               131      context-switches          #    0.001 K/sec                  
+                 2      cpu-migrations            #    0.000 K/sec                  
+           645,092      page-faults               #    0.006 M/sec                  
+   400,351,650,635      cycles                    #    3.651 GHz                      (83.33%)
+   151,691,014,126      stalled-cycles-frontend   #   37.89% frontend cycles idle     (83.33%)
+    80,179,279,823      stalled-cycles-backend    #   20.03% backend cycles idle      (66.67%)
+   658,512,465,896      instructions              #    1.64  insn per cycle         
+                                                  #    0.23  stalled cycles per insn  (83.33%)
+   126,466,223,619      branches                  # 1153.433 M/sec                    (83.34%)
+       629,271,565      branch-misses             #    0.50% of all branches          (83.33%)
+
+     109.661502419 seconds time elapsed
+
+     104.568219000 seconds user
+       5.076204000 seconds sys
+````
+</details>
