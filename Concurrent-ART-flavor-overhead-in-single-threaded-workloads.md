@@ -19,4 +19,4 @@ unpredictable_leaf_key_prefix_split<[unodb::db vs. unodb::mutex_db]>_mean       
 unpredictable_cut_key_prefix<[unodb::db vs. unodb::mutex_db]>_mean                         +0.2127         +0.2124            19            23            19            23
 unpredictable_prepend_key_prefix<[unodb::db vs. unodb::mutex_db]>_mean                     +0.1494         +0.1496            19            22            19            22
 ````
-So, for this benchmark we have mutex version overhead of 15%-31% and OLC overhead of 150%-230%
+So, for this benchmark we have mutex version overhead of 15%-31% and OLC overhead of 150%-230%. For Node4 ops, 10% (large Node4 tree full scan) to 220% (small Node4 sequential delete).
