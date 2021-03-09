@@ -58,3 +58,17 @@ With the patch:
        9.615824000 seconds user
        0.328130000 seconds sys
 ````
+
+Generated assembly confirms that LOCK prefix is no longer used:
+````
+@@ -584,26 +555,28 @@
+ mov    %rcx,0x90(%rsp)
+ movzbl 0x90(%rsp,%r14,1),%ecx
+ mov    %rax,0x18(%rbp,%rcx,8)
+-lock addb $0x1,(%rdx)
++movzbl (%rdx),%eax
++add    $0x1,%eax
++mov    %al,(%rdx)
+ mov    0xa8(%rsp),%rsi
+ test   %rsi,%rsi
+````
