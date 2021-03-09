@@ -60,7 +60,7 @@ With the patch:
 ````
 
 Generated assembly confirms that LOCK prefix is no longer used:
-````
+````asm
 @@ -584,26 +555,28 @@
  mov    %rcx,0x90(%rsp)
  movzbl 0x90(%rsp,%r14,1),%ecx
