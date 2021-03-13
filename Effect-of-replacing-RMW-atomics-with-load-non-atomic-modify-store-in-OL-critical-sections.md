@@ -59,7 +59,7 @@ With the patch:
        0.328130000 seconds sys
 ````
 
-Node microbenchmarks vary from 7% slowdown (Node4 ops, Node16 -> Node48 expansion) to 7% speedup (Node48 ops).
+Node microbenchmarks vary from 7% slowdown (Node4 ops, Node16 -> Node48 expansion) to 7% speedup (Node48 ops). micro_benchmark_olc varies from 9% slowdown (parallel get large tree 8 threads) to 32% speedup (parallel delete large tree 4 threads)
 
 Generated assembly confirms that LOCK prefix is no longer used:
 ````asm
