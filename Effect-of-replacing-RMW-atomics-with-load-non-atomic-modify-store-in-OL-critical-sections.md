@@ -1,6 +1,6 @@
 The initial implementation used relaxed_atomic in optimistic lock critical sections, including writer sections. This resulted in increments and decrements compiling to atomic RMW operations, where a non-atomic equivalent would suffice. Fixed by along the lines of replacing `value.fetch_add(1, std::memory_order_relaxed)` with `value.store(value.load(std::memory_order_relaxed) + 1, std::memory_order_relaxed)`.
 
-The effect of this change ([baseline commit](https://github.com/laurynas-biveinis/unodb/commit/432b81262d006b68cb7f4d2388e00ffb6ea80062), change commit):
+The effect of this change ([baseline commit](https://github.com/laurynas-biveinis/unodb/commit/432b81262d006b68cb7f4d2388e00ffb6ea80062), [change commit](https://github.com/laurynas-biveinis/unodb/commit/ca83dae8ebed4f750c1f1f42aa509d2b750fccb6)):
 ````
 $ python3 ../../3rd_party/benchmark/tools/compare.py benchmarks ../../../unodb/build.release/benchmark/micro_benchmark_key_prefix ./micro_benchmark_key_prefix --benchmark_filter=olc_db --benchmark_repetitions=9
 ...
