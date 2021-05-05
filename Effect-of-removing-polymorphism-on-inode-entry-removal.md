@@ -79,3 +79,79 @@ full_node48_tree_random_delete<unodb::db>/192       5.93 us         5.90 us     
        3.169066000 seconds user
        0.140224000 seconds sys
 ```
+
+### `perf stat` on `shrink_node16_to_node4_randomly<unodb::db>/25`
+
+Baseline:
+```
+$ perf stat ./micro_benchmark_node4 --benchmark_filter='shrink_node16_to_node4_randomly<unodb::db>/25'
+2021-05-05T05:12:12+02:00
+Running ./micro_benchmark_node4
+Run on (8 X 3800 MHz CPU s)
+CPU Caches:
+  L1 Data 32 KiB (x4)
+  L1 Instruction 32 KiB (x4)
+  L2 Unified 256 KiB (x4)
+  L3 Unified 8192 KiB (x1)
+Load Average: 0.02, 0.03, 0.01
+--------------------------------------------------------------------------------------------------------
+Benchmark                                              Time             CPU   Iterations UserCounters...
+--------------------------------------------------------------------------------------------------------
+shrink_node16_to_node4_randomly<unodb::db>/25       3.70 us         3.68 us       189954 items_per_second=6.78905M/s size=18.1221k
+
+ Performance counter stats for './micro_benchmark_node4 --benchmark_filter=shrink_node16_to_node4_randomly<unodb::db>/25':
+
+          5,654.66 msec task-clock                #    0.997 CPUs utilized          
+                11      context-switches          #    0.002 K/sec                  
+                 0      cpu-migrations            #    0.000 K/sec                  
+               167      page-faults               #    0.030 K/sec                  
+    21,517,414,946      cycles                    #    3.805 GHz                      (83.31%)
+     5,577,500,826      stalled-cycles-frontend   #   25.92% frontend cycles idle     (83.31%)
+     2,813,964,129      stalled-cycles-backend    #   13.08% backend cycles idle      (66.70%)
+    46,581,612,214      instructions              #    2.16  insn per cycle         
+                                                  #    0.12  stalled cycles per insn  (83.38%)
+     8,556,898,093      branches                  # 1513.247 M/sec                    (83.38%)
+        42,495,763      branch-misses             #    0.50% of all branches          (83.31%)
+
+       5.672772693 seconds time elapsed
+
+       5.302824000 seconds user
+       0.352187000 seconds sys
+```
+
+Patch:
+```
+$ perf stat ./micro_benchmark_node4 --benchmark_filter='shrink_node16_to_node4_randomly<unodb::db>/25'
+2021-05-05T05:12:29+02:00
+Running ./micro_benchmark_node4
+Run on (8 X 3800 MHz CPU s)
+CPU Caches:
+  L1 Data 32 KiB (x4)
+  L1 Instruction 32 KiB (x4)
+  L2 Unified 256 KiB (x4)
+  L3 Unified 8192 KiB (x1)
+Load Average: 0.08, 0.05, 0.01
+--------------------------------------------------------------------------------------------------------
+Benchmark                                              Time             CPU   Iterations UserCounters...
+--------------------------------------------------------------------------------------------------------
+shrink_node16_to_node4_randomly<unodb::db>/25       3.86 us         3.84 us       182458 items_per_second=6.51672M/s size=18.1221k
+
+ Performance counter stats for './micro_benchmark_node4 --benchmark_filter=shrink_node16_to_node4_randomly<unodb::db>/25':
+
+          5,471.37 msec task-clock                #    0.997 CPUs utilized          
+                16      context-switches          #    0.003 K/sec                  
+                 0      cpu-migrations            #    0.000 K/sec                  
+               165      page-faults               #    0.030 K/sec                  
+    20,812,071,207      cycles                    #    3.804 GHz                      (83.33%)
+     5,588,869,142      stalled-cycles-frontend   #   26.85% frontend cycles idle     (83.33%)
+     2,985,649,458      stalled-cycles-backend    #   14.35% backend cycles idle      (66.66%)
+    44,298,842,993      instructions              #    2.13  insn per cycle         
+                                                  #    0.13  stalled cycles per insn  (83.33%)
+     8,090,433,590      branches                  # 1478.685 M/sec                    (83.34%)
+        49,220,872      branch-misses             #    0.61% of all branches          (83.33%)
+
+       5.489533839 seconds time elapsed
+
+       5.167541000 seconds user
+       0.304208000 seconds sys
+```
