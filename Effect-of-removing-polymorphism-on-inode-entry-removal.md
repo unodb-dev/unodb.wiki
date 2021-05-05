@@ -4,4 +4,4 @@
 - `micro_benchmark_node16`: 2% slowdown (`full_node16_tree_sequential_delete<unodb::db>/512`) to 2% speedup (`shrink_node48_to_node16_randomly<unodb::db>/4`)
 - `micro_benchmark_node48`: 3% slowdown (`full_node48_tree_sequential_delete<unodb::db>/192_mean`) to 2% speedup (`full_node48_tree_random_delete<unodb::db>/192`)
 
-## `perf stat` on `full_node48_tree_sequential_delete<unodb::db>/192_mean`
+### `perf stat` on `full_node48_tree_sequential_delete<unodb::db>/192_mean`
