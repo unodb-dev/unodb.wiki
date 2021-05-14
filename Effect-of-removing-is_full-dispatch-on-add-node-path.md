@@ -4,7 +4,7 @@ Previously, the internal node add path dispatched twice: once for `is_full` call
 
 Benchmarks filtered with `(grow|add).*unodb::db`, except for Node4 filtered with `insert.*unodb::db`.
 
-- `micro_benchmark_node4`:
+- `micro_benchmark_node4`: 4% slowdown (`minimal_node4_sequential_insert<unodb::db>/16`) to 3% (`full_node4_sequential_insert<unodb::db>/32768`) speedup
 - `micro_benchmark_node16`:
 - `micro_benchmark_node48`:
 - `micro_benchmark_node256`:
