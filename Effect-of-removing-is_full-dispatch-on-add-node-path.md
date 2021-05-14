@@ -6,5 +6,5 @@ Benchmarks filtered with `(grow|add).*unodb::db`, except for Node4 filtered with
 
 - `micro_benchmark_node4`: 4% slowdown (`minimal_node4_sequential_insert<unodb::db>/16`) to 3% speedup (`full_node4_sequential_insert<unodb::db>/32768`) 
 - `micro_benchmark_node16`: 1% slowdown (`grow_node4_to_node16_sequentially<unodb::db>/64`) to 3% speedup (`grow_node4_to_node16_randomly<unodb::db>/64`)
-- `micro_benchmark_node48`:
-- `micro_benchmark_node256`:
+- `micro_benchmark_node48`: 1% slowdown (`grow_node16_to_node48_randomly<unodb::db>/64`) to 4% speedup (`node48_random_add<unodb::db>/8`)
+- `micro_benchmark_node256`: 4% slowdown (`grow_node48_to_node256_randomly<unodb::db>/64`) to 6% speedup (`node256_sequential_add<unodb::db>/1`)
