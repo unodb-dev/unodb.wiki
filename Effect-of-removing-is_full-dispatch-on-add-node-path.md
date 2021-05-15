@@ -1,5 +1,7 @@
 Previously, the internal node add path dispatched twice: once for `is_full` call, then for `add` call. Avoid this by moving the node fullness check into `add`, and making it return whether the add was successful or the node was full.
 
+## 1st try
+
 [Baseline commit](https://github.com/laurynas-biveinis/unodb/commit/e788f5d93ca51d7aa083ecf8e153de4c0363fc9c), [patch](https://github.com/laurynas-biveinis/unodb/commit/3a5124f3f09b4b82d25766f21907d53ef1d93b5c)
 
 Benchmarks filtered with `(grow|add).*unodb::db`, except for Node4 filtered with `insert.*unodb::db`.
@@ -24,3 +26,14 @@ node256_sequential_add<unodb::db>/1       1556 us         1556 us          450 i
 With the patch we did ~99% of baseline iterations using ~99% of baseline branch instructions.
 
 Disassembly shows that baseline already merged `is_full` dispatch with `add` dispatch, although the codegen is different.
+
+## 2nd try
+
+Baseline now includes [Node256 is_full optimization](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-removing-Node256-fullness-check-on-add). [Baseline](https://github.com/laurynas-biveinis/unodb/commit/13dfbc0410a15f803f22aae2fc08462aaf65ab6a), [patch](https://github.com/laurynas-biveinis/unodb/commit/803e51451abb2f2160a682a012e1d25dd6f629d9).
+
+Benchmarks filtered with `(grow|add).*unodb::db`, except for Node4 filtered with `insert.*unodb::db`.
+
+- `micro_benchmark_node4`: 
+- `micro_benchmark_node16`: 
+- `micro_benchmark_node48`: 
+- `micro_benchmark_node256`:
