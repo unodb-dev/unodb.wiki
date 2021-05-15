@@ -1,0 +1,3 @@
+Node256 can never be full if it has to be added to, even if it can be full at other times.
+
+The effect of this removal ([baseline](https://github.com/laurynas-biveinis/unodb/commit/e788f5d93ca51d7aa083ecf8e153de4c0363fc9c), [patch](https://github.com/laurynas-biveinis/unodb/commit/452e711168913dd116b139ecf0c4058a23577ac9)) on `micro_benchmark_node256 --benchmark_repetitions=9 --benchmark_filter=add.*unodb::db` is 0%-6% speedup, highest on small trees, decreasing as trees increase.
