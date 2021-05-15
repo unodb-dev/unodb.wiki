@@ -22,3 +22,5 @@ node256_sequential_add<unodb::db>/1       1556 us         1556 us          450 i
 ==1566348== Branches:       16,549,815  (14,866,745 cond +  1,683,070 ind)
 ```
 With the patch we did ~99% of baseline iterations using ~99% of baseline branch instructions.
+
+Disassembly shows that baseline already merged `is_full` dispatch with `add` dispatch, although the codegen is different.
