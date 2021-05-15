@@ -8,3 +8,17 @@ Benchmarks filtered with `(grow|add).*unodb::db`, except for Node4 filtered with
 - `micro_benchmark_node16`: 1% slowdown (`grow_node4_to_node16_sequentially<unodb::db>/64`) to 3% speedup (`grow_node4_to_node16_randomly<unodb::db>/64`)
 - `micro_benchmark_node48`: 1% slowdown (`grow_node16_to_node48_randomly<unodb::db>/64`) to 4% speedup (`node48_random_add<unodb::db>/8`)
 - `micro_benchmark_node256`: 4% slowdown (`grow_node48_to_node256_randomly<unodb::db>/64`) to 6% speedup (`node256_sequential_add<unodb::db>/1`)
+
+Valgrind Cachegrind does not support the idea that the patch actually executes fewer branches. Baseline:
+```
+node256_sequential_add<unodb::db>/1       1542 us         1541 us          454 items_per_second=134.309k/s size=30.4229k
+...
+==1566345== Branches:       16,661,392  (14,966,919 cond +  1,694,473 ind)
+```
+Patch
+```
+node256_sequential_add<unodb::db>/1       1556 us         1556 us          450 items_per_second=133.066k/s size=30.4229k
+...
+==1566348== Branches:       16,549,815  (14,866,745 cond +  1,683,070 ind)
+```
+With the patch we did ~99% of baseline iterations using ~99% of baseline branch instructions.
