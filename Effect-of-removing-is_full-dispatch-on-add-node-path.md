@@ -44,3 +44,5 @@ Same benchmarks, with filter adjusted for `olc_db`:
 - `micro_benchmark_node16`: 5% slowdown (`node16_random_add<unodb::olc_db>/512`) to 4% speedup (`node16_sequential_add<unodb::olc_db>/4096`)
 - `micro_benchmark_node48`: 3% slowdown (`node48_random_add<unodb::olc_db>/8`) to 2% speedup (`grow_node16_to_node48_sequentially<unodb::olc_db>/8`)
 - `micro_benchmark_node256`: 3% slowdown (`grow_node48_to_node256_sequentially<unodb::olc_db>/64`) to 1% speedup (`grow_node48_to_node256_sequentially<unodb::olc_db>/2`)
+
+Disassembly comparison shows that, in the case of OLC, one set of node type comparisons is indeed removed with the patch.
