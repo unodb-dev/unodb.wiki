@@ -49,4 +49,4 @@ Disassembly comparison shows that, in the case of OLC, one set of node type comp
 
 ## 2.1 try
 
-The above patch inadvertently reverted the optimization for OLC that N256 add needs not to check for fullness. With the optimisation restored, N256 OLC performance change against the previous version on `micro_benchmark_node256`:
+The above patch inadvertently reverted the optimization for OLC that N256 add needs not to check for fullness. With the optimisation restored, N256 OLC performance change against the previous version on `micro_benchmark_node256`: 7% slowdown (`node256_random_add<unodb::olc_db>/1`) to 7% speedup (`node256_sequential_add<unodb::olc_db>/1`)
