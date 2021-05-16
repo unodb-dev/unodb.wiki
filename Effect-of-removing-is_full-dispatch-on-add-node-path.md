@@ -46,3 +46,7 @@ Same benchmarks, with filter adjusted for `olc_db`:
 - `micro_benchmark_node256`: 3% slowdown (`grow_node48_to_node256_sequentially<unodb::olc_db>/64`) to 1% speedup (`grow_node48_to_node256_sequentially<unodb::olc_db>/2`)
 
 Disassembly comparison shows that, in the case of OLC, one set of node type comparisons is indeed removed with the patch.
+
+## 2.1 try
+
+The above patch inadvertently reverted the optimization for OLC that N256 add needs not to check for fullness. With the optimisation restored, N256 OLC performance change against the previous version on `micro_benchmark_node256`:
