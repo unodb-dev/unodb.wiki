@@ -33,9 +33,14 @@ I already established by disassembly that the patch does do its original intent,
 
 Baseline now includes [Node256 is_full optimization](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-removing-Node256-fullness-check-on-add). [Baseline](https://github.com/laurynas-biveinis/unodb/commit/13dfbc0410a15f803f22aae2fc08462aaf65ab6a), [patch](https://github.com/laurynas-biveinis/unodb/commit/803e51451abb2f2160a682a012e1d25dd6f629d9).
 
-Benchmarks filtered with `(grow|add).*unodb::db`, except for Node4 filtered with `insert.*unodb::db`.
-
+Benchmarks filtered with `(grow|add).*unodb::db`, except for Node4 filtered with `insert.*unodb::db`:
 - `micro_benchmark_node4`: 5% slowdown (`minimal_node4_sequential_insert<unodb::db>/64`) to 3% speedup (`full_node4_sequential_insert<unodb::db>/32768`)
 - `micro_benchmark_node16`: 6% slowdown (`node16_sequential_add<unodb::db>/4096`) to 4% speedup (`grow_node4_to_node16_randomly<unodb::db>/20`)
 - `micro_benchmark_node48`: 1% slowdown (`grow_node16_to_node48_sequentially<unodb::db>/8`) to 4% speedup (`node48_random_add<unodb::db>/8`)
 - `micro_benchmark_node256`: 3% slowdown (`grow_node48_to_node256_randomly<unodb::db>/64`) to 2% speedup (`node256_sequential_add<unodb::db>/1`)
+
+Same benchmarks, with filter adjusted for `olc_db`:
+- `micro_benchmark_node4`: 2% slowdown (`full_node4_sequential_insert<unodb::olc_db>/100`) to 10% speedup (`full_node4_random_insert<unodb::olc_db>/512`)
+- `micro_benchmark_node16`: 5% slowdown (`node16_random_add<unodb::olc_db>/512`) to 4% speedup (`node16_sequential_add<unodb::olc_db>/4096`)
+- `micro_benchmark_node48`: 3% slowdown (`node48_random_add<unodb::olc_db>/8`) to 2% speedup (`grow_node16_to_node48_sequentially<unodb::olc_db>/8`)
+- `micro_benchmark_node256`: 3% slowdown (`grow_node48_to_node256_sequentially<unodb::olc_db>/64`) to 1% speedup (`grow_node48_to_node256_sequentially<unodb::olc_db>/2`)
