@@ -2,3 +2,4 @@
 
 Filtered for `unodb::db`:
 - `micro_benchmark_key_prefix`: 3% slowdown (`unpredictable_leaf_key_prefix_split`) to 5% speedup (`unpredictable_prepend_key_prefix`)
+- `micro_benchmark_n4`: 12% slowdown (`full_n4_to_minimal_random_delete<unodb::db>/4096`) to 5% speedup (`shrink_node16_to_n4_randomly<unodb::db>/25`)
