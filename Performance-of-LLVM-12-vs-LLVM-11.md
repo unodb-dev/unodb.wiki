@@ -42,3 +42,6 @@ LLVM 11:
 ```
 
 showing a 300x increase in branch mispredictions. Assembly diff for `unodb::db::get` shows nearly no differences except for jump target addresses and one SHR/MOV swap. Thus likely it is an unfortunate target address distribution for the branch predictor.
+
+Filtered for `unodb::olc_db`:
+- `micro_benchmark_n4`: 2% slowdown (`shrink_node16_to_n4_randomly<unodb::olc_db>/16383`) to 3% speedup (`full_n4_sequential_delete<unodb::olc_db>/4096`)
