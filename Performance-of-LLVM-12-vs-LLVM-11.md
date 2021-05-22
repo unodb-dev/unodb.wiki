@@ -40,3 +40,5 @@ LLVM 11:
      3,975,874,795      branches                  #  589.507 M/sec                    (83.33%)
        249,002,721      branch-misses             #    6.26% of all branches          (83.31%)
 ```
+
+showing a 300x increase in branch mispredictions. Assembly diff for `unodb::db::get` shows nearly no differences except for jump target addresses and one SHR/MOV swap. Thus likely it is an unfortunate target address distribution for the branch predictor.
