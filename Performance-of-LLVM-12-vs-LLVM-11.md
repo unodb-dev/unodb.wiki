@@ -45,3 +45,6 @@ showing a 300x increase in branch mispredictions. Assembly diff for `unodb::db::
 
 Filtered for `unodb::olc_db`:
 - `micro_benchmark_n4`: 2% slowdown (`shrink_node16_to_n4_randomly<unodb::olc_db>/16383`) to 3% speedup (`full_n4_sequential_delete<unodb::olc_db>/4096`)
+- `micro_benchmark_n16`: 6% slowdown (`full_n16_tree_sequential_delete<unodb::olc_db>/246000`) to 3% speedup (`shrink_n48_to_n16_randomly<unodb::olc_db>/4 `)
+- `micro_benchmark_n48`: 26% slowdown (`n48_sequential_add<unodb::olc_db>/64`) to 10% speedup (`full_n48_tree_random_delete<unodb::olc_db>/4096 `)
+- `micro_benchmark_n256`: 3% slowdown (`grow_n48_to_n256_sequentially<unodb::olc_db>/512`) to 5% speedup (`full_n256_tree_sequential_delete<unodb::olc_db>/196608`)
