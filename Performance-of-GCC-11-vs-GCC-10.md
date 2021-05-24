@@ -39,3 +39,9 @@ GCC 11:
     13,736,250,817      branches                  # 1022.066 M/sec                    (83.33%)
         32,313,073      branch-misses             #    0.24% of all branches          (83.32%)
 ```
+
+`--benchmark_filter=unodb::olc_db`:
+- `micro_benchmark_n4`: 3% slowdown (`shrink_node16_to_n4_sequentially<unodb::olc_db>/25`) to 4% speedup (`full_n4_sequential_insert<unodb::olc_db>/100`)
+- `micro_benchmark_n16`: 2% slowdown (`minimal_n16_tree_full_scan<unodb::olc_db>/512`) to 9% speedup (`n16_sequential_add<unodb::olc_db>/64`)
+- `micro_benchmark_n48`: 12% slowdown (`n48_random_add<unodb::olc_db>/8`) to 1% speedup (`grow_n16_to_n48_sequentially<unodb::olc_db>/8`)
+- `micro_benchmark_n256`: 3% slowdown (`grow_n48_to_n256_randomly<unodb::olc_db>/8`) to 6% (`full_n256_tree_random_delete<unodb::olc_db>/32768`)
