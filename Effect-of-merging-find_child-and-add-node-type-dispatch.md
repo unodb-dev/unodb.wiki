@@ -3,3 +3,4 @@
 Filtered for `(grow|add).*unodb::db`, except for `micro_benchmark_n4`, filtered for `insert.*unodb::db`:
 - `micro_benchmark_n4`: 1% speedup (`full_n4_sequential_insert<unodb::db>/65535`) to 2% speedup (`full_n4_sequential_insert<unodb::db>/100`)
 - `micro_benchmark_n16`: 0% to 18% speedup (`n16_sequential_add<unodb::db>/4096`)
+- `micro_benchmark_n48`: 3% slowdown (`n48_random_add<unodb::db>/8`) to 2% speedup (`grow_n16_to_n48_sequentially<unodb::db>/64`)
