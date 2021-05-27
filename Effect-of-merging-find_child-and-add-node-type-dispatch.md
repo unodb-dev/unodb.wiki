@@ -5,3 +5,8 @@ Filtered for `(grow|add).*unodb::db`, except for `micro_benchmark_n4`, filtered 
 - `micro_benchmark_n16`: 0% to 18% speedup (`n16_sequential_add<unodb::db>/4096`)
 - `micro_benchmark_n48`: 3% slowdown (`n48_random_add<unodb::db>/8`) to 2% speedup (`grow_n16_to_n48_sequentially<unodb::db>/64`)
 - `micro_benchmark_n256`: 4% slowdown (`n256_sequential_add<unodb::db>/512`) to 5% speedup (`n256_sequential_add<unodb::db>/8`)
+
+Same for `olc_db`:
+- `micro_benchmark_n4`: 7% slowdown (`full_n4_random_insert<unodb::olc_db>/32768`) to 2% slowdown (`minimal_n4_sequential_insert<unodb::olc_db>/16`)
+- `micro_benchmark_n16`: 0% to 12% slowdown (`n16_random_add<unodb::olc_db>/512`)
+- `micro_benchmark_n48`: 0% to 8% slowdown (`n48_random_add<unodb::olc_db>/512`)
