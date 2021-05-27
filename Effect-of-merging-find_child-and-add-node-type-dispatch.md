@@ -1,0 +1,4 @@
+[baseline commit](https://github.com/laurynas-biveinis/unodb/commit/02006c0720e06446fc47475dff4437599040ee1c), [patch commit](https://github.com/laurynas-biveinis/unodb/commit/30a8e44e2df549e31d885def3edcc1f4c798c1bd)
+
+Filtered for `(grow|add).*unodb::db`, except for `micro_benchmark_n4`, filtered for `insert.*unodb::db`:
+- `micro_benchmark_n4`: 1% speedup (`full_n4_sequential_insert<unodb::db>/65535`) to 2% speedup (`full_n4_sequential_insert<unodb::db>/100`)
