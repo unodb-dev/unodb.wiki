@@ -7,7 +7,7 @@ Benchmarking `unodb::db`, filtered for `(delete|shrink).*unodb::db`, except for 
 - `micro_benchmark_n256`: 2% speedup (`full_n256_tree_random_delete<unodb::db>/4096`) to 8% speedup (`full_n256_tree_random_delete<unodb::db>/192`)
 
 Same for `unodb::olc_db`:
-- `micro_benchmark_n4`:
+- `micro_benchmark_n4`: 2% slowdown (`shrink_node16_to_n4_randomly<unodb::olc_db>/25`) to 7% speedup (`full_n4_to_minimal_sequential_delete<unodb::olc_db>/32768`)
 - `micro_benchmark_n16`:
 - `micro_benchmark_n48`:
 - `micro_benchmark_n256`:
