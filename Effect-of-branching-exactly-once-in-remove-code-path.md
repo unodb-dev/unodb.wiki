@@ -1,4 +1,5 @@
 [baseline commit](https://github.com/laurynas-biveinis/unodb/commit/56e1f7e2f64cc591ebe61b70f10538a039c79734), [patch](https://github.com/laurynas-biveinis/unodb/commit/a28f4dcf9283036b2e24bf78bf54d62bf8cd4feb)
 
 Benchmarking `unodb::db`, filtered for `(delete|shrink).*unodb::db`, except for n256, filtered for `delete.*unodb::db`:
-- `micro_benchmark_n4`:
+- `micro_benchmark_n4`: 1% slowdown (`shrink_node16_to_n4_randomly<unodb::db>/25`) to 8% speedup (`shrink_node16_to_n4_sequentially<unodb::db>/4096`)
+- `micro_benchmark_n16`:
