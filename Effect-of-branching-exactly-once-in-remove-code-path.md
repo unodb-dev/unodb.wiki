@@ -14,37 +14,37 @@ Same for `unodb::olc_db`:
 
 perf stat baseline:
 ```
-    full_n16_tree_sequential_delete<unodb::db>/4096              36.8 us         36.6 us        19170 items_per_second=7.51171M/s size=494.813k
-    full_n16_tree_sequential_delete<unodb::db>/4096              36.8 us         36.6 us        19170 items_per_second=7.5066M/s size=494.813k
-    full_n16_tree_sequential_delete<unodb::db>/4096              36.7 us         36.6 us        19170 items_per_second=7.51972M/s size=494.813k
-    full_n16_tree_sequential_delete<unodb::db>/4096              36.8 us         36.6 us        19170 items_per_second=7.50578M/s size=494.813k
-    full_n16_tree_sequential_delete<unodb::db>/4096              36.7 us         36.5 us        19170 items_per_second=7.52536M/s size=494.813k
-    full_n16_tree_sequential_delete<unodb::db>/4096              36.7 us         36.6 us        19170 items_per_second=7.52283M/s size=494.813k
-    full_n16_tree_sequential_delete<unodb::db>/4096              37.0 us         36.8 us        19170 items_per_second=7.4785M/s size=494.813k
-    full_n16_tree_sequential_delete<unodb::db>/4096              36.7 us         36.6 us        19170 items_per_second=7.52239M/s size=494.813k
-    full_n16_tree_sequential_delete<unodb::db>/4096              36.9 us         36.7 us        19170 items_per_second=7.48681M/s size=494.813k
-    full_n16_tree_sequential_delete<unodb::db>/4096_mean         36.8 us         36.6 us            9 items_per_second=7.50886M/s size=494.813k
-    full_n16_tree_sequential_delete<unodb::db>/4096_median       36.8 us         36.6 us            9 items_per_second=7.51171M/s size=494.813k
-    full_n16_tree_sequential_delete<unodb::db>/4096_stddev      0.083 us        0.081 us            9 items_per_second=16.5805k/s size=0
+full_n16_tree_sequential_delete<unodb::db>/4096              36.8 us         36.6 us        19170 items_per_second=7.51171M/s size=494.813k
+full_n16_tree_sequential_delete<unodb::db>/4096              36.8 us         36.6 us        19170 items_per_second=7.5066M/s size=494.813k
+full_n16_tree_sequential_delete<unodb::db>/4096              36.7 us         36.6 us        19170 items_per_second=7.51972M/s size=494.813k
+full_n16_tree_sequential_delete<unodb::db>/4096              36.8 us         36.6 us        19170 items_per_second=7.50578M/s size=494.813k
+full_n16_tree_sequential_delete<unodb::db>/4096              36.7 us         36.5 us        19170 items_per_second=7.52536M/s size=494.813k
+full_n16_tree_sequential_delete<unodb::db>/4096              36.7 us         36.6 us        19170 items_per_second=7.52283M/s size=494.813k
+full_n16_tree_sequential_delete<unodb::db>/4096              37.0 us         36.8 us        19170 items_per_second=7.4785M/s size=494.813k
+full_n16_tree_sequential_delete<unodb::db>/4096              36.7 us         36.6 us        19170 items_per_second=7.52239M/s size=494.813k
+full_n16_tree_sequential_delete<unodb::db>/4096              36.9 us         36.7 us        19170 items_per_second=7.48681M/s size=494.813k
+full_n16_tree_sequential_delete<unodb::db>/4096_mean         36.8 us         36.6 us            9 items_per_second=7.50886M/s size=494.813k
+full_n16_tree_sequential_delete<unodb::db>/4096_median       36.8 us         36.6 us            9 items_per_second=7.51171M/s size=494.813k
+full_n16_tree_sequential_delete<unodb::db>/4096_stddev      0.083 us        0.081 us            9 items_per_second=16.5805k/s size=0
+
+ Performance counter stats for './micro_benchmark_n16 --benchmark_filter=full_n16_tree_sequential_delete<unodb::db>/4096 --benchmark_repetitions=9':
+
+        102,823.50 msec task-clock                #    1.000 CPUs utilized          
+               131      context-switches          #    0.001 K/sec                  
+                 0      cpu-migrations            #    0.000 K/sec                  
+               322      page-faults               #    0.003 K/sec                  
+   257,360,050,745      cycles                    #    2.503 GHz                      (83.33%)
+    42,199,574,985      stalled-cycles-frontend   #   16.40% frontend cycles idle     (83.33%)
+    16,915,470,705      stalled-cycles-backend    #    6.57% backend cycles idle      (66.67%)
+   666,337,839,324      instructions              #    2.59  insn per cycle         
+                                                  #    0.06  stalled cycles per insn  (83.33%)
+   123,503,650,797      branches                  # 1201.123 M/sec                    (83.33%)
+       248,129,951      branch-misses             #    0.20% of all branches          (83.33%)
+
+     102.841191760 seconds time elapsed
     
-     Performance counter stats for './micro_benchmark_n16 --benchmark_filter=full_n16_tree_sequential_delete<unodb::db>/4096 --benchmark_repetitions=9':
-    
-            102,823.50 msec task-clock                #    1.000 CPUs utilized          
-                   131      context-switches          #    0.001 K/sec                  
-                     0      cpu-migrations            #    0.000 K/sec                  
-                   322      page-faults               #    0.003 K/sec                  
-       257,360,050,745      cycles                    #    2.503 GHz                      (83.33%)
-        42,199,574,985      stalled-cycles-frontend   #   16.40% frontend cycles idle     (83.33%)
-        16,915,470,705      stalled-cycles-backend    #    6.57% backend cycles idle      (66.67%)
-       666,337,839,324      instructions              #    2.59  insn per cycle         
-                                                      #    0.06  stalled cycles per insn  (83.33%)
-       123,503,650,797      branches                  # 1201.123 M/sec                    (83.33%)
-           248,129,951      branch-misses             #    0.20% of all branches          (83.33%)
-    
-         102.841191760 seconds time elapsed
-    
-         102.428370000 seconds user
-           0.396016000 seconds sys
+     102.428370000 seconds user
+       0.396016000 seconds sys
 ```
 
 perf stat patch:
