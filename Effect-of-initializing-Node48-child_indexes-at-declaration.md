@@ -1,0 +1,3 @@
+[baseline commit](https://github.com/laurynas-biveinis/unodb/commit/0c775e0f959d1dd3df8791eed76a2ebcd6fb30f7), [patch](https://github.com/laurynas-biveinis/unodb/commit/5d602a438f527b14cc7e4c21c5c77ec8772f8e2e)
+- `micro_benchmark_n48 --benchmark_filter='(grow|shrink).*unodb::db'`: 4% slowdown (`shrink_n256_to_n48_randomly<unodb::db>/512`) to 3% speedup (`shrink_n256_to_n48_sequentially<unodb::db>/2048`)
+- `micro_benchmark_n48 --benchmark_filter='(grow|shrink).*unodb::olc_db'`: 0% (`shrink_n256_to_n48_sequentially<unodb::olc_db>/4`) to 26% speedup (`grow_n16_to_n48_sequentially<unodb::olc_db>/512`)
