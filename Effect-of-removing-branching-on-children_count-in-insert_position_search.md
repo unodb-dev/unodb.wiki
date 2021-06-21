@@ -1,0 +1,3 @@
+[baseline commit](https://github.com/laurynas-biveinis/unodb/commit/6641ce8977174211e0ffa9cf60e6b939d3496919), [patch](https://github.com/laurynas-biveinis/unodb/commit/9e241bdf1295d46afd72009192dccd3046f46689)
+
+Benchmark `micro_benchmark_n4 --benchmark_filter='(insert|delete).*unodb::db'` shows variance of 5% slowdown to 3% speedup. Disassembly confirms that comparison is removed, together with a lot of code reshuffling.
