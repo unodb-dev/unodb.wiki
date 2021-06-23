@@ -10,5 +10,5 @@ Branch 2 (`_mm_cmple_epu8´): [baseline commit](https://github.com/laurynas-bive
 
 Branch 3: (@justinasvd version with `__builtin_ctzl`): [baseline commit](https://github.com/laurynas-biveinis/unodb/commit/ca1c533320504a988788a84b36abcb52ff0aef6d), [patch](https://github.com/laurynas-biveinis/unodb/commit/5954dc42f83cf68eba38044e6e921ddfc62e0879).
 
-- `micro_benchmark_n4 --benchmark_filter=insert.*unodb::db`:
+- `micro_benchmark_n4 --benchmark_filter=insert.*unodb::db`: 2% slowdown to 4% speedup
 - `micro_benchmark_n16 --benchmark_filter=grow.*unodb::db`:
