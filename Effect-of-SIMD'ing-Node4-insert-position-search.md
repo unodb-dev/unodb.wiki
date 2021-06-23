@@ -7,3 +7,8 @@ Branch 2 (`_mm_cmple_epu8´): [baseline commit](https://github.com/laurynas-bive
 
 - `micro_benchmark_n4 --benchmark_filter=insert.*unodb::db`: 1% slowdown to 4% speedup
 - `micro_benchmark_n16 --benchmark_filter=grow.*unodb::db`: 5% slowdown to 16% speedup
+
+Branch 3: (@justinasvd version with `__builtin_ctzl`): [](), []().
+
+- `micro_benchmark_n4 --benchmark_filter=insert.*unodb::db`:
+- `micro_benchmark_n16 --benchmark_filter=grow.*unodb::db`:
