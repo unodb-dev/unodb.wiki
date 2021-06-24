@@ -12,3 +12,7 @@ Branch 3: (@justinasvd version with `__builtin_ctzl`): [baseline commit](https:/
 
 - `micro_benchmark_n4 --benchmark_filter=insert.*unodb::db`: 2% slowdown to 4% speedup
 - `micro_benchmark_n16 --benchmark_filter=grow.*unodb::db`: 4% to 0% slowdown
+
+TBD: branch 4 (jvd horizontal add)
+
+TBD: branch 5 (jvd bextr)
