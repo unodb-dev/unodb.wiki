@@ -13,7 +13,7 @@ Branch 3: (@justinasvd version with `__builtin_ctzl`): [baseline commit](https:/
 - `micro_benchmark_n4 --benchmark_filter=insert.*unodb::db`: 2% slowdown to 4% speedup
 - `micro_benchmark_n16 --benchmark_filter=grow.*unodb::db`: 4% to 0% slowdown
 
-Branch 4 (jvd horizontal add): [baseline commit](https://github.com/laurynas-biveinis/unodb/commit/68dafb35eefebd3de8d5f636528f54a07f09fc5d), [patch](https://github.com/laurynas-biveinis/unodb/commit/dc70fc146a7f8beb65eb6209824d1e9a2e0c7d01)
+Branch 4 (jvd horizontal sum): [baseline commit](https://github.com/laurynas-biveinis/unodb/commit/68dafb35eefebd3de8d5f636528f54a07f09fc5d), [patch](https://github.com/laurynas-biveinis/unodb/commit/dc70fc146a7f8beb65eb6209824d1e9a2e0c7d01)
 
 - `micro_benchmark_n4 --benchmark_filter=insert.*unodb::db`: 1% slowdown to 3% speedup
 - `micro_benchmark_n16 --benchmark_filter=grow.*unodb::db`: 4% slowdown to 16% speedup
