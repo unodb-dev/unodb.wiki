@@ -23,5 +23,4 @@ Branch 4 vs Branch 2:
 - `micro_benchmark_n4 --benchmark_filter=insert.*unodb::db`: 2% slowdown to 7% speedup
 - `micro_benchmark_n16 --benchmark_filter=grow.*unodb::db`: 1% slowdown to 1% speedup
 
-
-TBD: branch 5 (jvd bextr)
+All above branches are at Sandy Bridge level. Once support for later CPUs is added, check jvd bextr code.
