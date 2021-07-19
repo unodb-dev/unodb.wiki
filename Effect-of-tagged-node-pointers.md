@@ -1,5 +1,7 @@
 [baseline commit](https://github.com/laurynas-biveinis/unodb/commit/1a7eb0a49478a4af28ffb4ed6e9625a7c652ca63), [patch](https://github.com/laurynas-biveinis/unodb/commit/01a0dde7ffbf1a4f135b80562caea32296b5db83)
 
+# Take 1
+
 `micro_benchmark_key_prefix`: 2% slowdown (`unpredictable_get_shared_length`) to 15% speedup (`unpredictable_leaf_key_prefix_split`)
 
 `unodb::db`:
@@ -13,3 +15,7 @@
 - `micro_benchmark_n16`: 22% slowdown (`full_n16_tree_full_scan<unodb::olc_db>/512`) to 13% speedup (`grow_n4_to_n16_randomly<unodb::olc_db>/64`)
 - `micro_benchmark_n48`: 11% slowdown (`grow_n16_to_n48_sequentially<unodb::olc_db>/4096`) to 4% speedup (`full_n48_tree_sequential_delete<unodb::olc_db>/196608`)
 - `micro_benchmark_n256`: 4% slowdown (`minimal_n256_tree_full_scan<unodb::olc_db>/4096`) to 4% speedup (`grow_n48_to_n256_randomly<unodb::olc_db>/512`)
+
+# Take 2
+
+`perf report` on the biggest regression (335% slowdown on `full_n16_tree_random_delete<unodb::db>/246000`) shows significant differences in glibc allocation code paths. As the branches are not orthogonal to the allocator due to tagged pointer nodes being slightly smaller, the allocator starts to matter. Let's try with JEMalloc.
