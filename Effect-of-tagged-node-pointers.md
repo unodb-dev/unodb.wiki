@@ -19,3 +19,5 @@
 # Take 2
 
 `perf report` on the biggest regression (335% slowdown on `full_n16_tree_random_delete<unodb::db>/246000`) shows significant differences in glibc allocation code paths. As the branches are not orthogonal to the allocator due to tagged pointer nodes being slightly smaller, the allocator starts to matter. Let's try with JEMalloc.
+
+`micro_benchmark_key_prefix`: 4% slowdown (`unpredictable_get_shared_length`) to 14% speedup (`unpredictable_cut_key_prefix`)
