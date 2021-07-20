@@ -33,3 +33,13 @@
   - `micro_benchmark_n16`: 2% slowdown (`n16_sequential_add<unodb::olc_db>/4096`) to 9% speedup (`full_n16_tree_sequential_delete<unodb::olc_db>/64`)
   - `micro_benchmark_n48`: 3% slowdown (`n48_random_add<unodb::olc_db>/2`) to 8% speedup (`shrink_n256_to_n48_randomly<unodb::olc_db>/64`)
   - `micro_benchmark_n256`: 8% slowdown (`grow_n48_to_n256_sequentially<unodb::olc_db>/8`) to 3% speedup (`grow_n48_to_n256_sequentially<unodb::olc_db>/64`)
+
+# Tree sizes
+- N4 `unodb::db`: 8.06248M to 7.99998M
+- N4 `unodb::olc_db`: 9.33331M to 8.66665M
+- N16 `unodb::db`: 37.6469M to 37.347M
+- N16 `unodb::olc_db`: 42.5216M to 40.1217M
+- N48 `unodb::db`: 25.3126M to 25.1141M
+- N48 `unodb::olc_db`: 28.3604M to 26.7724M
+- N256 `unodb::db`: 30.9042M to 30.6493M
+- N256 `unodb::olc_db`: 34.7363M to 32.6969M
