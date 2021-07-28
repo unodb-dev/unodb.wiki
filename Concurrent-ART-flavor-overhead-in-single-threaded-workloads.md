@@ -30,7 +30,7 @@ So, for this benchmark we have mutex version overhead of 15%-31% and OLC overhea
 [commit](https://github.com/laurynas-biveinis/unodb/commit/cbb9eda963c8266619dd3e58d981e1df8436c71d)
 
 - `micro_benchmark_key_prefix`: slowdown of 151% (`unpredictable_get_shared_length`) to 223% (`unpredictable_prepend_key_prefix`)
-- `micro_benchmark_n4`:
+- `micro_benchmark_n4`: slowdown of 14% (`n4_random_gets/32768`) to 219% (`full_n4_sequential_delete/100`)
 - `micro_benchmark_n16`:
 - `micro_benchmark_n48`:
 - `micro_benchmark_n256`: 
