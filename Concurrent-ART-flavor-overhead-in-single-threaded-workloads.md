@@ -2,7 +2,7 @@
 
 Optimistic lock coupling performs extra actions at every step. How expensive are they if the workload is single-threaded?
 
-After the initial OLC commit:
+## After the initial OLC commit:
 ````
 Comparing unodb::db to unodb::olc_db (from ./micro_benchmark_key_prefix)
 Benchmark                                                                            Time             CPU      Time Old      Time New       CPU Old       CPU New
@@ -20,3 +20,7 @@ unpredictable_cut_key_prefix<[unodb::db vs. unodb::mutex_db]>_mean              
 unpredictable_prepend_key_prefix<[unodb::db vs. unodb::mutex_db]>_mean                     +0.1494         +0.1496            19            22            19            22
 ````
 So, for this benchmark we have mutex version overhead of 15%-31% and OLC overhead of 150%-230%. For Node4 ops, mutex: 2%-35%, OLC: 10% (large Node4 tree full scan) to 220% (small Node4 sequential delete). For Node16 ops, mutex: 2%-80%, OLC: 13% (small node random gets) to 440% (small full tree full scan). For Node48 ops, mutex: ~0% (small full tree random gets) to 45% (small full tree full scan), OLC: 10% (large full tree random gets) to 250% (small full tree full scan). For Node256 ops, mutex: 2% (small minimal tree random gets) to 145% (small full tree full scan), OLC: 10% (large minimal tree random gets) to 700% (small full tree full scan).
+
+## 2021-07-28
+
+[commit](https://github.com/laurynas-biveinis/unodb/commit/cbb9eda963c8266619dd3e58d981e1df8436c71d)
