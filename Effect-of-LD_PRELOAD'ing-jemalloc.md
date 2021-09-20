@@ -9,7 +9,7 @@
 `unodb::olc_db`:
 - `micro_benchmark_n4`: 2% speedup (`full_n4_sequential_delete<unodb::olc_db>/65534`) to 4% slowdown (`full_n4_random_insert<unodb::olc_db>/100`)
 - `micro_benchmark_n16`: 4% speedup (`full_n16_tree_random_delete<unodb::olc_db>/4096`) to 15% slowdown (`full_n16_tree_full_scan<unodb::olc_db>/512`)
-- `micro_benchmark_n48`: 4% slowdown (`shrink_n256_to_n48_randomly<unodb::olc_db>/8`) to 3% speedup (`shrink_n256_to_n48_sequentially<unodb::olc_db>/512`)
+- `micro_benchmark_n48`: 3% speedup (`shrink_n256_to_n48_sequentially<unodb::olc_db>/512`) to 4% slowdown (`shrink_n256_to_n48_randomly<unodb::olc_db>/8`) 
 - `micro_benchmark_n256`: 11% speedup (`minimal_n256_tree_full_scan<unodb::olc_db>/4`) to 2% slowdown (`grow_n48_to_n256_randomly<unodb::olc_db>/2`)
 
 `unodb::olc_db` concurrency:
