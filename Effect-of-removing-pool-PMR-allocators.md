@@ -18,7 +18,7 @@
 
 # Take 2: remove PMR completely
 
-(baseline commit)[https://github.com/laurynas-biveinis/unodb/commit/09b1aef7478f8dde9da4ea9137d02ba86567a493], (patch)[https://github.com/laurynas-biveinis/unodb/commit/f8e2101ba3c096e955f908fd520e972689ee0c9a], jemalloc LD_PRELOAD'ed
+[baseline commit](https://github.com/laurynas-biveinis/unodb/commit/09b1aef7478f8dde9da4ea9137d02ba86567a493), [patch](https://github.com/laurynas-biveinis/unodb/commit/f8e2101ba3c096e955f908fd520e972689ee0c9a), jemalloc LD_PRELOAD'ed
 
 `unodb::db`:
 - `micro_benchmark_key_prefix`: 23% speedup (`unpredictable_prepend_key_prefix`) to 2% slowdown (`unpredictable_cut_key_prefix`)
