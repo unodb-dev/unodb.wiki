@@ -33,3 +33,8 @@ Single-threaded `unodb::olc_db`:
 - `micro_benchmark_n16`: 16% speedup (`grow_n4_to_n16_randomly<unodb::olc_db>/64`) to 9% slowdown (`grow_n4_to_n16_randomly<unodb::olc_db>/4096`)
 - `micro_benchmark_n48`: 21% speedup (`grow_n16_to_n48_randomly<unodb::olc_db>/8`) to 4% slowdown (`grow_n16_to_n48_randomly<unodb::olc_db>/8192`)
 - `micro_benchmark_n256`: 14% speedup (`grow_n48_to_n256_sequentially<unodb::olc_db>/8`) to 18% slowdown (`grow_n48_to_n256_sequentially<unodb::olc_db>/2048`)
+
+Multi-threaded `unodb::olc_db`:
+- `parallel_get`: 17% speedup (`parallel_get/4/2000000`) to 3% slowdown (`parallel_get/2/70000`)
+- `parallel_insert_disjoint_ranges`: 58% speedup (`parallel_insert_disjoint_ranges/32/70000`) to 0% (`parallel_insert_disjoint_ranges/1/2000000`)
+- `parallel_delete_disjoint_ranges`: 75% speedup (`parallel_delete_disjoint_ranges/32/70000`) to 10% slowdown (`parallel_delete_disjoint_ranges/1/2000000`)
