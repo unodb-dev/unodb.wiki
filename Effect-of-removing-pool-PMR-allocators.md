@@ -24,8 +24,12 @@
 - `micro_benchmark_key_prefix`: 23% speedup (`unpredictable_prepend_key_prefix`) to 2% slowdown (`unpredictable_cut_key_prefix`)
 - `micro_benchmark_n4`: 9% speedup (`full_n4_sequential_insert<unodb::db>/100`) to 8% slowdown (`full_n4_sequential_delete<unodb::db>/4096`)
 - `micro_benchmark_n16`: 12% speedup (`grow_n4_to_n16_randomly<unodb::db>/20`) to 21% slowdown (`grow_n4_to_n16_sequentially<unodb::db>/4096`)
+- `micro_benchmark_n48`: 11% speedup (`shrink_n256_to_n48_sequentially<unodb::db>/8`) to 31% slowdown (`grow_n16_to_n48_randomly<unodb::db>/4096`)
+- `micro_benchmark_n256`: 0% slowdown (`grow_n48_to_n256_sequentially<unodb::db>/8`) to 41% slowdown (`grow_n48_to_n256_sequentially<unodb::db>/512`)
 
 Single-threaded `unodb::olc_db`:
 - `micro_benchmark_key_prefix`: 12% speedup (`unpredictable_leaf_key_prefix_split`) to 0% slowdown (`unpredictable_get_shared_length`)
 - `micro_benchmark_n4`: 21% speedup (`shrink_node16_to_n4_sequentially<unodb::olc_db>/64`) to 1% slowdown (`n4_random_gets<unodb::olc_db>/100`)
 - `micro_benchmark_n16`: 16% speedup (`grow_n4_to_n16_randomly<unodb::olc_db>/64`) to 9% slowdown (`grow_n4_to_n16_randomly<unodb::olc_db>/4096`)
+- `micro_benchmark_n48`: 21% speedup (`grow_n16_to_n48_randomly<unodb::olc_db>/8`) to 4% slowdown (`grow_n16_to_n48_randomly<unodb::olc_db>/8192`)
+- `micro_benchmark_n256`: 14% speedup (`grow_n48_to_n256_sequentially<unodb::olc_db>/8`) to 8% speedup (`grow_n48_to_n256_sequentially<unodb::olc_db>/2`)
