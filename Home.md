@@ -1,1 +1,1 @@
-[Effects of Performance Patches]
+[[Effects of Performance Patches]]
