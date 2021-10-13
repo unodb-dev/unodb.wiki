@@ -11,5 +11,6 @@
 * 2021-06-10: [Effect of initializing Node48 `child_indexes` at declaration](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-initializing-Node48-child_indexes-at-declaration)
 * 2021-06-21: [Effect of removing branching on `children_count` in N4 `insert_position_search`](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-removing-branching-on-children_count-in-N4-insert_position_search)
 * 2021-06-29: [[Effect of SIMD'ing Node4 insert position search]]
+* 2021-07-20: [[Effect of tagged node pointers]]
 * 2021-09-20: [[Effect of LD_PRELOAD'ing jemalloc]]
 * 2021-09-24: [[Effect of removing pool PMR allocators]]
