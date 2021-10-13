@@ -1,0 +1,6 @@
+[baseline commit](https://github.com/laurynas-biveinis/unodb/commit/8cd27c18d52932c113b89df1dcf352291efe02c8), [patch](https://github.com/laurynas-biveinis/unodb/commit/5f9e912eec2d4aefcc7cce13920443c4ae723d67)
+
+All tests filtered for `unodb::olc_db`.
+
+* `micro_benchmark_key_prefix`: 2% slowdown (`unpredictable_get_shared_length`) to 2% speedup (`unpredictable_cut_key_prefix`)
+* `micro_benchmark_n4`: 2% slowdown (`full_n4_random_deletes/100`) to 6% speedup (`full_n4_sequential_insert/32768`)
