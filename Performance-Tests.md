@@ -1,3 +1,4 @@
+* 2021-04-22: [Effect of removing `std::uncaught_exceptions` calls on OL obsoleting critical section enter and exit](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-removing-std::uncaught_exceptions-calls-on-OL-obsoleting-critical-section-enter-and-exit)
 * 2021-05-05: [[Effect of removing polymorphism on inode entry removal]]
 * 2021-05-06: [Effect of removing redundant `nullptr` checks in deleters](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-removing-redundant-nullptr-checks-in-deleters)
 * 2021-05-11: [Effect of annotating `pmr_allocate` with `__attribute__((malloc,returns_nonnull))`](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-annotating-pmr_allocate-with-__attribute__((malloc,returns_nonnull)))
