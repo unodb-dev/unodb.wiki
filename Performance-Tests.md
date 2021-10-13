@@ -1,1 +1,1 @@
-TODO
+* 2021-05-11: [[Effect of annotating pmr_allocate with __attribute__((malloc,returns_nonnull))]]
