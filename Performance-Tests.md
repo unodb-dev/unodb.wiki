@@ -1,3 +1,4 @@
+* 2021-03-14: [[Effect of replacing RMW atomics with load non atomic modify store in OL critical sections]]
 * 2021-04-22: [Effect of removing `std::uncaught_exceptions` calls on OL obsoleting critical section enter and exit](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-removing-std::uncaught_exceptions-calls-on-OL-obsoleting-critical-section-enter-and-exit)
 * 2021-05-05: [[Effect of removing polymorphism on inode entry removal]]
 * 2021-05-06: [Effect of removing redundant `nullptr` checks in deleters](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-removing-redundant-nullptr-checks-in-deleters)
