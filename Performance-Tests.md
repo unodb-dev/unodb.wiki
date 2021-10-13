@@ -1,4 +1,5 @@
 * 2021-05-05: [[Effect of removing polymorphism on inode entry removal]]
+* 2021-05-06: [Effect of removing redundant `nullptr` checks in deleters](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-removing-redundant-nullptr-checks-in-deleters)
 * 2021-05-11: [Effect of annotating `pmr_allocate` with `__attribute__((malloc,returns_nonnull))`](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-annotating-pmr_allocate-with-__attribute__((malloc,returns_nonnull)))
 * 2021-05-15: [Effect of removing Node256 fullness check on `add`](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-removing-Node256-fullness-check-on-add)
 * 2021-05-16: [Effect of removing `is_full` dispatch on `add` node path](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-removing-is_full-dispatch-on-add-node-path)
