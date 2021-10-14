@@ -1,2 +1,5 @@
 In the cold OLC algorithm paths, GCC 11 calls `try_read_unlock` instead of inlining it even though it should compile down to a single instruction, saving code size. Try forcing inlining by `__attribute__((always_inline,flatten))`.
 
+[baseline commit](https://github.com/laurynas-biveinis/unodb/commit/fbb611ad8ea426bb29dcacd389d923fee1200b09), [patch](https://github.com/laurynas-biveinis/unodb/commit/79f2d59869dd1298237dd198e818f6e8f78f41b3)
+
+* `micro_benchmark_key_prefix`: 
