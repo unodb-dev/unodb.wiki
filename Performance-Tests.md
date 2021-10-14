@@ -17,6 +17,7 @@
 * 2021-09-20: [[Effect of LD_PRELOAD'ing jemalloc]]
 * 2021-09-24: [[Effect of removing pool PMR allocators]]
 * 2021-10-13: [Effect of `optimistic_lock::try_read_lock` testing once in the straight path](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-optimistic_lock::try_read_lock-testing-once-in-the-straight-path)
+* 2021-10-14: [Effect of fully inlining `try_read_unlock`](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-fully-inlining-try_read_unlock)
 
 # Compilers
 * 2021-05-23: [[Performance of LLVM 12 vs LLVM 11]]
