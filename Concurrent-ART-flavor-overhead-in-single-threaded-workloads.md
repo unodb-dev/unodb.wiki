@@ -4,6 +4,8 @@ Optimistic lock coupling performs extra actions at every step. How expensive are
 
 ## 2021-10-27, after an optimization round
 
+* `micro_benchmark_key_prefix`: 246% slowdown (`unpredictable_prepend_key_prefix`) to 155% slowdown (`unpredictable_get_shared_length`)
+
 ## 2021-03-08, after the initial OLC commit:
 
 ````
