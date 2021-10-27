@@ -8,6 +8,7 @@ Optimistic lock coupling performs extra actions at every step. How expensive are
 * `micro_benchmark_n4`: 226% (`full_n4_sequential_delete/100`) to 9% (`n4_random_gets/65535`)
 * `micro_benchmark_n16`: 378% (`full_n16_tree_full_scan/64`) to 9% (`minimal_n16_tree_random_gets/16383`)
 * `micro_benchmark_n48`: 260% (`full_n48_tree_random_delete/512`) to 11% (`full_n48_tree_random_gets/131064`)
+* `micro_benchmark_n256`: 668% (`full_n256_tree_full_scan/128`) to 11% (`full_n256_tree_random_gets/131064`)
 
 ## 2021-03-08, after the initial OLC commit:
 
