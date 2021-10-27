@@ -6,6 +6,7 @@ Optimistic lock coupling performs extra actions at every step. How expensive are
 
 * `micro_benchmark_key_prefix`: 246% (`unpredictable_prepend_key_prefix`) to 155% (`unpredictable_get_shared_length`)
 * `micro_benchmark_n4`: 226% (`full_n4_sequential_delete/100`) to 9% (`n4_random_gets/65535`)
+* `micro_benchmark_n16`: 378% (`full_n16_tree_full_scan/64`) to 9% (`minimal_n16_tree_random_gets/16383`)
 
 ## 2021-03-08, after the initial OLC commit:
 
