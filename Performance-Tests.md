@@ -1,3 +1,7 @@
+# Flavors
+
+[[Concurrent ART flavor overhead in single threaded workloads]]
+
 # Code changes
 
 * 2021-03-14: [[Effect of replacing RMW atomics with load non atomic modify store in OL critical sections]]
