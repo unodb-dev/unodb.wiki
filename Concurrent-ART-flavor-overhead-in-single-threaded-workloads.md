@@ -2,7 +2,9 @@
 
 Optimistic lock coupling performs extra actions at every step. How expensive are they if the workload is single-threaded?
 
-## After the initial OLC commit:
+## 2021-10-27, after an optimization round
+
+## 2021-03-08, after the initial OLC commit:
 
 ````
 Comparing unodb::db to unodb::olc_db (from ./micro_benchmark_key_prefix)
