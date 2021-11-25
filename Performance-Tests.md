@@ -24,6 +24,7 @@
 * 2021-10-14: [Effect of fully inlining `try_read_unlock`](https://github.com/laurynas-biveinis/unodb/wiki/Effect-of-fully-inlining-try_read_unlock)
 * 2021-11-22: [[Effect of lock-free QSBR step 1]]
 * 2021-11-22: [[Effect of lock-free QSBR step 2]]
+* 2021-11-25: [[Effect of lock-free QSBR step 3]]
 
 # Compilers
 * 2021-05-23: [[Performance of LLVM 12 vs LLVM 11]]
