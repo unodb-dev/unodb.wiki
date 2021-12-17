@@ -28,6 +28,7 @@
 * 2021-11-26: [[Effect of lock-free QSBR step 4]]
 * 2021-12-07: [[Effect of lock-free QSBR step 5]]
 * 2021-12-17: [[Effect of lock-free QSBR step 6]]
+* 2021-12-17: [[Effect of lock-free QSBR step 7]]
 
 # Compilers
 * 2021-05-23: [[Performance of LLVM 12 vs LLVM 11]]
