@@ -1,4 +1,4 @@
-[baseline commit](https://github.com/laurynas-biveinis/unodb/commit/a351daeaeaee86527e829ceeccf5297cb7c8edbf), [patch](https://github.com/laurynas-biveinis/unodb/commit/5bc3d71ca837f14be347fe5d2967d2cdb3abb3f0)
+[baseline commit](https://github.com/laurynas-biveinis/unodb/commit/4cf1eb6c00657ec285ff299c6edc8de683df9a2f), [patch](https://github.com/laurynas-biveinis/unodb/commit/5afcf705b849c364a83c0ac8ddea96a2212c29c7)
 
 Speedups (negative means slowdowns):
 * `parallel_get/1/70000`: 7%
