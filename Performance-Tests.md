@@ -36,6 +36,7 @@
 * 2021-12-23: [[Effect of lock-free QSBR step 12]]
 * 2022-03-16: [[Effect of padding OLC ART counters]]
 * 2022-04-22: [[Effect of AVX2 for Node48 insert position search]]
+* 2022-04-29: [[Effect of Node48 AVX2 insert position search unrolling x2]]
 
 # Compilers
 * 2021-05-23: [[Performance of LLVM 12 vs LLVM 11]]
