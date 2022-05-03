@@ -37,6 +37,7 @@
 * 2022-03-16: [[Effect of padding OLC ART counters]]
 * 2022-04-22: [[Effect of AVX2 for Node48 insert position search]]
 * 2022-04-29: [[Effect of Node48 AVX2 insert position search unrolling x2]]
+* 2022-05-03: [[Effect of Node48 AVX2 insert position search unrolling x4]]
 
 # Compilers
 * 2021-05-23: [[Performance of LLVM 12 vs LLVM 11]]
