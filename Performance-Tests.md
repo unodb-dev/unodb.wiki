@@ -38,6 +38,7 @@
 * 2022-04-22: [[Effect of AVX2 for Node48 insert position search]]
 * 2022-04-29: [[Effect of Node48 AVX2 insert position search unrolling x2]]
 * 2022-05-03: [[Effect of Node48 AVX2 insert position search unrolling x4]]
+* 2022-05-04: [[Effect of simpler Node4 add_two_to_empty key2_i]]
 
 # Compilers
 * 2021-05-23: [[Performance of LLVM 12 vs LLVM 11]]
