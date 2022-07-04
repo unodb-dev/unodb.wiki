@@ -43,3 +43,4 @@
 # Compilers
 * 2021-05-23: [[Performance of LLVM 12 vs LLVM 11]]
 * 2021-05-24: [[Performance of GCC 11 vs GCC 10]]
+* 2022-07-04: [[Performance of LLVM 12 vs LLVM 11, take 2]]
