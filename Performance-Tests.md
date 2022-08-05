@@ -40,6 +40,7 @@
 * 2022-05-03: [[Effect of Node48 AVX2 insert position search unrolling x4]]
 * 2022-05-04: [[Effect of simpler Node4 add_two_to_empty key2_i]]
 * 2022-08-03: [[Effect of Node4 NEON search]]
+* 2022-08-05: [[Effect of Node16 NEON search]]
 
 # Compilers
 * 2021-05-23: [[Performance of LLVM 12 vs LLVM 11]]
