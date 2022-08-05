@@ -41,6 +41,7 @@
 * 2022-05-04: [[Effect of simpler Node4 add_two_to_empty key2_i]]
 * 2022-08-03: [[Effect of Node4 NEON search]]
 * 2022-08-05: [[Effect of Node16 NEON search]]
+* 2022-08-05: [[Effect of Node16 NEON search replacing uint128_t with a ternary]]
 
 # Compilers
 * 2021-05-23: [[Performance of LLVM 12 vs LLVM 11]]
