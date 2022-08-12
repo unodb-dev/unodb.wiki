@@ -1,4 +1,4 @@
-[baselined](https://github.com/laurynas-biveinis/unodb/commit/0da0ab1235e05c06349e20034e8e91181e0a23af), [patch](https://github.com/laurynas-biveinis/unodb/commit/a9ade7809daf1c50dbd4e56056740e74772ebb4f)
+[baseline](https://github.com/laurynas-biveinis/unodb/commit/0da0ab1235e05c06349e20034e8e91181e0a23af), [patch](https://github.com/laurynas-biveinis/unodb/commit/a9ade7809daf1c50dbd4e56056740e74772ebb4f)
 
 Speedups (negative means slowdowns):
 * n48_sequential_add<unodb::db>/2: 4%
