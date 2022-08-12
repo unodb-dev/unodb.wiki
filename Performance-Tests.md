@@ -43,6 +43,7 @@
 * 2022-08-05: [[Effect of Node16 NEON search]]
 * 2022-08-05: [[Effect of Node16 NEON search replacing uint128_t with a ternary]]
 * 2022-08-07: [[Effect of Node48 NEON search]]
+* 2022-08-11: [[Effect of Node48 NEON search unrolled x2]]
 
 # Compilers
 * 2021-05-23: [[Performance of LLVM 12 vs LLVM 11]]
