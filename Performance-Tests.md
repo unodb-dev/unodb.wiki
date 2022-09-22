@@ -51,3 +51,4 @@
 * 2022-07-04: [[Performance of LLVM 12 vs LLVM 11, take 2]]
 * 2022-08-26: [[Performance of LLVM 13 vs LLVM 12]]
 * 2022-08-31: [[Performance of LLVM 14 vs LLVM 13]]
+* 2022-09-21: [[Performance of LLVM 15 vs LLVM 14]]
