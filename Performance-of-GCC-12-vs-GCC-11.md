@@ -4,12 +4,12 @@ Filtered for `unodb::db`:
 * `micro_benchmark_key_prefix`: 7% slowdown (`unpredictable_prepend_key_prefix`) to 1% speedup (`unpredictable_cut_key_prefix`)
 * `micro_benchmark_n4`: 9% slowdown (`full_n4_sequential_delete/100`) to 12% speedup (`n4_full_scan/100`)
 * `micro_benchmark_n16`: 12% slowdown (`full_n16_tree_full_scan/64`) to 11% speedup (`full_n16_tree_full_scan/32768`)
-* `micro_benchmark_n48`: 2% slowdown (`grow_n16_to_n48_sequentially/8192`) to 6% speedup (`n48_sequential_add/2`)
+* `micro_benchmark_n48`: 4% slowdown (`full_n48_tree_sequential_delete/32768`) to 12% speedup (`minimal_n48_tree_full_scan/6144`)
 * `micro_benchmark_n256`:
 
 Filtered for `unodb::olc_db`:
 * `micro_benchmark_key_prefix`: 2% slowdown (`unpredictable_get_shared_length`) to 3% speedup (`unpredictable_leaf_key_prefix_split`)
 * `micro_benchmark_n4`: 6% slowdown (`full_n4_sequential_delete/4096`) to 2% speedup (`full_n4_random_insert/32768`)
 * `micro_benchmark_n16`: 9% slowdown (`full_n16_tree_random_delete/32768`) to 2% speedup (`grow_n4_to_n16_randomly/20`)
-* `micro_benchmark_n48`: 0% slowdown (`n48_sequential_add/8`) to 1% speedup (`grow_n16_to_n48_sequentially/64`)
+* `micro_benchmark_n48`: 3% slowdown (`full_n48_tree_sequential_delete/192`) to 2% speedup (`n48_random_add/4096`)
 * `micro_benchmark_n256`:
