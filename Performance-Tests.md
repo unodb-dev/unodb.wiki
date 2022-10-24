@@ -46,7 +46,7 @@
 * 2022-08-11: [[Effect of Node48 NEON search unrolled x2]]
 
 # Unmerged changes
-* 2022-10-24: [[Effect of jemalloc `sdallocx`]]
+* 2022-10-24: [[Effect of jemalloc sdallocx sized-free]]
 
 # Compilers
 * 2021-05-23: [[Performance of LLVM 12 vs LLVM 11]]
