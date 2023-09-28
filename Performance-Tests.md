@@ -56,3 +56,4 @@
 * 2022-08-31: [[Performance of LLVM 14 vs LLVM 13]]
 * 2022-09-21: [[Performance of LLVM 15 vs LLVM 14]]
 * 2022-10-04: [[Performance of GCC 12 vs GCC 11]]
+* 2023-09-28: [[Performance of LLVM 16 vs LLVM 15]]
