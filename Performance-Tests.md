@@ -44,6 +44,7 @@
 * 2022-08-05: [[Effect of Node16 NEON search replacing uint128_t with a ternary]]
 * 2022-08-07: [[Effect of Node48 NEON search]]
 * 2022-08-11: [[Effect of Node48 NEON search unrolled x2]]
+* 2025-01-30: [[Effect of replacing RMW with W in optimistic lock obsoletion]]
 
 # Unmerged changes
 * 2022-10-24: [[Effect of jemalloc sdallocx sized-free]]
