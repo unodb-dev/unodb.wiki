@@ -1,10 +1,13 @@
 [baseline](https://github.com/laurynas-biveinis/unodb/commit/926053066b3f2fc62e50bf0ae454ef19f8a21729), [patch](https://github.com/laurynas-biveinis/unodb/pull/666/commits/d700f7d6ac775c4ff74728db1e5d64e27e139af2)
 
-Statistically significant speedups >= 1% (negative means slowdowns):
+## Statistically significant speedups >= 1% (negative means slowdowns)
+
+### Key prefix
 * `unpredictable_leaf_key_prefix_split<unodb::olc_db>`: 2%
 * `unpredictable_cut_key_prefix<unodb::olc_db>`: 2%
 * `unpredictable_prepend_key_prefix<unodb::olc_db>`: 1%
 
+### N4
 * `full_n4_random_insert<unodb::olc_db>/100`: 1%
 * `full_n4_random_insert<unodb::olc_db>/512`: 1%
 * `minimal_n4_sequential_insert<unodb::olc_db>/64`: -1%
@@ -39,6 +42,7 @@ Statistically significant speedups >= 1% (negative means slowdowns):
 * `shrink_node16_to_n4_randomly<unodb::olc_db>/4096`: 3%
 * `shrink_node16_to_n4_randomly<unodb::olc_db>/16383`: 3%
 
+### N16
 * `grow_n4_to_n16_sequentially<unodb::olc_db>/512`: -1%
 * `grow_n4_to_n16_sequentially<unodb::olc_db>/4096`: -1%
 * `grow_n4_to_n16_sequentially<unodb::olc_db>/16383`: -1%
@@ -80,3 +84,30 @@ Statistically significant speedups >= 1% (negative means slowdowns):
 * `shrink_n48_to_n16_randomly<unodb::olc_db>/512`: 2%
 * `shrink_n48_to_n16_randomly<unodb::olc_db>/4096`: 2%
 * `shrink_n48_to_n16_randomly<unodb::olc_db>/16383`: 1%
+
+### N48
+* `grow_n16_to_n48_sequentially<unodb::olc_db>/8`: 1%
+* `grow_n16_to_n48_sequentially<unodb::olc_db>/64`: 1%
+* `grow_n16_to_n48_sequentially<unodb::olc_db>/512`: 1%
+* `grow_n16_to_n48_sequentially<unodb::olc_db>/4096`: 1%
+* `grow_n16_to_n48_sequentially<unodb::olc_db>/8192`: 1%
+* `grow_n16_to_n48_randomly<unodb::olc_db>/8`: 1%
+* `grow_n16_to_n48_randomly<unodb::olc_db>/64`: 1%
+* `grow_n16_to_n48_randomly<unodb::olc_db>/512`: 1%
+* `grow_n16_to_n48_randomly<unodb::olc_db>/4096`: 1%
+* `n48_sequential_add<unodb::olc_db>/2`: 2%
+* `n48_random_add<unodb::olc_db>/2`: 1%
+* `n48_random_add<unodb::olc_db>/8`: -1%
+* `n48_random_add<unodb::olc_db>/64`: -1%
+* `full_n48_tree_sequential_delete<unodb::olc_db>/192: -1%
+* `full_n48_tree_random_delete<unodb::olc_db>/192`: 1%
+* `full_n48_tree_random_delete<unodb::olc_db>/32768`: 2%
+* `full_n48_tree_random_delete<unodb::olc_db>/196608`: 2%
+* `shrink_n256_to_n48_sequentially<unodb::olc_db>/4`: 1%
+* `shrink_n256_to_n48_sequentially<unodb::olc_db>/8`: 1%
+* `shrink_n256_to_n48_sequentially<unodb::olc_db>/64`: 3%
+* `shrink_n256_to_n48_sequentially<unodb::olc_db>/512`: 2%
+* `shrink_n256_to_n48_sequentially<unodb::olc_db>/2048`: 1%
+* `shrink_n256_to_n48_randomly<unodb::olc_db>/8`: 1%
+* `shrink_n256_to_n48_randomly<unodb::olc_db>/64`: 3%
+* `shrink_n256_to_n48_randomly<unodb::olc_db>/512`: 2%
