@@ -78,3 +78,18 @@
 * `shrink_n256_to_n48_sequentially<unodb::olc_db>/4`: 1%
 * `shrink_n256_to_n48_sequentially<unodb::olc_db>/8`: 1%
 * `shrink_n256_to_n48_randomly<unodb::olc_db>/64`: -1%
+
+### N256
+* `grow_n48_to_n256_randomly<unodb::olc_db>/8`: 1%
+* `grow_n48_to_n256_randomly<unodb::olc_db>/64`: -1%
+* `n256_random_add<unodb::olc_db>/8`: 1%
+* `n256_random_add<unodb::olc_db>/64`: -1%
+* `full_n256_tree_full_scan<unodb::olc_db>/512`: -1%
+* `full_n256_tree_sequential_delete<unodb::olc_db>/192`: 1%
+* `full_n256_tree_sequential_delete<unodb::olc_db>/4096`: 1%
+* `full_n256_tree_sequential_delete<unodb::olc_db>/32768`: 2%
+* `full_n256_tree_sequential_delete<unodb::olc_db>/196608`: 2%
+* `full_n256_tree_random_delete<unodb::olc_db>/192`: 1%
+* `full_n256_tree_random_delete<unodb::olc_db>/4096`: 1%
+* `full_n256_tree_random_delete<unodb::olc_db>/32768`: 2%
+* `full_n256_tree_random_delete<unodb::olc_db>/196608`: 3%
