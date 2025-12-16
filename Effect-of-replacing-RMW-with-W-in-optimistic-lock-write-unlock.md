@@ -58,7 +58,7 @@
 * `shrink_n48_to_n16_randomly<unodb::olc_db>/4096`: 2%
 * `shrink_n48_to_n16_randomly<unodb::olc_db>/16383`: 2%
 
-### N48
+### N48
 * `grow_n16_to_n48_sequentially<unodb::olc_db>/8`: 1%
 * `grow_n16_to_n48_randomly<unodb::olc_db>/64`: 1%
 * `grow_n16_to_n48_randomly<unodb::olc_db>/8192`: 1%
